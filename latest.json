@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-11-30T12:20:55Z",
+  "published": "2026-11-30T23:39:40Z",
   "mods": {
     "academy": {
-      "version": "1.0.28",
+      "version": "1.0.29",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.28/HeffemAcademy.dll",
-      "sha256": "9fbc6ad8dfc4c6032776693537e9076863a7c9ecb79b1bfb824fb9ca082503f6",
-      "size": 9414656,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.29/HeffemAcademy.dll",
+      "sha256": "95ccd9af5b49d55b748c3cecbfad5b53ce9c4012ca1cba5025d540337cfc66b7",
+      "size": 9418752,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Fenêtre d'échange : une pastille « i » sur chaque enfant montre son profil au survol et sa fiche complète au clic. Revenir de la fiche d'un joueur dans le jeu te ramène maintenant dans l'Académie. Traduction danoise, merci à .rPS Regulus. Le texte arabe s'affiche correctement. Ajustements d'équilibrage des niveaux à l'arrivée et correctifs d'interface.",
-      "messageEn": "Swap window: an info badge on each kid shows a quick profile on hover and the full card on click. Coming back from a player's game profile now returns you to the Academy. Danish translation, thanks to .rPS Regulus. Arabic text now displays properly. Balance tweaks to arrival levels, and interface fixes."
+      "messageFr": "Corrigé : l'académie qui perdait ses données au rechargement de certaines parties qui utilisent aussi le Tirage des Nations. En ligne : les invités reçoivent maintenant les bulles de l'académie pour leur club. Les bulles se ferment toutes seules. Les événements rares ne reviennent plus trop souvent. Arabe : le menu Heffem est lisible.",
+      "messageEn": "Fixed the academy losing its data after reloading some saves that also use Nations Draw. Online: guests now get the academy pop-ups for their club. Pop-ups now close on their own. Rare events no longer come back too often. Arabic: the Heffem menu is readable."
     },
     "tirage": {
-      "version": "0.6.38",
+      "version": "0.6.39",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.38/HeffemTirage.dll",
-      "sha256": "20a4996bb985a6e99424cfea9a1618fb058a57f5b1e22a725c9e0f4c49484339",
-      "size": 2765824,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.39/HeffemTirage.dll",
+      "sha256": "053ca41ae9a1555d064b5c906f4f5685ce06b7ecef0500f47587b45530ee9a05",
+      "size": 2769408,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Équilibrage du marché : un pays boosté au championnat modeste gagne moins, puis rattrape avec le temps quand la réputation de son championnat monte. Les parties avec des boosts passés sont ajustées automatiquement.",
-      "messageEn": "Market balancing: a boosted country with a modest league now gains less, and catches up over time as its league's reputation grows. Saves with past boosts are adjusted automatically."
+      "messageFr": "Corrigé : un conflit avec Academy Manager qui pouvait faire perdre ses données à l'académie au rechargement d'une partie. Arabe : le menu Heffem est lisible.",
+      "messageEn": "Fixed a conflict with Academy Manager that could make the academy lose its data after reloading a save. Arabic: the Heffem menu is readable."
     }
   }
 }
