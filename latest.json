@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-11-28T12:33:37Z",
+  "published": "2026-11-30T12:20:55Z",
   "mods": {
     "academy": {
-      "version": "1.0.27",
+      "version": "1.0.28",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.27/HeffemAcademy.dll",
-      "sha256": "9ae6eb047634628b1baeb643a2520d8fee66f729c03d059354e75e5216d32688",
-      "size": 9190400,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.28/HeffemAcademy.dll",
+      "sha256": "9fbc6ad8dfc4c6032776693537e9076863a7c9ecb79b1bfb824fb9ca082503f6",
+      "size": 9414656,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les académies partenaires ne ferment plus quand le club ne peut pas payer leurs frais annuels : l'argent est prélevé quand même, même si le solde passe dans le rouge. Les académies fermées ainsi auparavant sont rétablies une fois : rouvertes, ou ton rachat remboursé (les frais manqués sont prélevés).",
-      "messageEn": "Partner academies no longer close when the club can't pay their yearly running costs: the money is taken anyway, even if your balance goes negative. Academies closed this way before are restored once: reopened, or your new purchase refunded (the missed running costs are charged)."
+      "messageFr": "Fenêtre d'échange : une pastille « i » sur chaque enfant montre son profil au survol et sa fiche complète au clic. Revenir de la fiche d'un joueur dans le jeu te ramène maintenant dans l'Académie. Traduction danoise, merci à .rPS Regulus. Le texte arabe s'affiche correctement. Ajustements d'équilibrage des niveaux à l'arrivée et correctifs d'interface.",
+      "messageEn": "Swap window: an info badge on each kid shows a quick profile on hover and the full card on click. Coming back from a player's game profile now returns you to the Academy. Danish translation, thanks to .rPS Regulus. Arabic text now displays properly. Balance tweaks to arrival levels, and interface fixes."
     },
     "tirage": {
       "version": "0.6.38",
