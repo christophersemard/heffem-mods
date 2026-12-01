@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-01T14:08:51Z",
+  "published": "2026-12-01T14:34:11Z",
   "mods": {
     "academy": {
       "version": "1.0.31",
@@ -26,8 +26,8 @@
       "version": "0.3.0",
       "dll": "HeffemDirection.dll",
       "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.3.0/HeffemDirection.dll",
-      "sha256": "5cf8f9b11a867c3503e1b2d79fb292bd1dc695f96259ab965a513e93d2cd8f95",
-      "size": 6845952,
+      "sha256": "f410acc6eaa6012ed45d03849e70c0dd69b136f049a00266f3afea63516b6924",
+      "size": 6849536,
       "minLoader": "BepInEx 6 be.793",
       "messageFr": "Quand le jeu lance un nouveau stade pour ton club, Front Office te demande maintenant si tu le soutiens ou si tu mets ton veto, puis suit le projet. Rachats : le mod voit quand le président veut partir, et tu peux alors monter au capital jusqu'à la majorité. Petits clubs : bénévoles à la direction, stand les jours de match, collecte locale, un club parent à chercher, activités à l'échelle du club. Programmes régionaux. Un club locataire peut demander des travaux à la ville, partagés selon son poids dans le stade. Bassin de supporters sur la carte du Territoire. Nouvelles icônes pour les investissements, la fondation, les leviers supporters et les boutiques. Options en deux colonnes. Rapports automatiques plus complets. Ajustements d'équilibrage et nombreux correctifs.",
       "messageEn": "When the game launches a new stadium for your club, Front Office now asks whether you back it or veto it, then follows the project. Takeovers: the mod sees when the chairman wants out, and you can then buy into the club up to a majority. Small clubs: volunteers in the boardroom, a stall on matchdays, local fundraising, a parent club to look for, and activities on the scale of the club. Regional programmes. Tenant clubs can ask the city for works, shared according to their weight at the ground. Supporter catchment on the Territory map. New icons for investments, the foundation, supporter policies and stores. Options in two columns. Smarter auto reports. Balance tweaks and many fixes."
