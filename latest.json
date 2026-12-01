@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-01T19:52:56Z",
+  "published": "2026-12-01T22:40:30Z",
   "mods": {
     "academy": {
-      "version": "1.0.31",
+      "version": "1.0.32",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.31/HeffemAcademy.dll",
-      "sha256": "f8511e0b1934677f0e90e023da4fe5f269b38c7fd646e20a022aa0dea945b353",
-      "size": 9421824,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.32/HeffemAcademy.dll",
+      "sha256": "a368a31e2c313131be153032de782ca5152d7af718e8486be2d2cbec17894a0d",
+      "size": 9430528,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : un plantage possible du jeu depuis les dernières mises à jour.",
-      "messageEn": "Fixed a possible game crash since the last updates."
+      "messageFr": "Parties en ligne : les actions de l'invité reçoivent leur réponse plus vite, et la chance de signature affichée chez l'invité est maintenant la vraie.",
+      "messageEn": "Online games: the guest's actions get their answer faster, and the signing chance shown to the guest is now the real one."
     },
     "tirage": {
       "version": "0.6.41",
