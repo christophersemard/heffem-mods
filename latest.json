@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-01T01:13:38Z",
+  "published": "2026-12-01T10:42:04Z",
   "mods": {
     "academy": {
-      "version": "1.0.30",
+      "version": "1.0.31",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.30/HeffemAcademy.dll",
-      "sha256": "1175555654a24cc743cda281cee4c03ff9a1235257067ddb692c185a465c3ce8",
-      "size": 9421312,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.31/HeffemAcademy.dll",
+      "sha256": "f8511e0b1934677f0e90e023da4fe5f269b38c7fd646e20a022aa0dea945b353",
+      "size": 9421824,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Moins de fausses pauses juste après le chargement d'une partie. Un frère ou une sœur parti de l'académie n'apparaît plus sur la fiche de l'enfant. Mac : premier pas pour rejoindre la partie en ligne d'un autre joueur.",
-      "messageEn": "Fewer false pauses right after loading a save. A sibling who left the academy is no longer shown on the kid's card. Mac: first support for joining another player's online game."
+      "messageFr": "Corrigé : un plantage possible du jeu depuis les dernières mises à jour.",
+      "messageEn": "Fixed a possible game crash since the last updates."
     },
     "tirage": {
-      "version": "0.6.40",
+      "version": "0.6.41",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.40/HeffemTirage.dll",
-      "sha256": "8e9e735ca9f0d283f1fd5c16850764df9cd81632d127565efaf19b81ec61c536",
-      "size": 2775552,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.41/HeffemTirage.dll",
+      "sha256": "4c59ccac8196b35a711e791c0e3d2483b8b719b9e9dab0c707ee4bab874c581d",
+      "size": 2776064,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Plus de pause pendant la création d'une nouvelle carrière. Mac : message clair, et premier pas, quand on rejoint la partie en ligne d'un autre joueur.",
-      "messageEn": "No more pause while creating a new career. Mac: clear message, and first support, when joining another player's online game."
+      "messageFr": "Corrigé : un plantage possible du jeu depuis les dernières mises à jour.",
+      "messageEn": "Fixed a possible game crash since the last updates."
     }
   }
 }
