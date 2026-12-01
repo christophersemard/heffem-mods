@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-01T23:00:58Z",
+  "published": "2026-12-01T23:25:41Z",
   "mods": {
     "academy": {
-      "version": "1.0.33",
+      "version": "1.0.34",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.33/HeffemAcademy.dll",
-      "sha256": "187a6164b99a1e180761ba731b7cd8920f3f16cad9e25e32b7855b38ccf09e06",
-      "size": 9438208,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.34/HeffemAcademy.dll",
+      "sha256": "5d2d0841b42067524bcb9ce6097332f781f0478dddbb5c0c7c51369cfa33da9a",
+      "size": 9439232,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne : l'invité retrouve les options qui ne concernent que lui (rapport, langue, touche, animations).",
-      "messageEn": "Online games: the guest can again use the options that only concern them (report, language, key, animations)."
+      "messageFr": "Origines plus crédibles pour les jeunes de certains pays.",
+      "messageEn": "More believable origins for some countries' youngsters."
     },
     "tirage": {
       "version": "0.6.42",
