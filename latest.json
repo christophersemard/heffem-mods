@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-01T19:08:18Z",
+  "published": "2026-12-01T19:52:56Z",
   "mods": {
     "academy": {
       "version": "1.0.31",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed a possible game crash since the last updates."
     },
     "direction": {
-      "version": "0.3.1",
+      "version": "0.3.2",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.3.1/HeffemDirection.dll",
-      "sha256": "982661ae1b694fec557b399a4dbfb31c57903cd7efcbbb2ba70e27a4d2aa135e",
-      "size": 7119360,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.3.2/HeffemDirection.dll",
+      "sha256": "b8f36f7830a91f4f440c0f0f53137d2d945626113448b66b051a0556d14865c2",
+      "size": 7127040,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Un club sans stade, ou qui partage le sien, peut chercher un stade à louer, négocier le bail et emménager ; un locataire peut aussi racheter son stade à la ville. Page Stade réorganisée : agrandir, racheter et construire côte à côte, chacun avec un avis clair. Illustrations isométriques dans tout le mod : installations, mairie, région, salle du conseil, assemblée, chantiers. Installations, écrans de financement, président et fédération refaits. Les investissements apparaissent parmi les chantiers. Corrections : boutons sans effet dans certaines fenêtres, fenêtres qui restaient ouvertes après une action, listes qui passaient en cartes. Équilibrage et nombreuses corrections.",
-      "messageEn": "Clubs without a ground, or sharing one, can look for a stadium to rent, negotiate the lease and move in; tenants can also buy their ground from the city. Stadium page reorganised: expand, buy and build side by side, each with a clear verdict. Isometric illustrations across the mod: facilities, town hall, region, board room, assembly, works. Facilities, funding screens, the chairman and the federation redesigned. Investments now appear among the works. Fixes: buttons that did nothing in some windows, windows staying open after an action, lists turning into cards. Balance tweaks and many fixes."
+      "messageFr": "Correction : les négociations avec les sponsors ne s'ouvraient pas pour les clubs d'Espagne, du Portugal, de Grèce, de Chypre, de Turquie et d'Europe centrale. Les demandes au conseil accordées tout de suite (réserve…) ne sont plus annoncées comme perdues. Cartes du président, de la fédération et de la mairie plus claires. Fondation : modeste, active et ambitieuse ont maintenant des effets différents. Mac : une sonde en lecture seule pour préparer la prise en charge complète. Nombreuses corrections.",
+      "messageEn": "Fix: sponsor talks could not open for clubs in Spain, Portugal, Greece, Cyprus, Turkey and Central Europe. Board requests granted at once (reserve team…) are no longer reported as dropped. Clearer chairman, federation and city cards. Foundation programmes: modest, active and ambitious now have different effects. Mac: a read-only probe to prepare full Mac support. Many fixes."
     }
   }
 }
