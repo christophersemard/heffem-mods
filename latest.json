@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-01T14:34:11Z",
+  "published": "2026-12-01T19:08:18Z",
   "mods": {
     "academy": {
       "version": "1.0.31",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed a possible game crash since the last updates."
     },
     "direction": {
-      "version": "0.3.0",
+      "version": "0.3.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.3.0/HeffemDirection.dll",
-      "sha256": "f410acc6eaa6012ed45d03849e70c0dd69b136f049a00266f3afea63516b6924",
-      "size": 6849536,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.3.1/HeffemDirection.dll",
+      "sha256": "982661ae1b694fec557b399a4dbfb31c57903cd7efcbbb2ba70e27a4d2aa135e",
+      "size": 7119360,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Quand le jeu lance un nouveau stade pour ton club, Front Office te demande maintenant si tu le soutiens ou si tu mets ton veto, puis suit le projet. Rachats : le mod voit quand le président veut partir, et tu peux alors monter au capital jusqu'à la majorité. Petits clubs : bénévoles à la direction, stand les jours de match, collecte locale, un club parent à chercher, activités à l'échelle du club. Programmes régionaux. Un club locataire peut demander des travaux à la ville, partagés selon son poids dans le stade. Bassin de supporters sur la carte du Territoire. Nouvelles icônes pour les investissements, la fondation, les leviers supporters et les boutiques. Options en deux colonnes. Rapports automatiques plus complets. Ajustements d'équilibrage et nombreux correctifs.",
-      "messageEn": "When the game launches a new stadium for your club, Front Office now asks whether you back it or veto it, then follows the project. Takeovers: the mod sees when the chairman wants out, and you can then buy into the club up to a majority. Small clubs: volunteers in the boardroom, a stall on matchdays, local fundraising, a parent club to look for, and activities on the scale of the club. Regional programmes. Tenant clubs can ask the city for works, shared according to their weight at the ground. Supporter catchment on the Territory map. New icons for investments, the foundation, supporter policies and stores. Options in two columns. Smarter auto reports. Balance tweaks and many fixes."
+      "messageFr": "Un club sans stade, ou qui partage le sien, peut chercher un stade à louer, négocier le bail et emménager ; un locataire peut aussi racheter son stade à la ville. Page Stade réorganisée : agrandir, racheter et construire côte à côte, chacun avec un avis clair. Illustrations isométriques dans tout le mod : installations, mairie, région, salle du conseil, assemblée, chantiers. Installations, écrans de financement, président et fédération refaits. Les investissements apparaissent parmi les chantiers. Corrections : boutons sans effet dans certaines fenêtres, fenêtres qui restaient ouvertes après une action, listes qui passaient en cartes. Équilibrage et nombreuses corrections.",
+      "messageEn": "Clubs without a ground, or sharing one, can look for a stadium to rent, negotiate the lease and move in; tenants can also buy their ground from the city. Stadium page reorganised: expand, buy and build side by side, each with a clear verdict. Isometric illustrations across the mod: facilities, town hall, region, board room, assembly, works. Facilities, funding screens, the chairman and the federation redesigned. Investments now appear among the works. Fixes: buttons that did nothing in some windows, windows staying open after an action, lists turning into cards. Balance tweaks and many fixes."
     }
   }
 }
