@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-11-30T23:39:40Z",
+  "published": "2026-12-01T01:13:38Z",
   "mods": {
     "academy": {
-      "version": "1.0.29",
+      "version": "1.0.30",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.29/HeffemAcademy.dll",
-      "sha256": "95ccd9af5b49d55b748c3cecbfad5b53ce9c4012ca1cba5025d540337cfc66b7",
-      "size": 9418752,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.30/HeffemAcademy.dll",
+      "sha256": "1175555654a24cc743cda281cee4c03ff9a1235257067ddb692c185a465c3ce8",
+      "size": 9421312,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : l'académie qui perdait ses données au rechargement de certaines parties qui utilisent aussi le Tirage des Nations. En ligne : les invités reçoivent maintenant les bulles de l'académie pour leur club. Les bulles se ferment toutes seules. Les événements rares ne reviennent plus trop souvent. Arabe : le menu Heffem est lisible.",
-      "messageEn": "Fixed the academy losing its data after reloading some saves that also use Nations Draw. Online: guests now get the academy pop-ups for their club. Pop-ups now close on their own. Rare events no longer come back too often. Arabic: the Heffem menu is readable."
+      "messageFr": "Moins de fausses pauses juste après le chargement d'une partie. Un frère ou une sœur parti de l'académie n'apparaît plus sur la fiche de l'enfant. Mac : premier pas pour rejoindre la partie en ligne d'un autre joueur.",
+      "messageEn": "Fewer false pauses right after loading a save. A sibling who left the academy is no longer shown on the kid's card. Mac: first support for joining another player's online game."
     },
     "tirage": {
-      "version": "0.6.39",
+      "version": "0.6.40",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.39/HeffemTirage.dll",
-      "sha256": "053ca41ae9a1555d064b5c906f4f5685ce06b7ecef0500f47587b45530ee9a05",
-      "size": 2769408,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.40/HeffemTirage.dll",
+      "sha256": "8e9e735ca9f0d283f1fd5c16850764df9cd81632d127565efaf19b81ec61c536",
+      "size": 2775552,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : un conflit avec Academy Manager qui pouvait faire perdre ses données à l'académie au rechargement d'une partie. Arabe : le menu Heffem est lisible.",
-      "messageEn": "Fixed a conflict with Academy Manager that could make the academy lose its data after reloading a save. Arabic: the Heffem menu is readable."
+      "messageFr": "Plus de pause pendant la création d'une nouvelle carrière. Mac : message clair, et premier pas, quand on rejoint la partie en ligne d'un autre joueur.",
+      "messageEn": "No more pause while creating a new career. Mac: clear message, and first support, when joining another player's online game."
     }
   }
 }
