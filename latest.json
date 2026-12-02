@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T15:25:31Z",
+  "published": "2026-12-02T15:47:07Z",
   "mods": {
     "academy": {
       "version": "1.0.38",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.4",
+      "version": "0.4.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.4/HeffemDirection.dll",
-      "sha256": "ab0296dcf64512aabc805515a1c34d15e28302ab8b1d30a79f3f0ff4ec80f64d",
-      "size": 8138752,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.5/HeffemDirection.dll",
+      "sha256": "850849c79aa8c4bc490a71e88ebe73eb0e1afae2d4de45a360306395eb35b520",
+      "size": 8281088,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Correction : certaines affiliations de clubs étaient prises pour des équipes B. Corrections.",
-      "messageEn": "Fix: some clubs' affiliations were mistaken for B teams. Fixes."
+      "messageFr": "Nouveau : l'affluence saison par saison et match par match dans la Billetterie. Les groupes de supporters réagissent aux hausses de prix, et leurs actions s'ouvrent dans une fenêtre, une nouvelle action par mois et par groupe. Les objectifs des sponsors suivent ce qu'on attend du club. En club formateur, tu peux demander des prêts à ton club parent. Louer son stade rend la direction plus ouverte à un stade à soi. Bâtiments du club et ponts redessinés. Compatibilité avec d'autres mods. Corrections et équilibrage.",
+      "messageEn": "New: crowds season by season and home match by home match on the Ticketing page. Supporter groups now react to price rises, and their actions open in a single window, one new action a month per group. Sponsor objectives match what's expected of your club. As a feeder club, you can ask your parent club for loans. Renting your ground makes the board keener on a stadium of your own. Club buildings and bridges redrawn. Compatibility with other mods. Fixes and balancing."
     }
   }
 }
