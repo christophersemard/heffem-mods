@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T12:08:13Z",
+  "published": "2026-12-02T12:14:47Z",
   "mods": {
     "academy": {
       "version": "1.0.36",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.2",
+      "version": "0.4.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.2/HeffemDirection.dll",
-      "sha256": "d3a66974c77c9e694dbfc5787a975935c64f4f47375e1d579f2a7ded5f7a8dd5",
-      "size": 8136704,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.3/HeffemDirection.dll",
+      "sha256": "920a3c14bea65ab0666031a73d8b696aea089de2e3cf47d00ddaa8130c12fe97",
+      "size": 8138752,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : les villes traversées par un fleuve l'ont maintenant, avec ses ponts, et des quais dans les grandes villes. Huit nouveaux déboires dans la vie du club, où chaque choix a un prix, et un peu plus d'événements chaque saison. Les candidats du staff de direction ont des noms de ton pays, pris dans le jeu. Front Office est maintenant entièrement traduisible : les fichiers de langue sont fournis. Corrections.",
-      "messageEn": "New: cities with a river now have one, with bridges, and quays in big cities. Eight new mishaps in the club's daily life where every choice has a cost, and a couple more events each season. Boardroom candidates now get names from your country, taken from the game. Front Office can now be fully translated: the language files are included. Fixes."
+      "messageFr": "Nouveau : en club formateur, tu peux demander à ton club parent d'ajouter les prêts au lien. Les clubs que tu affilies avec Front Office reçoivent un versement annuel inscrit dans l'affiliation du jeu, visible sur son écran. Corrections.",
+      "messageEn": "New: as a feeder club, you can ask your parent club to add loans to the link. Clubs you link with through Front Office now get a yearly payment written into the game's affiliation, visible on the game's screen. Fixes."
     }
   }
 }
