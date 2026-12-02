@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-02T10:51:38Z",
+  "published": "2026-12-02T12:08:13Z",
   "mods": {
     "academy": {
-      "version": "1.0.35",
+      "version": "1.0.36",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.35/HeffemAcademy.dll",
-      "sha256": "f185586a02e4fb5bd58e101dca27387a4eedd7a72d2529edbb3b2e591b482460",
-      "size": 9445888,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.36/HeffemAcademy.dll",
+      "sha256": "461fd595aa4d826f47d2714ad72a5c4afb6e2e685661ced1e5d0016de45202ad",
+      "size": 9448448,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le responsable des jeunes affiché et utilisé est maintenant la bonne personne. Les enfants de l'académie venus de pays où les joueurs ont un nom usuel (Brésil, Corée...) peuvent en recevoir un, et ne gardent plus celui du jeune qu'ils remplacent. Une nouvelle carrière ne reprend plus l'académie d'une ancienne partie. L'académie est prête plus vite après le chargement.",
-      "messageEn": "The Head of Youth Development shown and used is now the right person. Academy kids from countries where players go by a common name (Brazil, Korea...) can get one, and no longer keep the name of the youngster they replaced. Starting a new career no longer brings back an old save's academy. The academy is ready faster after loading."
+      "messageFr": "Corrigé : certains clubs liés à un autre club par le jeu étaient pris pour son équipe B, sans académie.",
+      "messageEn": "Fixed: some clubs linked to another club by the game were wrongly treated as its B team, without an academy."
     },
     "tirage": {
-      "version": "0.6.42",
+      "version": "0.6.43",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.42/HeffemTirage.dll",
-      "sha256": "402c0f48c1425fe91395fef3f9547dbd91eaa4f790e57c1cd4379bcbfe562266",
-      "size": 2782720,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.43/HeffemTirage.dll",
+      "sha256": "eb8b8c1e1e4ab45c4f843b96b17a6a12b62298b7b9710e0456e92e8047fab46c",
+      "size": 2784256,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne : l'invité a maintenant un onglet Options (aide, rapport, langue, touche).",
-      "messageEn": "Online games: the guest now has an Options tab (help, report, language, key)."
+      "messageFr": "Onglet Championnats : une demande de championnat que le jeu ne montre plus n'est plus affichée comme programmée en fin de saison.",
+      "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
       "version": "0.4.2",
