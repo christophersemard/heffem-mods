@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-02T19:24:40Z",
+  "published": "2026-12-02T19:55:38Z",
   "mods": {
     "academy": {
-      "version": "1.0.39",
+      "version": "1.0.40",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.39/HeffemAcademy.dll",
-      "sha256": "7ec40b71a223286d76d39fdde2dddbdfce607e88cef8a4fec156722e1598f7f4",
-      "size": 9692672,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.40/HeffemAcademy.dll",
+      "sha256": "d46fcf58c766f2ae834f7c1ed362757885d2bef89dc09beb19fbd70e09d2cbd5",
+      "size": 9702400,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction hongroise, merci à Darkevil : choisis Magyar dans Options > Langue. Sur Mac, l'encart du staff dans Mon centre ne reste plus sur Lecture du staff : il montre les installations du club sur lesquelles l'académie s'appuie.",
-      "messageEn": "Hungarian translation, thanks to Darkevil: pick Magyar in Options > Language. On Mac, the staff panel in My centre no longer stays on Reading staff: it shows the club facilities the academy relies on there."
+      "messageFr": "Les recommandations du staff viennent maintenant d'un vrai membre de ton staff, nommé sur la fiche de l'enfant, et les Archives montrent ce que sont devenus ses choix. Corrigé : un enfant binational pouvait perdre sa propre nationalité à son arrivée dans le jeu.",
+      "messageEn": "Staff recommendations now come from a real member of your staff, named on the kid's profile, and the Archives show how their picks turned out. Fixed: a kid with two nationalities could lose his own when he arrived in the game."
     },
     "tirage": {
       "version": "0.6.43",
