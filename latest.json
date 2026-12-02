@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T20:56:08Z",
+  "published": "2026-12-02T21:08:29Z",
   "mods": {
     "academy": {
       "version": "1.0.40",
@@ -33,14 +33,14 @@
       "messageEn": "New: an accepted tour now plays real friendlies abroad, placed in your pre-season from your club's real fixtures, with a small map of the region on each offer. A new stadium's name can be sold for 10, 15 or 25 years as a real sponsorship deal, then it takes its regular name. The bank shows the loans still closed and what they need. Ticket price caps promised for a new stadium now really apply. Clubs using their parent club's facilities show them and can build their own. Goals moved to the right of the home page; town hall and region goals explain how to meet them. Fixes and balancing."
     },
     "amicaux": {
-      "version": "0.0.1",
+      "version": "0.0.2",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.1/HeffemFriendlies.dll",
-      "sha256": "3e7dca550d6bce9ea03b48d771b24a5ab373c43791994e1133f35ec9f76ce6dd",
-      "size": 2483200,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.2/HeffemFriendlies.dll",
+      "sha256": "ad789bf55f71d21a1746ebb0112f59a521d420627b77ff9348d8b48f74d83447",
+      "size": 2483712,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Première bêta. Organise tes amicaux depuis un calendrier de toute la saison : en série (clubs tirés au sort, qui acceptent toujours), un match contre le club de ton choix (il peut refuser), ou une tournée à l'étranger. Clubs de ton pays, des pays voisins ou d'ailleurs. Les amicaux coûtent ou rapportent selon la réputation, la distance et le lieu, versé une fois le match joué. Journal clair, guide, mises à jour automatiques.",
-      "messageEn": "First beta. Arrange your friendlies from a whole-season calendar: in series (drawn clubs that always accept), one match with the club of your choice (it may decline), or a tour abroad. Clubs from your country, neighbouring countries or anywhere. Friendlies cost or earn money depending on reputation, distance and venue, paid once played. Clear journal, guide, automatic updates."
+      "messageFr": "Les tournées ne prennent plus que des jours acceptés par le calendrier, avec un aperçu numéroté dans chaque case. Les listes de recherche s'ajustent à leurs résultats.",
+      "messageEn": "Tours only use days the calendar accepts, with a small numbered preview in each day. Search lists fit their results."
     }
   }
 }
