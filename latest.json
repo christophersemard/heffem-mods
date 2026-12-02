@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T19:55:38Z",
+  "published": "2026-12-02T20:56:08Z",
   "mods": {
     "academy": {
       "version": "1.0.40",
@@ -31,6 +31,16 @@
       "minLoader": "BepInEx 6 be.793",
       "messageFr": "Nouveau : une tournée acceptée joue de vrais amicaux à l'étranger, placés dans ta préparation d'après le vrai calendrier du club, avec une petite carte de la région sur chaque offre. Le nom d'un stade neuf se vend pour 10, 15 ou 25 ans en vrai contrat de sponsor, puis il prend son nom normal. La banque montre les prêts encore fermés et ce qu'il leur faut. Le plafond des prix promis pour un stade neuf s'applique pour de vrai. Un club qui utilise les installations de son club parent les affiche et peut construire les siennes. Objectifs à droite de l'accueil ; ceux de la mairie et de la région expliquent comment les tenir. Corrections et équilibrage.",
       "messageEn": "New: an accepted tour now plays real friendlies abroad, placed in your pre-season from your club's real fixtures, with a small map of the region on each offer. A new stadium's name can be sold for 10, 15 or 25 years as a real sponsorship deal, then it takes its regular name. The bank shows the loans still closed and what they need. Ticket price caps promised for a new stadium now really apply. Clubs using their parent club's facilities show them and can build their own. Goals moved to the right of the home page; town hall and region goals explain how to meet them. Fixes and balancing."
+    },
+    "amicaux": {
+      "version": "0.0.1",
+      "dll": "HeffemFriendlies.dll",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.1/HeffemFriendlies.dll",
+      "sha256": "3e7dca550d6bce9ea03b48d771b24a5ab373c43791994e1133f35ec9f76ce6dd",
+      "size": 2483200,
+      "minLoader": "BepInEx 6 be.793",
+      "messageFr": "Première bêta. Organise tes amicaux depuis un calendrier de toute la saison : en série (clubs tirés au sort, qui acceptent toujours), un match contre le club de ton choix (il peut refuser), ou une tournée à l'étranger. Clubs de ton pays, des pays voisins ou d'ailleurs. Les amicaux coûtent ou rapportent selon la réputation, la distance et le lieu, versé une fois le match joué. Journal clair, guide, mises à jour automatiques.",
+      "messageEn": "First beta. Arrange your friendlies from a whole-season calendar: in series (drawn clubs that always accept), one match with the club of your choice (it may decline), or a tour abroad. Clubs from your country, neighbouring countries or anywhere. Friendlies cost or earn money depending on reputation, distance and venue, paid once played. Clear journal, guide, automatic updates."
     }
   }
 }
