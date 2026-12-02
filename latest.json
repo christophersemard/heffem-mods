@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T22:00:12Z",
+  "published": "2026-12-02T22:54:18Z",
   "mods": {
     "academy": {
       "version": "1.0.41",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.6",
+      "version": "0.4.7",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.6/HeffemDirection.dll",
-      "sha256": "291328da576f7503772a213fd872be8d4abeae90cde0d233256d9772a1b0f968",
-      "size": 8536576,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.7/HeffemDirection.dll",
+      "sha256": "291e36c9f38f5fb1f501c699443a46b121803ea70884af7c94475bdd82710710",
+      "size": 8610816,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : une tournée acceptée joue de vrais amicaux à l'étranger, placés dans ta préparation d'après le vrai calendrier du club, avec une petite carte de la région sur chaque offre. Le nom d'un stade neuf se vend pour 10, 15 ou 25 ans en vrai contrat de sponsor, puis il prend son nom normal. La banque montre les prêts encore fermés et ce qu'il leur faut. Le plafond des prix promis pour un stade neuf s'applique pour de vrai. Un club qui utilise les installations de son club parent les affiche et peut construire les siennes. Objectifs à droite de l'accueil ; ceux de la mairie et de la région expliquent comment les tenir. Corrections et équilibrage.",
-      "messageEn": "New: an accepted tour now plays real friendlies abroad, placed in your pre-season from your club's real fixtures, with a small map of the region on each offer. A new stadium's name can be sold for 10, 15 or 25 years as a real sponsorship deal, then it takes its regular name. The bank shows the loans still closed and what they need. Ticket price caps promised for a new stadium now really apply. Clubs using their parent club's facilities show them and can build their own. Goals moved to the right of the home page; town hall and region goals explain how to meet them. Fixes and balancing."
+      "messageFr": "Nouveau : prête des joueurs à tes clubs satellites pendant le mercato, en réglant la durée et la part du salaire de chacun, avec sa chance d'accepter. Satellites : apporte ou retire de l'argent, améliore leurs installations par des chantiers qui prennent du temps, davantage de satellites quand ton club grandit. Une nouvelle dans la messagerie quand un chantier, un contrat, un programme ou un prêt se termine, et une inauguration à la fin de tes travaux. Survole les courbes pour lire leurs valeurs. Les noms de club ouvrent leur page dans le jeu. Corrections et équilibrage.",
+      "messageEn": "New: loan players to your satellite clubs during the transfer window, picking each player's length and wage share, with their chance to accept shown. Satellites: put money in or take it out, improve their facilities through works that take time, more satellites as your club grows. A news message in the inbox when works, deals, programmes or loans end, and an opening ceremony when your works are done. Hover over charts to read their values. Club names open their page in the game. Fixes and balancing."
     },
     "amicaux": {
       "version": "0.0.2",
