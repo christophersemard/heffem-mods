@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T17:19:21Z",
+  "published": "2026-12-02T19:24:40Z",
   "mods": {
     "academy": {
       "version": "1.0.39",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.5",
+      "version": "0.4.6",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.5/HeffemDirection.dll",
-      "sha256": "850849c79aa8c4bc490a71e88ebe73eb0e1afae2d4de45a360306395eb35b520",
-      "size": 8281088,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.6/HeffemDirection.dll",
+      "sha256": "291328da576f7503772a213fd872be8d4abeae90cde0d233256d9772a1b0f968",
+      "size": 8536576,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : l'affluence saison par saison et match par match dans la Billetterie. Les groupes de supporters réagissent aux hausses de prix, et leurs actions s'ouvrent dans une fenêtre, une nouvelle action par mois et par groupe. Les objectifs des sponsors suivent ce qu'on attend du club. En club formateur, tu peux demander des prêts à ton club parent. Louer son stade rend la direction plus ouverte à un stade à soi. Bâtiments du club et ponts redessinés. Compatibilité avec d'autres mods. Corrections et équilibrage.",
-      "messageEn": "New: crowds season by season and home match by home match on the Ticketing page. Supporter groups now react to price rises, and their actions open in a single window, one new action a month per group. Sponsor objectives match what's expected of your club. As a feeder club, you can ask your parent club for loans. Renting your ground makes the board keener on a stadium of your own. Club buildings and bridges redrawn. Compatibility with other mods. Fixes and balancing."
+      "messageFr": "Nouveau : une tournée acceptée joue de vrais amicaux à l'étranger, placés dans ta préparation d'après le vrai calendrier du club, avec une petite carte de la région sur chaque offre. Le nom d'un stade neuf se vend pour 10, 15 ou 25 ans en vrai contrat de sponsor, puis il prend son nom normal. La banque montre les prêts encore fermés et ce qu'il leur faut. Le plafond des prix promis pour un stade neuf s'applique pour de vrai. Un club qui utilise les installations de son club parent les affiche et peut construire les siennes. Objectifs à droite de l'accueil ; ceux de la mairie et de la région expliquent comment les tenir. Corrections et équilibrage.",
+      "messageEn": "New: an accepted tour now plays real friendlies abroad, placed in your pre-season from your club's real fixtures, with a small map of the region on each offer. A new stadium's name can be sold for 10, 15 or 25 years as a real sponsorship deal, then it takes its regular name. The bank shows the loans still closed and what they need. Ticket price caps promised for a new stadium now really apply. Clubs using their parent club's facilities show them and can build their own. Goals moved to the right of the home page; town hall and region goals explain how to meet them. Fixes and balancing."
     }
   }
 }
