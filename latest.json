@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-02T21:08:29Z",
+  "published": "2026-12-02T22:00:12Z",
   "mods": {
     "academy": {
-      "version": "1.0.40",
+      "version": "1.0.41",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.40/HeffemAcademy.dll",
-      "sha256": "d46fcf58c766f2ae834f7c1ed362757885d2bef89dc09beb19fbd70e09d2cbd5",
-      "size": 9702400,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.41/HeffemAcademy.dll",
+      "sha256": "2a7ff7b78222d00d8c1a3694ae4d6e02c608a95ae1720f2b04a4ec72e2b41f6b",
+      "size": 9705472,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les recommandations du staff viennent maintenant d'un vrai membre de ton staff, nommé sur la fiche de l'enfant, et les Archives montrent ce que sont devenus ses choix. Corrigé : un enfant binational pouvait perdre sa propre nationalité à son arrivée dans le jeu.",
-      "messageEn": "Staff recommendations now come from a real member of your staff, named on the kid's profile, and the Archives show how their picks turned out. Fixed: a kid with two nationalities could lose his own when he arrived in the game."
+      "messageFr": "Corrigé : en partie en ligne, l'hôte n'a plus une fenêtre de repérage chaque fois qu'un autre joueur observe un de ses enfants.",
+      "messageEn": "Fixed: in online games, the host no longer gets a scouting window each time another player watches one of their kids."
     },
     "tirage": {
       "version": "0.6.43",
