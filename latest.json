@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-02T12:14:47Z",
+  "published": "2026-12-02T12:33:21Z",
   "mods": {
     "academy": {
-      "version": "1.0.36",
+      "version": "1.0.37",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.36/HeffemAcademy.dll",
-      "sha256": "461fd595aa4d826f47d2714ad72a5c4afb6e2e685661ced1e5d0016de45202ad",
-      "size": 9448448,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.37/HeffemAcademy.dll",
+      "sha256": "9b735eb72e7213d8102ac270c33f2ed466fb9ce287c8e8633aa3f38b5992069c",
+      "size": 9446912,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : certains clubs liés à un autre club par le jeu étaient pris pour son équipe B, sans académie.",
-      "messageEn": "Fixed: some clubs linked to another club by the game were wrongly treated as its B team, without an academy."
+      "messageFr": "Les équipes B sont maintenant reconnues par le type d'affiliation du jeu : les clubs liés autrement à un plus grand club retrouvent leur académie.",
+      "messageEn": "B teams are now recognised by the game's own affiliation type: clubs with another kind of link to a bigger club get their academy back."
     },
     "tirage": {
       "version": "0.6.43",
