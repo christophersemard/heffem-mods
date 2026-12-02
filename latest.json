@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T12:33:21Z",
+  "published": "2026-12-02T12:40:12Z",
   "mods": {
     "academy": {
       "version": "1.0.37",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.3",
+      "version": "0.4.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.3/HeffemDirection.dll",
-      "sha256": "920a3c14bea65ab0666031a73d8b696aea089de2e3cf47d00ddaa8130c12fe97",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.4/HeffemDirection.dll",
+      "sha256": "ab0296dcf64512aabc805515a1c34d15e28302ab8b1d30a79f3f0ff4ec80f64d",
       "size": 8138752,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : en club formateur, tu peux demander à ton club parent d'ajouter les prêts au lien. Les clubs que tu affilies avec Front Office reçoivent un versement annuel inscrit dans l'affiliation du jeu, visible sur son écran. Corrections.",
-      "messageEn": "New: as a feeder club, you can ask your parent club to add loans to the link. Clubs you link with through Front Office now get a yearly payment written into the game's affiliation, visible on the game's screen. Fixes."
+      "messageFr": "Correction : certaines affiliations de clubs étaient prises pour des équipes B. Corrections.",
+      "messageEn": "Fix: some clubs' affiliations were mistaken for B teams. Fixes."
     }
   }
 }
