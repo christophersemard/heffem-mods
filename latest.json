@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-02T09:38:02Z",
+  "published": "2026-12-02T09:41:13Z",
   "mods": {
     "academy": {
-      "version": "1.0.34",
+      "version": "1.0.35",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.34/HeffemAcademy.dll",
-      "sha256": "5d2d0841b42067524bcb9ce6097332f781f0478dddbb5c0c7c51369cfa33da9a",
-      "size": 9439232,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.35/HeffemAcademy.dll",
+      "sha256": "f185586a02e4fb5bd58e101dca27387a4eedd7a72d2529edbb3b2e591b482460",
+      "size": 9445888,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Origines plus crédibles pour les jeunes de certains pays.",
-      "messageEn": "More believable origins for some countries' youngsters."
+      "messageFr": "Le responsable des jeunes affiché et utilisé est maintenant la bonne personne. Les enfants de l'académie venus de pays où les joueurs ont un nom usuel (Brésil, Corée...) peuvent en recevoir un, et ne gardent plus celui du jeune qu'ils remplacent. Une nouvelle carrière ne reprend plus l'académie d'une ancienne partie. L'académie est prête plus vite après le chargement.",
+      "messageEn": "The Head of Youth Development shown and used is now the right person. Academy kids from countries where players go by a common name (Brazil, Korea...) can get one, and no longer keep the name of the youngster they replaced. Starting a new career no longer brings back an old save's academy. The academy is ready faster after loading."
     },
     "tirage": {
       "version": "0.6.42",
