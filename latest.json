@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T00:28:01Z",
+  "published": "2026-12-02T09:38:02Z",
   "mods": {
     "academy": {
       "version": "1.0.34",
@@ -23,14 +23,14 @@
       "messageEn": "Online games: the guest now has an Options tab (help, report, language, key)."
     },
     "direction": {
-      "version": "0.4.0",
+      "version": "0.4.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.0/HeffemDirection.dll",
-      "sha256": "a7fda499679fce5651b596cfd0e79c788d6329ff9ca18b75d31a10ad51788a0d",
-      "size": 7413248,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.1/HeffemDirection.dll",
+      "sha256": "9a490dd936d47040486872536aee863b923f344e96cc0dfd2cc600d318da7ee3",
+      "size": 7511040,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : la présidence des clubs qui appartiennent à leurs membres (élections, campagne, réélection sur ton bilan). Ta fortune personnelle te suit de club en club : épargne, placements, actions, et argent à investir dans ton club. Entrée en bourse pour les clubs qui le peuvent. Les membres du club : cotisations et campagnes d'adhésion. Les groupes de supporters en tribune, chacun avec son écusson : des associations familiales aux ultras, avec leur humeur, leurs incidents, de nombreuses façons de les gérer (tifos de derby, déplacements, charte, auto-encadrement…) et le plan Leproux ; ils font désormais l'ambiance du stade. Conseil des supporters (obligatoire en Angleterre). Ratio UEFA du coût de l'effectif sur l'accueil. Noms de marques et d'entreprises de ton pays, sponsors de paris selon les règles de chaque pays. Parties en ligne : les invités ont leur Front Office par celui de l'hôte (première version, vos retours sont les bienvenus). Corrections : un stade loué accueille les matchs déjà programmés d'un club sans stade ; un lien avec un club parent ne transforme plus ton club en équipe réserve, et le club parent verse désormais une somme chaque année ; les partenariats d'égal à égal ne passent plus pour des clubs parents ; les programmes nationaux et régionaux s'en tiennent à la durée payée, et les niveaux achetés tiennent même quand le jeu les redescend ; recharger une partie sans l'avoir sauvegardée remet Front Office dans l'état de cette sauvegarde. Nombreuses autres corrections.",
-      "messageEn": "New: run for president in member-owned clubs (elections, campaigns, re-election on your record). Your personal fortune now follows you from club to club: savings, investments, shares, and money you can put into your club. Stock market listing for the clubs that qualify. Club members: fees and membership drives. Supporter groups in the stands, each with its own badge: from family associations to ultras, with their moods, incidents, many ways to deal with them (derby tifos, away trips, codes of conduct, stewarding…) and the Leproux plan; they now drive the ground's atmosphere. Supporters' board (mandatory in England). UEFA squad cost ratio on the home page. Brand and company names from your country, betting sponsors following each country's rules. Online games: guests get their Front Office through the host's (first version, feedback welcome). Fixes: a leased ground now hosts the matches already scheduled for a club without a stadium; a parent club link no longer turns your club into a reserve team, and a parent club now pays a yearly fee; equal partnerships no longer show as parent clubs; national and regional programmes keep to the duration paid for, and the levels they buy now hold even when the game lowers them; reloading a save without saving brings Front Office back to that save. Many other fixes."
+      "messageFr": "Nouveau : ta ville redessinée, avec sa propre forme, des faubourgs le long des routes et bien plus de sortes de bâtiments selon le pays. Plus de petits événements de la vie du club. Pages plus claires : illustrations dans leurs blocs, propositions d'affiliation et clubs à démarcher au même endroit, écussons des supporters adverses à leurs couleurs. Passages de mois bien plus rapides. Correction : recharger une partie sans l'avoir sauvegardée remet bien Front Office dans l'état de cette sauvegarde. Autres corrections.",
+      "messageEn": "New: your city redrawn, with its own shape, suburbs along the roads and many more kinds of buildings depending on the country. More small events from the club's daily life. Clearer pages: illustrations inside their blocks, affiliation offers and clubs to approach in one place, rival clubs' supporter badges in their own colours. Much faster month changes. Fix: reloading a save without saving now reliably brings Front Office back to that save. Other fixes."
     }
   }
 }
