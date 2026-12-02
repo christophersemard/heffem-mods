@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-02T15:47:07Z",
+  "published": "2026-12-02T17:19:21Z",
   "mods": {
     "academy": {
-      "version": "1.0.38",
+      "version": "1.0.39",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.38/HeffemAcademy.dll",
-      "sha256": "cfcbab3ee2899be839f00e2174609ff21cf51a662995a72e8919532642c45391",
-      "size": 9451520,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.39/HeffemAcademy.dll",
+      "sha256": "7ec40b71a223286d76d39fdde2dddbdfce607e88cef8a4fec156722e1598f7f4",
+      "size": 9692672,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "La colonne Avis du staff s'appelle maintenant Potentiel, chaque lettre de la fourchette dans sa couleur. Les repérés vus jusqu'à B peuvent être retirés directement depuis la liste. Recruter coûte moins cher aux clubs semi-pros et amateurs, et pour les enfants que le staff ne voit pas très haut. Les clubs rivaux arrivent et lâchent les repérés au fil des mois. Le niveau actuel d'un enfant ne trahit plus son potentiel, et les précoces sont devenus un vrai pari. Plus de lignes en double dans la barre latérale.",
-      "messageEn": "The staff view column is now called Potential, with each letter of the range in its own colour. Scouted kids rated up to B can be dropped straight from the list. Signing kids costs less for semi-pro and amateur clubs, and for kids the staff doesn't rate highly. Rival clubs now come and go on scouted kids over the months. A kid's current level no longer gives his potential away, and early developers are now a real gamble. No more duplicate lines in the sidebar."
+      "messageFr": "Traduction hongroise, merci à Darkevil : choisis Magyar dans Options > Langue. Sur Mac, l'encart du staff dans Mon centre ne reste plus sur Lecture du staff : il montre les installations du club sur lesquelles l'académie s'appuie.",
+      "messageEn": "Hungarian translation, thanks to Darkevil: pick Magyar in Options > Language. On Mac, the staff panel in My centre no longer stays on Reading staff: it shows the club facilities the academy relies on there."
     },
     "tirage": {
       "version": "0.6.43",
