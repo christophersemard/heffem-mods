@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T15:14:42Z",
+  "published": "2026-12-03T15:45:53Z",
   "mods": {
     "academy": {
       "version": "1.0.42",
@@ -33,14 +33,14 @@
       "messageEn": "Satellite requirements now show your club's reputation as a number, on the game's worldwide scale. A club legend's death only concerns older legends. Notifications from several mods no longer overlap. Fixes."
     },
     "amicaux": {
-      "version": "0.0.4",
+      "version": "0.0.5",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.4/HeffemFriendlies.dll",
-      "sha256": "bfccbd27795a4821f9c91bb34896a3f33aa726a94ee8ee99b5b0ecb7daec0eea",
-      "size": 2489856,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.5/HeffemFriendlies.dll",
+      "sha256": "c32476f2f5d69d9ed55de806a6bbbdc583c9937a78a3d77143862601b02d4d6a",
+      "size": 2501120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : aucun adversaire trouvé pour les clubs créés avec l'éditeur.",
-      "messageEn": "Fixed: no opponent found for clubs created with the editor."
+      "messageFr": "Corrigé : plantage au démarrage sur Mac. Première version des amicaux sur Mac (bêta).",
+      "messageEn": "Fixed: crash at startup on Mac. First version of friendlies on Mac (beta)."
     }
   }
 }
