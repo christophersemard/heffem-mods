@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T13:14:24Z",
+  "published": "2026-12-03T14:44:36Z",
   "mods": {
     "academy": {
       "version": "1.0.41",
@@ -33,14 +33,14 @@
       "messageEn": "Mac: satellite clubs can now be bought. Clearer messages when something isn't available. Reports carry more details to help fix issues. Fixes."
     },
     "amicaux": {
-      "version": "0.0.3",
+      "version": "0.0.4",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.3/HeffemFriendlies.dll",
-      "sha256": "5461304bdc42fd427a31b9e56c5375910047dfc97b3a8428a526c7779c574734",
-      "size": 2487808,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.4/HeffemFriendlies.dll",
+      "sha256": "bfccbd27795a4821f9c91bb34896a3f33aa726a94ee8ee99b5b0ecb7daec0eea",
+      "size": 2489856,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouvelle option : amicaux toujours acceptés (le club choisi ne refuse plus). Le mod a sa propre couleur : rouge.",
-      "messageEn": "New option: friendlies always accepted (the club you pick never declines). The mod now has its own colour: red."
+      "messageFr": "Corrigé : aucun adversaire trouvé pour les clubs créés avec l'éditeur.",
+      "messageEn": "Fixed: no opponent found for clubs created with the editor."
     }
   }
 }
