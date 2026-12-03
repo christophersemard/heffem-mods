@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T23:35:21Z",
+  "published": "2026-12-03T23:36:56Z",
   "mods": {
     "academy": {
       "version": "1.0.43",
@@ -33,14 +33,14 @@
       "messageEn": "Satellite clubs are now open to every top-flight club in the world, whatever the country, or to any club with a big worldwide reputation. On Mac, you can now loan players to your satellites. Fixes."
     },
     "amicaux": {
-      "version": "0.0.6",
+      "version": "0.0.7",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.6/HeffemFriendlies.dll",
-      "sha256": "179c4848b691537da28f6a9e440f95eb25321185f8d321b2e54b89258e7c5034",
-      "size": 2519552,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.7/HeffemFriendlies.dll",
+      "sha256": "e197f0b30ff4ab477876db0df9d5921caf47f408fe7b980647c2645468909089",
+      "size": 2524160,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : tournées dans ton pays (ta région ou une autre), et option pour limiter les tournées selon le niveau du club. Option d'essai multi : prépare aussi les amicaux des autres clubs humains.",
-      "messageEn": "New: tours in your own country (your region or another one), and an option to limit tours by club level. Multiplayer test option: plan the other human clubs' friendlies too."
+      "messageFr": "Corrigé : dans les parties à plusieurs managers, le mod pouvait se croire aux commandes du mauvais club et rester en attente.",
+      "messageEn": "Fixed: in saves with several managers, the mod could think the wrong club was in control and keep waiting."
     }
   }
 }
