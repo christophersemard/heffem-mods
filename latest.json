@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T18:45:25Z",
+  "published": "2026-12-03T18:51:46Z",
   "mods": {
     "academy": {
       "version": "1.0.42",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.4.10",
+      "version": "0.5.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.10/HeffemDirection.dll",
-      "sha256": "1bc3c2dff78d54fce4ca86d7a9a2b85cc0d2e1c80684bb625f9847bf9a107fe9",
-      "size": 8626176,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.5.0/HeffemDirection.dll",
+      "sha256": "941910bf4a4a906198cc94e9b6256b70361b6ed237c02f1bce481de967b1bc97",
+      "size": 8645120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les conditions des satellites montrent la réputation du club en chiffres, sur l'échelle mondiale du jeu. Le décès d'une légende ne concerne plus que les légendes âgées. Les bulles de plusieurs mods ne se chevauchent plus. Corrections.",
-      "messageEn": "Satellite requirements now show your club's reputation as a number, on the game's worldwide scale. A club legend's death only concerns older legends. Notifications from several mods no longer overlap. Fixes."
+      "messageFr": "Les clubs satellites sont ouverts à tous les clubs de première division du monde, quel que soit le pays, ou à tout club à grande réputation mondiale. Sur Mac, tu peux maintenant prêter des joueurs à tes satellites. Corrections.",
+      "messageEn": "Satellite clubs are now open to every top-flight club in the world, whatever the country, or to any club with a big worldwide reputation. On Mac, you can now loan players to your satellites. Fixes."
     },
     "amicaux": {
       "version": "0.0.6",
