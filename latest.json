@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-03T15:00:24Z",
+  "published": "2026-12-03T15:11:18Z",
   "mods": {
     "academy": {
-      "version": "1.0.41",
+      "version": "1.0.42",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.41/HeffemAcademy.dll",
-      "sha256": "2a7ff7b78222d00d8c1a3694ae4d6e02c608a95ae1720f2b04a4ec72e2b41f6b",
-      "size": 9705472,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.42/HeffemAcademy.dll",
+      "sha256": "815b06eacbd74e9023b909390d2f1623cf2f6ef102bdd7fd0f50a35a27a62cec",
+      "size": 9708032,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : en partie en ligne, l'hôte n'a plus une fenêtre de repérage chaque fois qu'un autre joueur observe un de ses enfants.",
-      "messageEn": "Fixed: in online games, the host no longer gets a scouting window each time another player watches one of their kids."
+      "messageFr": "Les notifications de plusieurs mods Heffem s'empilent proprement au lieu de se cacher. La fenêtre « le jeu n'a pas démarré la dernière fois » ne s'ouvre plus à tort quand le jeu met du temps à redémarrer.",
+      "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other. The \"game didn't start last time\" window no longer opens by mistake when the game takes long to restart itself."
     },
     "tirage": {
-      "version": "0.6.43",
+      "version": "0.6.44",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.43/HeffemTirage.dll",
-      "sha256": "eb8b8c1e1e4ab45c4f843b96b17a6a12b62298b7b9710e0456e92e8047fab46c",
-      "size": 2784256,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.44/HeffemTirage.dll",
+      "sha256": "d7219b45833e655a5e3df9e326ff6eb6204eddfaa41d5a453cf242f25e29f89f",
+      "size": 2789888,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Onglet Championnats : une demande de championnat que le jeu ne montre plus n'est plus affichée comme programmée en fin de saison.",
-      "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
+      "messageFr": "Les notifications de plusieurs mods Heffem s'empilent proprement au lieu de se cacher.",
+      "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
       "version": "0.4.9",
