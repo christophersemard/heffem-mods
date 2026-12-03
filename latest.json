@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-03T18:51:46Z",
+  "published": "2026-12-03T23:35:21Z",
   "mods": {
     "academy": {
-      "version": "1.0.42",
+      "version": "1.0.43",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.42/HeffemAcademy.dll",
-      "sha256": "815b06eacbd74e9023b909390d2f1623cf2f6ef102bdd7fd0f50a35a27a62cec",
-      "size": 9708032,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.43/HeffemAcademy.dll",
+      "sha256": "aca5ce2b903eb7e2e891003c2dbefa6b408e6b4249835d0a6c2a8fb18d1f9d4f",
+      "size": 9711616,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les notifications de plusieurs mods Heffem s'empilent proprement au lieu de se cacher. La fenêtre « le jeu n'a pas démarré la dernière fois » ne s'ouvre plus à tort quand le jeu met du temps à redémarrer.",
-      "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other. The \"game didn't start last time\" window no longer opens by mistake when the game takes long to restart itself."
+      "messageFr": "Changer de nom : tu peux maintenant retirer seulement le prénom ou seulement le nom. Corrigé : les mises à jour automatiques sous Linux (Proton).",
+      "messageEn": "Change name: you can now reroll just the first name or just the last name. Fixed: automatic updates on Linux (Proton)."
     },
     "tirage": {
       "version": "0.6.44",
