@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T14:44:36Z",
+  "published": "2026-12-03T15:00:24Z",
   "mods": {
     "academy": {
       "version": "1.0.41",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.8",
+      "version": "0.4.9",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.8/HeffemDirection.dll",
-      "sha256": "c37fa6d9dbfd1916888f1aa9103cb753fbc6fac8cbe8b9b16b62a68459df9346",
-      "size": 8620032,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.9/HeffemDirection.dll",
+      "sha256": "9d6de5033afa8ccc47e0044b79751bf648a88df9f1ac776236b1050dfc679b2d",
+      "size": 8623616,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mac : les clubs satellites peuvent maintenant être rachetés. Messages plus clairs quand une action n'est pas disponible. Les rapports contiennent plus de détails pour corriger les soucis. Corrections.",
-      "messageEn": "Mac: satellite clubs can now be bought. Clearer messages when something isn't available. Reports carry more details to help fix issues. Fixes."
+      "messageFr": "Stade neuf : les trois tailles proposées sont mieux réparties pour les plus grands clubs, et la direction dit clairement quand ce sont les emprunts du projet qui endetteraient le club. Un prêt du propriétaire, remboursable seulement à son départ, est montré comme tel et n'est plus compté comme une dette. Corrections.",
+      "messageEn": "New stadium: the three proposed sizes are better spread out for the biggest clubs, and the board says clearly when it's the project's own loans that would put the club in debt. An owner's loan, repayable only if the owner leaves, is shown as such and no longer counted as debt. Fixes."
     },
     "amicaux": {
       "version": "0.0.4",
