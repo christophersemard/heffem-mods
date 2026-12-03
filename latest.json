@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-02T22:54:18Z",
+  "published": "2026-12-03T10:41:54Z",
   "mods": {
     "academy": {
       "version": "1.0.41",
@@ -33,14 +33,14 @@
       "messageEn": "New: loan players to your satellite clubs during the transfer window, picking each player's length and wage share, with their chance to accept shown. Satellites: put money in or take it out, improve their facilities through works that take time, more satellites as your club grows. A news message in the inbox when works, deals, programmes or loans end, and an opening ceremony when your works are done. Hover over charts to read their values. Club names open their page in the game. Fixes and balancing."
     },
     "amicaux": {
-      "version": "0.0.2",
+      "version": "0.0.3",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.2/HeffemFriendlies.dll",
-      "sha256": "ad789bf55f71d21a1746ebb0112f59a521d420627b77ff9348d8b48f74d83447",
-      "size": 2483712,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.3/HeffemFriendlies.dll",
+      "sha256": "5461304bdc42fd427a31b9e56c5375910047dfc97b3a8428a526c7779c574734",
+      "size": 2487808,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les tournées ne prennent plus que des jours acceptés par le calendrier, avec un aperçu numéroté dans chaque case. Les listes de recherche s'ajustent à leurs résultats.",
-      "messageEn": "Tours only use days the calendar accepts, with a small numbered preview in each day. Search lists fit their results."
+      "messageFr": "Nouvelle option : amicaux toujours acceptés (le club choisi ne refuse plus). Le mod a sa propre couleur : rouge.",
+      "messageEn": "New option: friendlies always accepted (the club you pick never declines). The mod now has its own colour: red."
     }
   }
 }
