@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T10:41:54Z",
+  "published": "2026-12-03T13:14:24Z",
   "mods": {
     "academy": {
       "version": "1.0.41",
@@ -23,14 +23,14 @@
       "messageEn": "Leagues tab: a league request the game no longer shows is no longer listed as scheduled for season end."
     },
     "direction": {
-      "version": "0.4.7",
+      "version": "0.4.8",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.7/HeffemDirection.dll",
-      "sha256": "291e36c9f38f5fb1f501c699443a46b121803ea70884af7c94475bdd82710710",
-      "size": 8610816,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.4.8/HeffemDirection.dll",
+      "sha256": "c37fa6d9dbfd1916888f1aa9103cb753fbc6fac8cbe8b9b16b62a68459df9346",
+      "size": 8620032,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : prête des joueurs à tes clubs satellites pendant le mercato, en réglant la durée et la part du salaire de chacun, avec sa chance d'accepter. Satellites : apporte ou retire de l'argent, améliore leurs installations par des chantiers qui prennent du temps, davantage de satellites quand ton club grandit. Une nouvelle dans la messagerie quand un chantier, un contrat, un programme ou un prêt se termine, et une inauguration à la fin de tes travaux. Survole les courbes pour lire leurs valeurs. Les noms de club ouvrent leur page dans le jeu. Corrections et équilibrage.",
-      "messageEn": "New: loan players to your satellite clubs during the transfer window, picking each player's length and wage share, with their chance to accept shown. Satellites: put money in or take it out, improve their facilities through works that take time, more satellites as your club grows. A news message in the inbox when works, deals, programmes or loans end, and an opening ceremony when your works are done. Hover over charts to read their values. Club names open their page in the game. Fixes and balancing."
+      "messageFr": "Mac : les clubs satellites peuvent maintenant être rachetés. Messages plus clairs quand une action n'est pas disponible. Les rapports contiennent plus de détails pour corriger les soucis. Corrections.",
+      "messageEn": "Mac: satellite clubs can now be bought. Clearer messages when something isn't available. Reports carry more details to help fix issues. Fixes."
     },
     "amicaux": {
       "version": "0.0.3",
