@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T15:45:53Z",
+  "published": "2026-12-03T18:45:25Z",
   "mods": {
     "academy": {
       "version": "1.0.42",
@@ -33,14 +33,14 @@
       "messageEn": "Satellite requirements now show your club's reputation as a number, on the game's worldwide scale. A club legend's death only concerns older legends. Notifications from several mods no longer overlap. Fixes."
     },
     "amicaux": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.5/HeffemFriendlies.dll",
-      "sha256": "c32476f2f5d69d9ed55de806a6bbbdc583c9937a78a3d77143862601b02d4d6a",
-      "size": 2501120,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.6/HeffemFriendlies.dll",
+      "sha256": "179c4848b691537da28f6a9e440f95eb25321185f8d321b2e54b89258e7c5034",
+      "size": 2519552,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : plantage au démarrage sur Mac. Première version des amicaux sur Mac (bêta).",
-      "messageEn": "Fixed: crash at startup on Mac. First version of friendlies on Mac (beta)."
+      "messageFr": "Nouveau : tournées dans ton pays (ta région ou une autre), et option pour limiter les tournées selon le niveau du club. Option d'essai multi : prépare aussi les amicaux des autres clubs humains.",
+      "messageEn": "New: tours in your own country (your region or another one), and an option to limit tours by club level. Multiplayer test option: plan the other human clubs' friendlies too."
     }
   }
 }
