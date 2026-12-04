@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T16:26:54Z",
+  "published": "2026-12-04T17:00:09Z",
   "mods": {
     "academy": {
       "version": "1.0.45",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.1",
+      "version": "0.6.2",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.1/HeffemDirection.dll",
-      "sha256": "8e08296e4075029e9885d6e371384655a9c1a15c2057e01db7265c093dbfe3bc",
-      "size": 8748544,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.2/HeffemDirection.dll",
+      "sha256": "da8404f618ba4f35eaf1f616e05c6f76e166b5ad013da7ba1795fa83c8adc9c7",
+      "size": 8845824,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Bêta ouverte. Les affiliés peuvent être des clubs étrangers : pays voisins, liens de diaspora, marchés commerciaux, et de temps en temps une offre plus exotique. Un club qui refuse n'est plus reproposé de la saison. La première saison, la direction te laisse du temps avant de demander des engagements. Le début de saison de ton championnat est lu dans le jeu, et tu peux le régler toi-même dans les Options (chaque manager en ligne aussi). Les projets de stade du jeu sont détectés : veto possible dès l'annonce, et les travaux s'arrêtent dans le stade que tu quittes. Location de stade : les stades proches d'abord, et des tailles qui collent à ton public. Parties en ligne plus fluides. Corrections.",
-      "messageEn": "Open beta. Affiliates can now be foreign clubs: neighbouring countries, diaspora links, commercial markets, and now and then a more exotic offer. A club that turns you down won't be offered again this season. In your first season the board gives you time before asking for commitments. Your league's season start is read from the game, and you can set it yourself in Options (each online manager too). The game's own stadium projects are now detected: veto one as soon as it's announced, and works stop at the ground you're leaving. Ground leases: nearby grounds first, and sizes that suit your crowd. Smoother online games. Fixes."
+      "messageFr": "Élections du club : les clubs de membres suivent les dates d'élection du jeu, dans un nouvel onglet Élections. Présente-toi avec un programme de promesses (une par thème, seulement celles que ton club peut tenir), ou soutiens l'un des deux candidats. Le vainqueur juge ton travail sur son programme, avec un suivi chiffré. Les campagnes sont payées par les dons des membres et ta fortune, jamais par le club, et ton adversaire fait campagne lui aussi. En ligne : la carte et les comparatifs du championnat marchent chez l'invité. Corrections.",
+      "messageEn": "Club elections: members' clubs now follow the game's own election dates, in a new Elections tab. Stand with a programme of promises (one per theme, only ones your club can keep), or back one of the two candidates. Whoever wins judges your work on their programme, with progress shown in figures. Campaigns are paid by members' donations and your own fortune, never by the club, and your opponent campaigns too. Online: the map and league comparisons now work for guests. Fixes."
     },
     "amicaux": {
       "version": "0.1.1",
