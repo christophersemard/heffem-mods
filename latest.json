@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T19:50:55Z",
+  "published": "2026-12-04T19:59:20Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.9",
+      "version": "0.6.10",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.9/HeffemDirection.dll",
-      "sha256": "15b46e963c536e1dac7498fa919b7723e4ce500ed63192f183b2c6186d591c7c",
-      "size": 8870400,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.10/HeffemDirection.dll",
+      "sha256": "695067cb25ca3361838ee8c9bd0249c09b002a040437975f6ad66e23a2afb0a7",
+      "size": 8895488,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Campagnes de boutique rééquilibrées : leur coût suit tes ventes de produits dérivés, et le prix choisi change toujours le résultat. Les abonnés comptent maintenant l'audience que tu bâtis. En ligne : signature des sponsors et tournées de l'invité corrigées, vue de l'hôte plus légère.",
-      "messageEn": "Shop campaigns rebalanced: costs follow your merchandise sales, and the price you pick always changes the result. Followers now include the reach you build. Multiplayer: guest sponsor signing and tours fixed, lighter host view."
+      "messageFr": "Corrigé : les mises à jour automatiques pouvaient télécharger une nouvelle version sans jamais l'installer quand aucun autre mod Heffem n'était installé. Si tu restes bloqué sur une ancienne version, réinstalle une fois avec l'installateur ou le zip manuel.",
+      "messageEn": "Fixed: automatic updates could download a new version without ever installing it when no other Heffem mod was installed. If you're stuck on an old version, reinstall once with the installer or the manual zip."
     },
     "amicaux": {
       "version": "0.2.0",
