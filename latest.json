@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T12:16:59Z",
+  "published": "2026-12-04T14:08:49Z",
   "mods": {
     "academy": {
       "version": "1.0.43",
@@ -33,14 +33,14 @@
       "messageEn": "Academy youngsters from the area now win over the city and the region a little each pre-season (with the Academy mod). Small gestures for the city and the region: one a month. Stadium naming: a clear screen when no brand is interested, and new brands can turn up each season. Online games: your Front Office screens now load tab by tab. Fixes."
     },
     "amicaux": {
-      "version": "0.0.9",
+      "version": "0.1.0",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.9/HeffemFriendlies.dll",
-      "sha256": "7efe7a3da102acc113bfa305069c8c75e249fd91716414ec1c22a456eac26d4e",
-      "size": 2531328,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.1.0/HeffemFriendlies.dll",
+      "sha256": "1116bf92d4c5cd572256b36acd680932f05d6d0110db232c9505e37fad8b3a10",
+      "size": 2533376,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : jours décalés d'une colonne dans le calendrier.",
-      "messageEn": "Fixed: days shifted by one column in the calendar."
+      "messageFr": "Amélioré : choix des mois de la présélection plus rapide.",
+      "messageEn": "Improved: quicker month choice for the preselection."
     }
   }
 }
