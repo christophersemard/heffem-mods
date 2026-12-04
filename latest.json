@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T19:20:18Z",
+  "published": "2026-12-04T19:50:55Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.8",
+      "version": "0.6.9",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.8/HeffemDirection.dll",
-      "sha256": "3df4d76cacac4d9455863fb9654d5937b075de8ddde9936c827b0f24721eb822",
-      "size": 8865792,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.9/HeffemDirection.dll",
+      "sha256": "15b46e963c536e1dac7498fa919b7723e4ce500ed63192f183b2c6186d591c7c",
+      "size": 8870400,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Correction en ligne : l'invité peut de nouveau signer tous ses sponsors, et ses tournées trouvent aussi des adversaires à l'étranger. L'hôte envoie une vue bien plus légère.",
-      "messageEn": "Multiplayer fix: the guest can sign every sponsor deal again, and tours now find opponents abroad for the guest too. The host sends a much lighter view."
+      "messageFr": "Campagnes de boutique rééquilibrées : leur coût suit tes ventes de produits dérivés, et le prix choisi change toujours le résultat. Les abonnés comptent maintenant l'audience que tu bâtis. En ligne : signature des sponsors et tournées de l'invité corrigées, vue de l'hôte plus légère.",
+      "messageEn": "Shop campaigns rebalanced: costs follow your merchandise sales, and the price you pick always changes the result. Followers now include the reach you build. Multiplayer: guest sponsor signing and tours fixed, lighter host view."
     },
     "amicaux": {
       "version": "0.2.0",
