@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-03T23:36:56Z",
+  "published": "2026-12-04T00:02:57Z",
   "mods": {
     "academy": {
       "version": "1.0.43",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.5.0",
+      "version": "0.6.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.5.0/HeffemDirection.dll",
-      "sha256": "941910bf4a4a906198cc94e9b6256b70361b6ed237c02f1bce481de967b1bc97",
-      "size": 8645120,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.0/HeffemDirection.dll",
+      "sha256": "70ddc95a2d3fdce3fe164598a892c35bf36b5dd5bd822759ebaab8b8b128f2e1",
+      "size": 8665600,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les clubs satellites sont ouverts à tous les clubs de première division du monde, quel que soit le pays, ou à tout club à grande réputation mondiale. Sur Mac, tu peux maintenant prêter des joueurs à tes satellites. Corrections.",
-      "messageEn": "Satellite clubs are now open to every top-flight club in the world, whatever the country, or to any club with a big worldwide reputation. On Mac, you can now loan players to your satellites. Fixes."
+      "messageFr": "Les jeunes du coin à l'Académie rapprochent un peu le club de la ville et de la région à chaque reprise (avec le mod Académie). Petits gestes pour la ville et la région : un par mois. Naming du stade : un écran clair quand aucune marque ne se présente, et de nouvelles marques peuvent venir chaque saison. Parties en ligne : tes écrans Front Office arrivent onglet par onglet. Corrections.",
+      "messageEn": "Academy youngsters from the area now win over the city and the region a little each pre-season (with the Academy mod). Small gestures for the city and the region: one a month. Stadium naming: a clear screen when no brand is interested, and new brands can turn up each season. Online games: your Front Office screens now load tab by tab. Fixes."
     },
     "amicaux": {
       "version": "0.0.7",
