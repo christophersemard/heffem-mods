@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T11:54:49Z",
+  "published": "2026-12-04T12:16:59Z",
   "mods": {
     "academy": {
       "version": "1.0.43",
@@ -33,14 +33,14 @@
       "messageEn": "Academy youngsters from the area now win over the city and the region a little each pre-season (with the Academy mod). Small gestures for the city and the region: one a month. Stadium naming: a clear screen when no brand is interested, and new brands can turn up each season. Online games: your Front Office screens now load tab by tab. Fixes."
     },
     "amicaux": {
-      "version": "0.0.8",
+      "version": "0.0.9",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.8/HeffemFriendlies.dll",
-      "sha256": "acca350eda2dbda20b7488dcbddabaefdc94e4119ebd442e9d121052e0133b85",
-      "size": 2530816,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.0.9/HeffemFriendlies.dll",
+      "sha256": "7efe7a3da102acc113bfa305069c8c75e249fd91716414ec1c22a456eac26d4e",
+      "size": 2531328,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : présélection sur les jours de la semaine de ton choix. Équilibrage de l'argent des amicaux.",
-      "messageEn": "New: preselect friendlies on the weekdays of your choice. Balanced the money from friendlies."
+      "messageFr": "Corrigé : jours décalés d'une colonne dans le calendrier.",
+      "messageEn": "Fixed: days shifted by one column in the calendar."
     }
   }
 }
