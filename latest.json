@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T14:15:15Z",
+  "published": "2026-12-04T14:28:08Z",
   "mods": {
     "academy": {
       "version": "1.0.43",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.0",
+      "version": "0.6.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.0/HeffemDirection.dll",
-      "sha256": "70ddc95a2d3fdce3fe164598a892c35bf36b5dd5bd822759ebaab8b8b128f2e1",
-      "size": 8665600,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.1/HeffemDirection.dll",
+      "sha256": "8e08296e4075029e9885d6e371384655a9c1a15c2057e01db7265c093dbfe3bc",
+      "size": 8748544,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les jeunes du coin à l'Académie rapprochent un peu le club de la ville et de la région à chaque reprise (avec le mod Académie). Petits gestes pour la ville et la région : un par mois. Naming du stade : un écran clair quand aucune marque ne se présente, et de nouvelles marques peuvent venir chaque saison. Parties en ligne : tes écrans Front Office arrivent onglet par onglet. Corrections.",
-      "messageEn": "Academy youngsters from the area now win over the city and the region a little each pre-season (with the Academy mod). Small gestures for the city and the region: one a month. Stadium naming: a clear screen when no brand is interested, and new brands can turn up each season. Online games: your Front Office screens now load tab by tab. Fixes."
+      "messageFr": "Bêta ouverte. Les affiliés peuvent être des clubs étrangers : pays voisins, liens de diaspora, marchés commerciaux, et de temps en temps une offre plus exotique. Un club qui refuse n'est plus reproposé de la saison. La première saison, la direction te laisse du temps avant de demander des engagements. Le début de saison de ton championnat est lu dans le jeu, et tu peux le régler toi-même dans les Options (chaque manager en ligne aussi). Les projets de stade du jeu sont détectés : veto possible dès l'annonce, et les travaux s'arrêtent dans le stade que tu quittes. Location de stade : les stades proches d'abord, et des tailles qui collent à ton public. Parties en ligne plus fluides. Corrections.",
+      "messageEn": "Open beta. Affiliates can now be foreign clubs: neighbouring countries, diaspora links, commercial markets, and now and then a more exotic offer. A club that turns you down won't be offered again this season. In your first season the board gives you time before asking for commitments. Your league's season start is read from the game, and you can set it yourself in Options (each online manager too). The game's own stadium projects are now detected: veto one as soon as it's announced, and works stop at the ground you're leaving. Ground leases: nearby grounds first, and sizes that suit your crowd. Smoother online games. Fixes."
     },
     "amicaux": {
       "version": "0.1.1",

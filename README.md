@@ -17,6 +17,10 @@ Latest packages of each mod. These links never change: share them as they are. /
 <!-- downloads:tirage -->
 **Heffem Nations Draw** (0.6.44): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/tirage-latest/Heffem-Nations-Draw-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/tirage-latest/Heffem-Nations-Draw-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/tirage-latest/Heffem-Nations-Draw-Mac.zip)
 <!-- /downloads:tirage -->
+
+<!-- downloads:direction -->
+**Heffem Front Office** (0.6.1): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows.exe) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Mac.zip)
+<!-- /downloads:direction -->
 <!-- /downloads-section -->
 
 ## What's in here
