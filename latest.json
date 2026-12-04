@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T19:59:20Z",
+  "published": "2026-12-04T19:59:39Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -33,14 +33,14 @@
       "messageEn": "Fixed: automatic updates could download a new version without ever installing it when no other Heffem mod was installed. If you're stuck on an old version, reinstall once with the installer or the manual zip."
     },
     "amicaux": {
-      "version": "0.2.0",
+      "version": "0.2.1",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.2.0/HeffemFriendlies.dll",
-      "sha256": "131ea9b89e1b3577fef66ea6f2f24b147521225863a0e469201bca85c9ae84e5",
-      "size": 2588160,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.2.1/HeffemFriendlies.dll",
+      "sha256": "6296b0167b70964681063b9c9b38c2ad55a1fec965c61b06fcc09be69eaabb6f",
+      "size": 2613760,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : en ligne, l'invité ouvre Amicaux et organise ses propres amicaux. Nouveau : demande un amical à un autre joueur humain (mode Joueur).",
-      "messageEn": "New: online guests can open Friendlies and arrange their own friendlies. New: ask another human player for a friendly (Player mode)."
+      "messageFr": "Corrigé : les mises à jour automatiques pouvaient télécharger une nouvelle version sans jamais l'installer quand aucun autre mod Heffem n'était installé. Si tu restes bloqué sur une ancienne version, réinstalle une fois avec l'installateur ou le zip manuel.",
+      "messageEn": "Fixed: automatic updates could download a new version without ever installing it when no other Heffem mod was installed. If you're stuck on an old version, reinstall once with the installer or the manual zip."
     }
   }
 }
