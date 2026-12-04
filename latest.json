@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-04T17:00:09Z",
+  "published": "2026-12-04T17:08:56Z",
   "mods": {
     "academy": {
-      "version": "1.0.45",
+      "version": "1.0.46",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.45/HeffemAcademy.dll",
-      "sha256": "784c2238e3d641530bd15ef59b423de4dbd3d3b36b6da2e273834579c27703c9",
-      "size": 9738240,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.46/HeffemAcademy.dll",
+      "sha256": "fb6f124791cba255350001f2f4a73d49e363b60ad3ccde8471bcfa3b407f93c4",
+      "size": 9739264,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : le jeu pouvait quitter pendant une sauvegarde quand le mod mettait l'académie à jour au même moment (surtout juste après la présentation des jeunes). Le mod attend maintenant la fin de la sauvegarde.",
-      "messageEn": "Fixed: the game could quit while saving, when the mod was updating your academy at the same moment (mostly right after the youth preview). The mod now waits while the game saves."
+      "messageFr": "Corrigé : sur Mac, le jeu pouvait quitter à chaque sauvegarde après la présentation des jeunes quand un enfant de l'académie n'avait pas de nom de famille. Les enfants reçoivent maintenant toujours un vrai nom en rejoignant la promotion.",
+      "messageEn": "Fixed: on Mac, the game could quit on every save after the youth preview when an academy kid had no surname. Kids now always get a proper name when they join the intake."
     },
     "tirage": {
       "version": "0.6.44",
