@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-04T14:28:08Z",
+  "published": "2026-12-04T15:27:50Z",
   "mods": {
     "academy": {
-      "version": "1.0.43",
+      "version": "1.0.44",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.43/HeffemAcademy.dll",
-      "sha256": "aca5ce2b903eb7e2e891003c2dbefa6b408e6b4249835d0a6c2a8fb18d1f9d4f",
-      "size": 9711616,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.44/HeffemAcademy.dll",
+      "sha256": "da71d75860d114858bdd198da9bc5bf3d96fc524651e4e78ce48638208daa7f0",
+      "size": 9736192,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Changer de nom : tu peux maintenant retirer seulement le prénom ou seulement le nom. Corrigé : les mises à jour automatiques sous Linux (Proton).",
-      "messageEn": "Change name: you can now reroll just the first name or just the last name. Fixed: automatic updates on Linux (Proton)."
+      "messageFr": "Réseau : tu peux maintenant cocher plusieurs pays et les ouvrir en une fois. Nouvelle partie du guide sur ton responsable de la formation des jeunes : ce que fait chaque attribut. Corrigé : sur Mac, une partie avec un manager très âgé ne pouvait plus rien payer. La bulle « utiliser le mod dans cette partie ? » reste jusqu'à ta réponse. Jours de jeu et parties en ligne plus fluides.",
+      "messageEn": "Network: you can now tick several countries and open them all in one go. New guide section on your Head of Youth Development: what each attribute does. Fixed: on Mac, saves with a very old manager could no longer spend money. The \"use the mod in this save?\" bubble now stays until you answer. Smoother day-to-day and online games."
     },
     "tirage": {
       "version": "0.6.44",
