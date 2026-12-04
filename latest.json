@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T17:08:56Z",
+  "published": "2026-12-04T17:43:21Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.2",
+      "version": "0.6.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.2/HeffemDirection.dll",
-      "sha256": "da8404f618ba4f35eaf1f616e05c6f76e166b5ad013da7ba1795fa83c8adc9c7",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.3/HeffemDirection.dll",
+      "sha256": "8d5e7086069349921f0f25547807fed09e280bbc36c12413c18726a392cf1bc1",
       "size": 8845824,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Élections du club : les clubs de membres suivent les dates d'élection du jeu, dans un nouvel onglet Élections. Présente-toi avec un programme de promesses (une par thème, seulement celles que ton club peut tenir), ou soutiens l'un des deux candidats. Le vainqueur juge ton travail sur son programme, avec un suivi chiffré. Les campagnes sont payées par les dons des membres et ta fortune, jamais par le club, et ton adversaire fait campagne lui aussi. En ligne : la carte et les comparatifs du championnat marchent chez l'invité. Corrections.",
-      "messageEn": "Club elections: members' clubs now follow the game's own election dates, in a new Elections tab. Stand with a programme of promises (one per theme, only ones your club can keep), or back one of the two candidates. Whoever wins judges your work on their programme, with progress shown in figures. Campaigns are paid by members' donations and your own fortune, never by the club, and your opponent campaigns too. Online: the map and league comparisons now work for guests. Fixes."
+      "messageFr": "Correction : un terrain plus petit appartenant au club n'est plus pris pour un nouveau stade prévu par le jeu, et l'agrandissement de ton stade actuel refonctionne.",
+      "messageEn": "Fix: a smaller ground owned by the club is no longer mistaken for a new stadium planned by the game, so expanding your current stadium works again."
     },
     "amicaux": {
       "version": "0.1.1",
