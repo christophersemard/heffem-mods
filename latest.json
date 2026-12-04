@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-04T15:27:50Z",
+  "published": "2026-12-04T16:26:54Z",
   "mods": {
     "academy": {
-      "version": "1.0.44",
+      "version": "1.0.45",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.44/HeffemAcademy.dll",
-      "sha256": "da71d75860d114858bdd198da9bc5bf3d96fc524651e4e78ce48638208daa7f0",
-      "size": 9736192,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.45/HeffemAcademy.dll",
+      "sha256": "784c2238e3d641530bd15ef59b423de4dbd3d3b36b6da2e273834579c27703c9",
+      "size": 9738240,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Réseau : tu peux maintenant cocher plusieurs pays et les ouvrir en une fois. Nouvelle partie du guide sur ton responsable de la formation des jeunes : ce que fait chaque attribut. Corrigé : sur Mac, une partie avec un manager très âgé ne pouvait plus rien payer. La bulle « utiliser le mod dans cette partie ? » reste jusqu'à ta réponse. Jours de jeu et parties en ligne plus fluides.",
-      "messageEn": "Network: you can now tick several countries and open them all in one go. New guide section on your Head of Youth Development: what each attribute does. Fixed: on Mac, saves with a very old manager could no longer spend money. The \"use the mod in this save?\" bubble now stays until you answer. Smoother day-to-day and online games."
+      "messageFr": "Corrigé : le jeu pouvait quitter pendant une sauvegarde quand le mod mettait l'académie à jour au même moment (surtout juste après la présentation des jeunes). Le mod attend maintenant la fin de la sauvegarde.",
+      "messageEn": "Fixed: the game could quit while saving, when the mod was updating your academy at the same moment (mostly right after the youth preview). The mod now waits while the game saves."
     },
     "tirage": {
       "version": "0.6.44",
