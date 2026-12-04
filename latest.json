@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T19:15:32Z",
+  "published": "2026-12-04T19:20:18Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -33,14 +33,14 @@
       "messageEn": "Multiplayer fix: the guest can sign every sponsor deal again, and tours now find opponents abroad for the guest too. The host sends a much lighter view."
     },
     "amicaux": {
-      "version": "0.1.1",
+      "version": "0.2.0",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.1.1/HeffemFriendlies.dll",
-      "sha256": "b5aef7b0dfa5072728b390156f4f5a37aa4719a14835445612515a730b9f562d",
-      "size": 2534400,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.2.0/HeffemFriendlies.dll",
+      "sha256": "131ea9b89e1b3577fef66ea6f2f24b147521225863a0e469201bca85c9ae84e5",
+      "size": 2588160,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Amélioré : le jeu ne ralentit plus au fil des longues sessions.",
-      "messageEn": "Improved: the game no longer slows down over long sessions."
+      "messageFr": "Nouveau : en ligne, l'invité ouvre Amicaux et organise ses propres amicaux. Nouveau : demande un amical à un autre joueur humain (mode Joueur).",
+      "messageEn": "New: online guests can open Friendlies and arrange their own friendlies. New: ask another human player for a friendly (Player mode)."
     }
   }
 }
