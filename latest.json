@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T17:43:21Z",
+  "published": "2026-12-04T17:46:23Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.3",
+      "version": "0.6.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.3/HeffemDirection.dll",
-      "sha256": "8d5e7086069349921f0f25547807fed09e280bbc36c12413c18726a392cf1bc1",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.4/HeffemDirection.dll",
+      "sha256": "68102162b0cc24ef7a406ed45092c8a93a3d334e480569f68319cf26432d0c44",
       "size": 8845824,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Correction : un terrain plus petit appartenant au club n'est plus pris pour un nouveau stade prévu par le jeu, et l'agrandissement de ton stade actuel refonctionne.",
-      "messageEn": "Fix: a smaller ground owned by the club is no longer mistaken for a new stadium planned by the game, so expanding your current stadium works again."
+      "messageFr": "Correction Mac : le salaire de ton manager est de nouveau lu, ta fortune grandit chaque mois.",
+      "messageEn": "Mac fix: your manager's salary is read again, so your fortune grows each month."
     },
     "amicaux": {
       "version": "0.1.1",
