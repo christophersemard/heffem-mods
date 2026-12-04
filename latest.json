@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T18:23:24Z",
+  "published": "2026-12-04T18:38:57Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.6",
+      "version": "0.6.7",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.6/HeffemDirection.dll",
-      "sha256": "101b645f2aec6a5ae4a61cabf848893a2c85f52f616435486e69fcd4410befc6",
-      "size": 8852480,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.7/HeffemDirection.dll",
+      "sha256": "a814ab7306868644467e775f2b3f2776196685278680c0ab7a13c85b779d3a34",
+      "size": 8863232,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Quand la direction refuse un projet, elle dit maintenant ce qui bloque. Une mairie réticente propriétaire de ton stade accepte à contrecœur si tu t'entends bien avec la ville. Les rapports de problème sont plus détaillés.",
-      "messageEn": "When the board turns a project down, it now says what blocks it. A reluctant council that owns your ground now agrees grudgingly if you get on well with the city. Problem reports carry more detail."
+      "messageFr": "Une ville propriétaire de ton stade paie maintenant sa part des travaux et ne bloque plus les projets d'office : sa mairie pèse comme les autres raisons. Les villes ont désormais un budget limité pour les projets de ton club à chaque mandat. Un stade neuf dans une autre ville reçoit l'aide de cette ville.",
+      "messageEn": "A city that owns your ground now pays its share of works and no longer blocks projects outright: its council weighs in like any other reason. Cities now have a limited budget for your club's projects each council term. A new stadium in another town gets that town's own grant."
     },
     "amicaux": {
       "version": "0.1.1",
