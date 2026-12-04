@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T17:46:23Z",
+  "published": "2026-12-04T18:03:40Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.4",
+      "version": "0.6.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.4/HeffemDirection.dll",
-      "sha256": "68102162b0cc24ef7a406ed45092c8a93a3d334e480569f68319cf26432d0c44",
-      "size": 8845824,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.5/HeffemDirection.dll",
+      "sha256": "d2318c7041d28f0e00ce2b9f6d4dc2d84f8b22a927b0c1d99fdb51fa65e5c6ea",
+      "size": 8848384,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Correction Mac : le salaire de ton manager est de nouveau lu, ta fortune grandit chaque mois.",
-      "messageEn": "Mac fix: your manager's salary is read again, so your fortune grows each month."
+      "messageFr": "Correction Mac : le salaire de ton manager, son ancienneté au club et sa fortune fonctionnent, tu peux te présenter aux élections du club.",
+      "messageEn": "Mac fix: your manager's salary, time at the club and personal fortune now work, so you can stand in club elections."
     },
     "amicaux": {
       "version": "0.1.1",
