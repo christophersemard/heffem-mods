@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-05T16:07:04Z",
+  "published": "2026-12-05T18:12:53Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.14",
+      "version": "0.6.15",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.14/HeffemDirection.dll",
-      "sha256": "ae417665de90b84befb7134c1f42a854cd6210430004b03ff377a92d5ea2b3ea",
-      "size": 9415168,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.15/HeffemDirection.dll",
+      "sha256": "5b5f195f8acecb00d2a9fbaebeb1d59d1b62d54b68521399534651b520687d9c",
+      "size": 9416704,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : freezes pendant les matchs. Le mod croyait le match terminé juste après le coup d'envoi et continuait à travailler en fond ; il reste maintenant en sommeil tout le match. Corrigé : la carte Billetterie ne plante plus quand la place est presque gratuite (clubs amateurs). Les nombres suivent la langue du jeu (100,000 en anglais, 100.000 en allemand), les montants passent aux milliards (1,25 Md€) au lieu de 1000 M, et les prix de place suivent aussi la langue. Groupes de supporters : une radicalité qui baisse est toujours affichée comme bonne, l'influence comme neutre, et une ligne sous chaque groupe explique ses jauges.",
-      "messageEn": "Fixed: freezes during matches. The mod thought the match had ended right after kick-off and kept working in the background; it now stays asleep for the whole match. Fixed: the Ticketing card no longer breaks when tickets are almost free (amateur clubs). Numbers now follow your game language (100,000 in English, 100.000 in German), amounts switch to billions (¥1.25B) instead of 1000M, and ticket prices follow the language too. Supporter groups: lower radicalism is now always shown as good, influence is shown as neutral, and a line under each group explains its gauges."
+      "messageFr": "Corrigé : en rechargeant plusieurs fois la même sauvegarde sans sauvegarder (pour essayer des choses), des décisions abandonnées pouvaient revenir (assurance, budget des transferts rendu). Le ménage du mod effaçait la copie dont le rechargement a besoin dès qu'il y avait plus de 60 copies le même jour ; elle est maintenant toujours gardée.",
+      "messageEn": "Fixed: when you reload the same save many times without saving (to try things out), decisions you had dropped could come back (insurance, handed-back transfer budget). The mod's cleanup deleted the copy a reload needs once there were more than 60 copies on the same day; that copy is now always kept."
     },
     "amicaux": {
       "version": "0.2.1",
