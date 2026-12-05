@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-05T12:06:18Z",
+  "published": "2026-12-05T14:35:33Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.12",
+      "version": "0.6.13",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.12/HeffemDirection.dll",
-      "sha256": "c8dcacd650429d84393aee72f0a535230bbff3a85f8a71be865d51c881de644c",
-      "size": 9400832,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.13/HeffemDirection.dll",
+      "sha256": "b702509186bcdeddd916789acebf32d4592ff133d83b52f2d8c3ffce3505071e",
+      "size": 9413120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : en partie en ligne, les actions de l'invité qui touchent le jeu (signer un sponsor, entre autres) ne faisaient rien. Investissements : un de chaque sorte, trois mois entre deux lancements, et chaque projet passe devant la direction comme un chantier du club (solde, dette, investissements encore à payer ; un club dans le rouge ne peut pas investir). Pendant les élections du président, le club n'est plus affiché comme en cours de rachat. Le journal de l'Accueil a son liseré de couleur.",
-      "messageEn": "Fixed: in an online game, the guest's actions that touch the game (signing a sponsor, among others) did nothing. Investments: one of each kind, three months between two launches, and each project now goes before the board like club works (balance, debt, investments still to pay; a club in the red can't invest). During presidential elections the club is no longer shown as being taken over. The Home journal gets its colour edge."
+      "messageFr": "Corrigé : quand Front Office ne retrouvait pas ses données pour une partie (souvent après une fermeture brutale du jeu, ou sur un autre PC), il continuait avec toutes les actions bloquées, sans explication (« Lancer le projet » ne faisait rien). Il se met maintenant en pause et propose de reprendre la copie la plus proche de cette partie ou de recommencer de zéro dedans ; rien n'est écrit avant ton choix. Investissements : pendant les travaux, le bouton devient « Abandonner le chantier » et affiche ce que tu récupères (60 % de ce que tu as payé).",
+      "messageEn": "Fixed: when Front Office couldn't find its data for a save (often after the game closed abruptly, or on another PC), it kept running with every action blocked and no explanation (\"Launch the project\" did nothing). It now pauses and lets you resume the closest copy of that save or start over in it; nothing is written until you choose. Investments: during the works, the button is now \"Abandon the works\" and shows what you get back (60% of what you've paid)."
     },
     "amicaux": {
       "version": "0.2.1",
