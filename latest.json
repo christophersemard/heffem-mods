@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-05T09:59:49Z",
+  "published": "2026-12-05T12:06:18Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.11",
+      "version": "0.6.12",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.11/HeffemDirection.dll",
-      "sha256": "a3b006a74c24d07d4e95e528427bdadb09deb413a571c54da7f93cb4754bf080",
-      "size": 9392640,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.12/HeffemDirection.dll",
+      "sha256": "c8dcacd650429d84393aee72f0a535230bbff3a85f8a71be865d51c881de644c",
+      "size": 9400832,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : recharger une sauvegarde sans avoir sauvegardé pouvait garder les décisions que tu venais de prendre (budget rendu, assurance, négociations de sponsors). Nouveau : traduction en chinois simplifié, merci à NotJasper.",
-      "messageEn": "Fixed: reloading a save without saving could keep the decisions you had just made (handed-back budget, insurance, sponsor talks). New: Simplified Chinese translation, thanks to NotJasper."
+      "messageFr": "Corrigé : en partie en ligne, les actions de l'invité qui touchent le jeu (signer un sponsor, entre autres) ne faisaient rien. Investissements : un de chaque sorte, trois mois entre deux lancements, et chaque projet passe devant la direction comme un chantier du club (solde, dette, investissements encore à payer ; un club dans le rouge ne peut pas investir). Pendant les élections du président, le club n'est plus affiché comme en cours de rachat. Le journal de l'Accueil a son liseré de couleur.",
+      "messageEn": "Fixed: in an online game, the guest's actions that touch the game (signing a sponsor, among others) did nothing. Investments: one of each kind, three months between two launches, and each project now goes before the board like club works (balance, debt, investments still to pay; a club in the red can't invest). During presidential elections the club is no longer shown as being taken over. The Home journal gets its colour edge."
     },
     "amicaux": {
       "version": "0.2.1",
