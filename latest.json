@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-04T19:59:39Z",
+  "published": "2026-12-05T09:59:49Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.10",
+      "version": "0.6.11",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.10/HeffemDirection.dll",
-      "sha256": "695067cb25ca3361838ee8c9bd0249c09b002a040437975f6ad66e23a2afb0a7",
-      "size": 8895488,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.11/HeffemDirection.dll",
+      "sha256": "a3b006a74c24d07d4e95e528427bdadb09deb413a571c54da7f93cb4754bf080",
+      "size": 9392640,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : les mises à jour automatiques pouvaient télécharger une nouvelle version sans jamais l'installer quand aucun autre mod Heffem n'était installé. Si tu restes bloqué sur une ancienne version, réinstalle une fois avec l'installateur ou le zip manuel.",
-      "messageEn": "Fixed: automatic updates could download a new version without ever installing it when no other Heffem mod was installed. If you're stuck on an old version, reinstall once with the installer or the manual zip."
+      "messageFr": "Corrigé : recharger une sauvegarde sans avoir sauvegardé pouvait garder les décisions que tu venais de prendre (budget rendu, assurance, négociations de sponsors). Nouveau : traduction en chinois simplifié, merci à NotJasper.",
+      "messageEn": "Fixed: reloading a save without saving could keep the decisions you had just made (handed-back budget, insurance, sponsor talks). New: Simplified Chinese translation, thanks to NotJasper."
     },
     "amicaux": {
       "version": "0.2.1",
