@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-05T14:35:33Z",
+  "published": "2026-12-05T16:07:04Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.13",
+      "version": "0.6.14",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.13/HeffemDirection.dll",
-      "sha256": "b702509186bcdeddd916789acebf32d4592ff133d83b52f2d8c3ffce3505071e",
-      "size": 9413120,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.14/HeffemDirection.dll",
+      "sha256": "ae417665de90b84befb7134c1f42a854cd6210430004b03ff377a92d5ea2b3ea",
+      "size": 9415168,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : quand Front Office ne retrouvait pas ses données pour une partie (souvent après une fermeture brutale du jeu, ou sur un autre PC), il continuait avec toutes les actions bloquées, sans explication (« Lancer le projet » ne faisait rien). Il se met maintenant en pause et propose de reprendre la copie la plus proche de cette partie ou de recommencer de zéro dedans ; rien n'est écrit avant ton choix. Investissements : pendant les travaux, le bouton devient « Abandonner le chantier » et affiche ce que tu récupères (60 % de ce que tu as payé).",
-      "messageEn": "Fixed: when Front Office couldn't find its data for a save (often after the game closed abruptly, or on another PC), it kept running with every action blocked and no explanation (\"Launch the project\" did nothing). It now pauses and lets you resume the closest copy of that save or start over in it; nothing is written until you choose. Investments: during the works, the button is now \"Abandon the works\" and shows what you get back (60% of what you've paid)."
+      "messageFr": "Corrigé : freezes pendant les matchs. Le mod croyait le match terminé juste après le coup d'envoi et continuait à travailler en fond ; il reste maintenant en sommeil tout le match. Corrigé : la carte Billetterie ne plante plus quand la place est presque gratuite (clubs amateurs). Les nombres suivent la langue du jeu (100,000 en anglais, 100.000 en allemand), les montants passent aux milliards (1,25 Md€) au lieu de 1000 M, et les prix de place suivent aussi la langue. Groupes de supporters : une radicalité qui baisse est toujours affichée comme bonne, l'influence comme neutre, et une ligne sous chaque groupe explique ses jauges.",
+      "messageEn": "Fixed: freezes during matches. The mod thought the match had ended right after kick-off and kept working in the background; it now stays asleep for the whole match. Fixed: the Ticketing card no longer breaks when tickets are almost free (amateur clubs). Numbers now follow your game language (100,000 in English, 100.000 in German), amounts switch to billions (¥1.25B) instead of 1000M, and ticket prices follow the language too. Supporter groups: lower radicalism is now always shown as good, influence is shown as neutral, and a line under each group explains its gauges."
     },
     "amicaux": {
       "version": "0.2.1",
