@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-05T22:51:17Z",
+  "published": "2026-12-06T10:27:50Z",
   "mods": {
     "academy": {
       "version": "1.0.46",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.16",
+      "version": "0.6.17",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.16/HeffemDirection.dll",
-      "sha256": "0291d51cc6d4f7c51314346ecf688880b5ed6a4eead2afd6708b6a3681e3f224",
-      "size": 9417728,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.17/HeffemDirection.dll",
+      "sha256": "12319cfac6b1fa9b02798409379ba19cc0d2e24deded716953c030224ec03b27",
+      "size": 11307008,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Jeu plus fluide : quand Front Office gère les matchs de tournée, il ne relit plus tous les clubs du monde à chaque passage du jour (un à-coup d'environ une seconde toutes les dix secondes sur certaines parties). Un stade que le jeu construisait avant l'installation du mod n'est plus pris pour un projet tout neuf (date d'emménagement et coût faux dans le message).",
-      "messageEn": "Smoother game: when Front Office runs the tour matches, it no longer re-reads every club in the world on each day pass (a stutter of about a second every ten seconds on some saves). A stadium the game started building before you installed the mod is no longer mistaken for a brand new project (wrong move-in date and cost in the message)."
+      "messageFr": "Nouvelles langues : coréen, merci à Jin ; italien, merci à ZeXoGod ; arabe (en cours), merci à A.Salah91. Dans les langues autres que le français et l'anglais, plus rien ne s'affiche en français : dates, mois, pourcentages, noms des tribunes, classements et phrases assemblées par morceaux suivent la langue du jeu. Corrigé : un stade que le jeu construisait avant l'installation du mod n'a plus de date d'emménagement fausse dans le message.",
+      "messageEn": "New languages: Korean, thanks to Jin; Italian, thanks to ZeXoGod; Arabic (in progress), thanks to A.Salah91. In languages other than French and English, nothing shows in French anymore: dates, months, percentages, stand names, league positions and sentences that were assembled from pieces now follow your game language. Fixed: a stadium the game started before you installed the mod no longer gets a wrong move-in date in the message."
     },
     "amicaux": {
       "version": "0.2.1",
