@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T14:36:10Z",
+  "published": "2026-12-08T15:00:36Z",
   "mods": {
     "academy": {
       "version": "1.0.49",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.6.17",
+      "version": "0.7.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.6.17/HeffemDirection.dll",
-      "sha256": "12319cfac6b1fa9b02798409379ba19cc0d2e24deded716953c030224ec03b27",
-      "size": 11307008,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.0/HeffemDirection.dll",
+      "sha256": "ae05b6e97823a2d62e0098164b3d4ee8b8743eb67958c172e67f55e80b5533fb",
+      "size": 11915776,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouvelles langues : coréen, merci à Jin ; italien, merci à ZeXoGod ; arabe (en cours), merci à A.Salah91. Dans les langues autres que le français et l'anglais, plus rien ne s'affiche en français : dates, mois, pourcentages, noms des tribunes, classements et phrases assemblées par morceaux suivent la langue du jeu. Corrigé : un stade que le jeu construisait avant l'installation du mod n'a plus de date d'emménagement fausse dans le message.",
-      "messageEn": "New languages: Korean, thanks to Jin; Italian, thanks to ZeXoGod; Arabic (in progress), thanks to A.Salah91. In languages other than French and English, nothing shows in French anymore: dates, months, percentages, stand names, league positions and sentences that were assembled from pieces now follow your game language. Fixed: a stadium the game started before you installed the mod no longer gets a wrong move-in date in the message."
+      "messageFr": "Nouveau : page Légendes. Nouveau : Hall of Fame, avec ton podium et ton onze de légende. Cherche n'importe quel ancien joueur et ajoute-le à ton Hall of Fame. L'affluence réagit à ton travail. Les titres font monter la ville, les supporters et la direction. Les événements ont plus d'impact, et il y en a des nouveaux. Boutique : une collection de maillots chaque saison, ventes mois par mois. Tournées de pré-saison : payées sur les matchs vraiment joués, plus d'adversaires. Groupes de supporters : chacun ses goûts, des rencontres et des promesses. Réseaux sociaux : abonnés par plateforme et équipe numérique. Demandes de budget : un montant fixe, jugé sur l'argent réel du club. Fondation : sa propre caisse, remplie par le gala. Ville et région : chaque geste a maintenant un vrai effet. Nouveaux messages dans la messagerie. Corrigé : la RAM grimpait en vacances (mets aussi Heffem Amicaux à jour en 0.3.0). Corrigé : les infos de la sélection pour les clubs qui jouent à l'étranger. Beaucoup de petits correctifs.",
+      "messageEn": "New: Legends page. New: Hall of Fame, with your all-time podium and XI. Search any former player and add him to your Hall of Fame. Attendance now reacts to your work. Titles now boost the city, the fans and the board. Events have more impact, and there are new ones. Club Shop: a shirt collection every season, with sales month by month. Pre-season tours: paid for the matches actually played, more opponents. Supporter groups: each with its own tastes, meetings and promises. Social media: followers per platform and a digital team. Budget requests: one fixed amount, judged on the club's real money. Foundation: its own fund, fed by the gala. City & Region: every gesture now has a real effect. New inbox messages. Fixed: RAM kept climbing during holidays (update Heffem Friendlies to 0.3.0 too). Fixed: national team info for clubs playing abroad. Many smaller fixes."
     },
     "amicaux": {
       "version": "0.3.0",
