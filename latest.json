@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T22:14:31Z",
+  "published": "2026-12-08T23:56:32Z",
   "mods": {
     "academy": {
       "version": "1.0.50",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.7.4",
+      "version": "0.7.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.4/HeffemDirection.dll",
-      "sha256": "8a86a7c5e7fa6a6a33a940889a2f02a52bad519bfb0bcbd423396f2a870f8884",
-      "size": 12579328,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.5/HeffemDirection.dll",
+      "sha256": "09939e692a22c0c1e568f7cb69cef37599289745acd7734ab193e22d476213bb",
+      "size": 12580352,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : les finances restaient en lecture seule quand le budget transferts du club était sous zéro. Corrigé : en partie en ligne, les groupes de supporters pouvaient prendre les joueurs d'un ami comme chouchous et se plaindre chaque semaine qu'ils avaient été vendus. Corrigé : l'onglet Front Office pouvait s'accrocher au bandeau du haut au lieu des onglets du Portail. Nouveau : export des données de Front Office depuis les Options du mod et import par l'installateur, comme l'Académie (par exemple de Mac vers Windows). Nouveau : un club seul locataire de son stade voit son chantier d'agrandissement (fin prévue, avancement).",
-      "messageEn": "Fixed: finances stayed read-only when the club's transfer budget was below zero. Fixed: in online games, supporters' groups could pick a friend's players as favourites and complain every week that they had been sold. Fixed: the Front Office tab could attach to the top bar instead of the Portal tabs. New: export your Front Office data from the mod's Options and import it with the installer, like the Academy (for example from Mac to Windows). New: a club that is the only tenant of its stadium now sees its expansion works (end date, progress)."
+      "messageFr": "Corrigé : après un déménagement, les matchs de championnat à domicile pouvaient rester dans l'ancien stade (ils passent au nouveau au prochain chargement). Parties en ligne : l'hôte et les invités doivent maintenant avoir la même version de Front Office pour se relier ; sinon, l'invité voit qui a la version la plus ancienne et doit relancer le jeu pour se mettre à jour. Corrigé : en partie en ligne, les recrues d'un ami pouvaient compter comme les tiennes et te faire vendre des abonnements en plus.",
+      "messageEn": "Fixed: after moving to a new stadium, league home games could stay at the old ground (they move at the next load). Online games: the host and guests now need the same Front Office version to connect; otherwise the guest is told who has the older version and must restart the game to update. Fixed: in online games, a friend's signings could count as your own and sell you extra season tickets."
     },
     "amicaux": {
       "version": "0.3.0",
