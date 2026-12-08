@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T19:19:21Z",
+  "published": "2026-12-08T22:14:31Z",
   "mods": {
     "academy": {
       "version": "1.0.50",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.7.3",
+      "version": "0.7.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.3/HeffemDirection.dll",
-      "sha256": "4f02ac6516602a1aedee17091159a4fa650418c8d2d76f5e8b683b028adf720a",
-      "size": 12576768,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.4/HeffemDirection.dll",
+      "sha256": "8a86a7c5e7fa6a6a33a940889a2f02a52bad519bfb0bcbd423396f2a870f8884",
+      "size": 12579328,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mac : les valeurs du jeu s'affichent (réseaux sociaux, affluence, abonnés, classement...) et une plus grande partie du club est lue. Nouveau : les tableaux des tribunes indiquent celles en travaux, et jusqu'à quand. Corrigé : les partenaires ne fixent plus d'objectifs en présaison, et ne demandent jamais 5 victoires sur 5. Corrigé : des objectifs de matchs qui ne comptaient plus les rencontres. Corrigé : drapeaux et majuscules quand le jeu est dans une langue que Front Office ne traduit pas.",
-      "messageEn": "Mac: game values now show (social media, attendance, season tickets, league position...) and more of your club is read. New: the stand tables show which stands are under works, and until when. Fixed: partners no longer set targets in pre-season, and never ask for 5 wins out of 5. Fixed: match targets that stopped counting games. Fixed: flags and capital letters when the game is in a language Front Office isn't translated into."
+      "messageFr": "Corrigé : les finances restaient en lecture seule quand le budget transferts du club était sous zéro. Corrigé : en partie en ligne, les groupes de supporters pouvaient prendre les joueurs d'un ami comme chouchous et se plaindre chaque semaine qu'ils avaient été vendus. Corrigé : l'onglet Front Office pouvait s'accrocher au bandeau du haut au lieu des onglets du Portail. Nouveau : export des données de Front Office depuis les Options du mod et import par l'installateur, comme l'Académie (par exemple de Mac vers Windows). Nouveau : un club seul locataire de son stade voit son chantier d'agrandissement (fin prévue, avancement).",
+      "messageEn": "Fixed: finances stayed read-only when the club's transfer budget was below zero. Fixed: in online games, supporters' groups could pick a friend's players as favourites and complain every week that they had been sold. Fixed: the Front Office tab could attach to the top bar instead of the Portal tabs. New: export your Front Office data from the mod's Options and import it with the installer, like the Academy (for example from Mac to Windows). New: a club that is the only tenant of its stadium now sees its expansion works (end date, progress)."
     },
     "amicaux": {
       "version": "0.3.0",
