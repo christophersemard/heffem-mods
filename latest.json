@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-06T10:27:50Z",
+  "published": "2026-12-08T10:07:48Z",
   "mods": {
     "academy": {
-      "version": "1.0.46",
+      "version": "1.0.47",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.46/HeffemAcademy.dll",
-      "sha256": "fb6f124791cba255350001f2f4a73d49e363b60ad3ccde8471bcfa3b407f93c4",
-      "size": 9739264,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.47/HeffemAcademy.dll",
+      "sha256": "beeff54dd971497dae3d64b9ab55cb0178de1b66f5ea32be4f3861de97a7f89a",
+      "size": 9768960,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : sur Mac, le jeu pouvait quitter à chaque sauvegarde après la présentation des jeunes quand un enfant de l'académie n'avait pas de nom de famille. Les enfants reçoivent maintenant toujours un vrai nom en rejoignant la promotion.",
-      "messageEn": "Fixed: on Mac, the game could quit on every save after the youth preview when an academy kid had no surname. Kids now always get a proper name when they join the intake."
+      "messageFr": "Corrigé : dans les parties à plusieurs managers (en ligne, surtout sur Mac), l'académie pouvait afficher « Pas de club » faute de savoir quel manager est le tien. Le mod le trouve maintenant dans le jeu lui-même, et s'il n'y arrive pas, il te laisse choisir ton manager (modifiable dans Options > Cette partie). Aussi : date de fin d'une sanction de recrutement de la fédération affichée, tailles en pieds et pouces possibles, gros montants en milliards, et diverses corrections de stabilité.",
+      "messageEn": "Fixed: in saves with several managers (online games, especially on Mac), the academy could show \"No club\" because the mod couldn't tell which manager is yours. It now finds it in the game itself, and if it still can't, it lets you pick your manager (you can change it in Options > This save). Also: the end date of a federation recruiting ban is shown, heights can be shown in feet and inches, big amounts use billions, and various stability fixes."
     },
     "tirage": {
       "version": "0.6.44",
