@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T12:38:09Z",
+  "published": "2026-12-08T14:36:10Z",
   "mods": {
     "academy": {
       "version": "1.0.49",
@@ -33,14 +33,14 @@
       "messageEn": "New languages: Korean, thanks to Jin; Italian, thanks to ZeXoGod; Arabic (in progress), thanks to A.Salah91. In languages other than French and English, nothing shows in French anymore: dates, months, percentages, stand names, league positions and sentences that were assembled from pieces now follow your game language. Fixed: a stadium the game started before you installed the mod no longer gets a wrong move-in date in the message."
     },
     "amicaux": {
-      "version": "0.2.1",
+      "version": "0.3.0",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.2.1/HeffemFriendlies.dll",
-      "sha256": "6296b0167b70964681063b9c9b38c2ad55a1fec965c61b06fcc09be69eaabb6f",
-      "size": 2613760,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.0/HeffemFriendlies.dll",
+      "sha256": "b65401811012ab11efe5b376704a184f6f3e512dde53eb5adbe93543d8216a1e",
+      "size": 2745344,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : les mises à jour automatiques pouvaient télécharger une nouvelle version sans jamais l'installer quand aucun autre mod Heffem n'était installé. Si tu restes bloqué sur une ancienne version, réinstalle une fois avec l'installateur ou le zip manuel.",
-      "messageEn": "Fixed: automatic updates could download a new version without ever installing it when no other Heffem mod was installed. If you're stuck on an old version, reinstall once with the installer or the manual zip."
+      "messageFr": "Nouveau : onglet « Le club » : offres d'amicaux des clubs en pré-saison, le trophée de ton club chaque saison, et amicaux avec tes clubs amis. Nouveau : modèles de pré-saison en un clic (montée en puissance, stage à l'étranger). Nouveau : règles du match des amicaux (90 minutes, prolongations, tirs au but). Amélioré : calendrier plus aéré, réglage du staff déplacé dans les Options et corrigé, parties à plusieurs managers sans option d'essai.",
+      "messageEn": "New: \"The club\" tab: clubs send you friendly offers in preseason, your club's own trophy every season, and friendlies with your partner clubs. New: preseason templates in one click (build-up, camp abroad). New: match rules for friendlies (90 minutes, extra time, penalties). Improved: roomier calendar, staff setting moved to Options and fixed, games with several managers work without a test option."
     }
   }
 }
