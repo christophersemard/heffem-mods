@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-08T10:41:07Z",
+  "published": "2026-12-08T12:38:09Z",
   "mods": {
     "academy": {
-      "version": "1.0.48",
+      "version": "1.0.49",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.48/HeffemAcademy.dll",
-      "sha256": "6cefb4478496e7c64097c69d6eff6da1e0dbab287d5dae664f10c69baf893051",
-      "size": 9773056,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.49/HeffemAcademy.dll",
+      "sha256": "eba342febede1c4ae3be836c95d1432e0ea6909c47e32a3018bee167baabb48b",
+      "size": 9780736,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : la pastille de l'Académie rappelle les détections du mois pas encore faites (en jaune) quand aucune décision n'attend. Sous la liste des repérés, « Retirer tous les F/E/D » retire aussi les jeunes vus au mieux D, et un nouveau bouton vide toute la liste après confirmation. Traduction hongroise révisée par nightvis.",
-      "messageEn": "New: the Academy badge now reminds you of this month's unused scouting trips (in yellow) when no decision is waiting. Under the scouted list, \"Drop all F/E/D\" also clears kids rated D at best, and a new button empties the whole list after confirmation. Hungarian translation revised by nightvis."
+      "messageFr": "Corrigé : la pastille jaune des détections se met à jour dès qu'une détection est lancée. Un club créé à l'éditeur avec un effectif inhabituel ne met plus le mod en lecture seule. En ligne : tu ne peux plus te retrouver relié à la partie d'un inconnu trouvé par Steam ; un hôte à une autre date est ignoré.",
+      "messageEn": "Fixed: the yellow scouting badge now updates as soon as you launch a scouting trip. Clubs made in the editor with unusual squads no longer put the mod in read-only mode. Online: you can no longer end up linked to a stranger's game found through Steam; a host at a different date is ignored."
     },
     "tirage": {
       "version": "0.6.44",
