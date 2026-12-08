@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T18:10:08Z",
+  "published": "2026-12-08T19:19:21Z",
   "mods": {
     "academy": {
       "version": "1.0.50",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.7.2",
+      "version": "0.7.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.2/HeffemDirection.dll",
-      "sha256": "a976f12dc1246da0a6058afb9792f30ddee23e32e736d3aa45b62c0ba4120368",
-      "size": 12547584,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.3/HeffemDirection.dll",
+      "sha256": "4f02ac6516602a1aedee17091159a4fa650418c8d2d76f5e8b683b028adf720a",
+      "size": 12576768,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : traduction polonaise, merci à Kuba_JKB. Arabe mis à jour, merci à A.Salah91. Corrigé : après un déménagement, des matchs à domicile restaient dans l'ancien stade (les matchs tout proches se mettent à jour au prochain chargement). Corrigé : les objectifs d'abonnés des partenaires comptent toute ta communauté.",
-      "messageEn": "New: Polish translation, thanks to Kuba_JKB. Arabic updated, thanks to A.Salah91. Fixed: after a move to a new stadium, some home fixtures stayed at the old ground (matches already close update at the next load). Fixed: partners' follower targets now count your whole community."
+      "messageFr": "Mac : les valeurs du jeu s'affichent (réseaux sociaux, affluence, abonnés, classement...) et une plus grande partie du club est lue. Nouveau : les tableaux des tribunes indiquent celles en travaux, et jusqu'à quand. Corrigé : les partenaires ne fixent plus d'objectifs en présaison, et ne demandent jamais 5 victoires sur 5. Corrigé : des objectifs de matchs qui ne comptaient plus les rencontres. Corrigé : drapeaux et majuscules quand le jeu est dans une langue que Front Office ne traduit pas.",
+      "messageEn": "Mac: game values now show (social media, attendance, season tickets, league position...) and more of your club is read. New: the stand tables show which stands are under works, and until when. Fixed: partners no longer set targets in pre-season, and never ask for 5 wins out of 5. Fixed: match targets that stopped counting games. Fixed: flags and capital letters when the game is in a language Front Office isn't translated into."
     },
     "amicaux": {
       "version": "0.3.0",
