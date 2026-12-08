@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T15:56:01Z",
+  "published": "2026-12-08T16:44:38Z",
   "mods": {
     "academy": {
       "version": "1.0.49",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.7.1",
+      "version": "0.7.2",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.1/HeffemDirection.dll",
-      "sha256": "5cd9123ad01f8bdab149ecfe0f6016f112b400371b37310d8f866e5164682380",
-      "size": 11918848,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.2/HeffemDirection.dll",
+      "sha256": "a976f12dc1246da0a6058afb9792f30ddee23e32e736d3aa45b62c0ba4120368",
+      "size": 12547584,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : après un nouveau stade construit avant la 0.7.0, certains matchs à domicile se jouaient encore dans l'ancien stade.",
-      "messageEn": "Fixed: after a new stadium built before 0.7.0, some home fixtures were still played at the old ground."
+      "messageFr": "Nouveau : traduction polonaise, merci à Kuba_JKB. Arabe mis à jour, merci à A.Salah91. Corrigé : après un déménagement, des matchs à domicile restaient dans l'ancien stade (les matchs tout proches se mettent à jour au prochain chargement). Corrigé : les objectifs d'abonnés des partenaires comptent toute ta communauté.",
+      "messageEn": "New: Polish translation, thanks to Kuba_JKB. Arabic updated, thanks to A.Salah91. Fixed: after a move to a new stadium, some home fixtures stayed at the old ground (matches already close update at the next load). Fixed: partners' follower targets now count your whole community."
     },
     "amicaux": {
       "version": "0.3.0",
