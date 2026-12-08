@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-08T10:07:48Z",
+  "published": "2026-12-08T10:41:07Z",
   "mods": {
     "academy": {
-      "version": "1.0.47",
+      "version": "1.0.48",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.47/HeffemAcademy.dll",
-      "sha256": "beeff54dd971497dae3d64b9ab55cb0178de1b66f5ea32be4f3861de97a7f89a",
-      "size": 9768960,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.48/HeffemAcademy.dll",
+      "sha256": "6cefb4478496e7c64097c69d6eff6da1e0dbab287d5dae664f10c69baf893051",
+      "size": 9773056,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : dans les parties à plusieurs managers (en ligne, surtout sur Mac), l'académie pouvait afficher « Pas de club » faute de savoir quel manager est le tien. Le mod le trouve maintenant dans le jeu lui-même, et s'il n'y arrive pas, il te laisse choisir ton manager (modifiable dans Options > Cette partie). Aussi : date de fin d'une sanction de recrutement de la fédération affichée, tailles en pieds et pouces possibles, gros montants en milliards, et diverses corrections de stabilité.",
-      "messageEn": "Fixed: in saves with several managers (online games, especially on Mac), the academy could show \"No club\" because the mod couldn't tell which manager is yours. It now finds it in the game itself, and if it still can't, it lets you pick your manager (you can change it in Options > This save). Also: the end date of a federation recruiting ban is shown, heights can be shown in feet and inches, big amounts use billions, and various stability fixes."
+      "messageFr": "Nouveau : la pastille de l'Académie rappelle les détections du mois pas encore faites (en jaune) quand aucune décision n'attend. Sous la liste des repérés, « Retirer tous les F/E/D » retire aussi les jeunes vus au mieux D, et un nouveau bouton vide toute la liste après confirmation. Traduction hongroise révisée par nightvis.",
+      "messageEn": "New: the Academy badge now reminds you of this month's unused scouting trips (in yellow) when no decision is waiting. Under the scouted list, \"Drop all F/E/D\" also clears kids rated D at best, and a new button empties the whole list after confirmation. Hungarian translation revised by nightvis."
     },
     "tirage": {
       "version": "0.6.44",
