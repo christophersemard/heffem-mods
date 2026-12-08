@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T15:00:36Z",
+  "published": "2026-12-08T15:56:01Z",
   "mods": {
     "academy": {
       "version": "1.0.49",
@@ -23,14 +23,14 @@
       "messageEn": "Notifications from several Heffem mods now stack neatly instead of hiding each other."
     },
     "direction": {
-      "version": "0.7.0",
+      "version": "0.7.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.0/HeffemDirection.dll",
-      "sha256": "ae05b6e97823a2d62e0098164b3d4ee8b8743eb67958c172e67f55e80b5533fb",
-      "size": 11915776,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.1/HeffemDirection.dll",
+      "sha256": "5cd9123ad01f8bdab149ecfe0f6016f112b400371b37310d8f866e5164682380",
+      "size": 11918848,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : page Légendes. Nouveau : Hall of Fame, avec ton podium et ton onze de légende. Cherche n'importe quel ancien joueur et ajoute-le à ton Hall of Fame. L'affluence réagit à ton travail. Les titres font monter la ville, les supporters et la direction. Les événements ont plus d'impact, et il y en a des nouveaux. Boutique : une collection de maillots chaque saison, ventes mois par mois. Tournées de pré-saison : payées sur les matchs vraiment joués, plus d'adversaires. Groupes de supporters : chacun ses goûts, des rencontres et des promesses. Réseaux sociaux : abonnés par plateforme et équipe numérique. Demandes de budget : un montant fixe, jugé sur l'argent réel du club. Fondation : sa propre caisse, remplie par le gala. Ville et région : chaque geste a maintenant un vrai effet. Nouveaux messages dans la messagerie. Corrigé : la RAM grimpait en vacances (mets aussi Heffem Amicaux à jour en 0.3.0). Corrigé : les infos de la sélection pour les clubs qui jouent à l'étranger. Beaucoup de petits correctifs.",
-      "messageEn": "New: Legends page. New: Hall of Fame, with your all-time podium and XI. Search any former player and add him to your Hall of Fame. Attendance now reacts to your work. Titles now boost the city, the fans and the board. Events have more impact, and there are new ones. Club Shop: a shirt collection every season, with sales month by month. Pre-season tours: paid for the matches actually played, more opponents. Supporter groups: each with its own tastes, meetings and promises. Social media: followers per platform and a digital team. Budget requests: one fixed amount, judged on the club's real money. Foundation: its own fund, fed by the gala. City & Region: every gesture now has a real effect. New inbox messages. Fixed: RAM kept climbing during holidays (update Heffem Friendlies to 0.3.0 too). Fixed: national team info for clubs playing abroad. Many smaller fixes."
+      "messageFr": "Corrigé : après un nouveau stade construit avant la 0.7.0, certains matchs à domicile se jouaient encore dans l'ancien stade.",
+      "messageEn": "Fixed: after a new stadium built before 0.7.0, some home fixtures were still played at the old ground."
     },
     "amicaux": {
       "version": "0.3.0",
