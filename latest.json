@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T17:11:16Z",
+  "published": "2026-12-09T17:53:41Z",
   "mods": {
     "academy": {
       "version": "1.0.56",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.10",
+      "version": "0.7.11",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.10/HeffemDirection.dll",
-      "sha256": "77a8c8e7d070243a41e98bd98a3a4cc063f336bbda426295a4aae7d3f57b6103",
-      "size": 13526016,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.11/HeffemDirection.dll",
+      "sha256": "9ae843b6d80caa6627590ac27839cd098ee89f3c3f26bff3673f7659ede248b0",
+      "size": 13530112,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne sur FM 27.2 : le mod fonctionne de nouveau quand tu rejoins la partie de quelqu'un.",
-      "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
+      "messageFr": "Corrigé : après un déménagement vers un stade loué ou neuf, des matchs à domicile (championnat, ou tours européens tirés après le déménagement) pouvaient rester à l'ancien stade ou afficher « Stade inconnu ». Ils sont reportés au chargement de la partie.",
+      "messageEn": "Fixed: after moving to a leased or new ground, some home fixtures (league, or European ties drawn after the move) could stay at the old ground or show \"Unknown stadium\". They are moved when you load your save."
     },
     "amicaux": {
       "version": "0.3.3",
