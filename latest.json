@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T12:44:56Z",
+  "published": "2026-12-09T12:45:17Z",
   "mods": {
     "academy": {
       "version": "1.0.51",
@@ -13,14 +13,14 @@
       "messageEn": "Fixed: kids from countries with no players in your save now get names that fit their country. Fixed: the Academy tab on the Portal could stick to the top banner. Online games: the host and guests now need the same Academy version to connect; otherwise the guest is told to restart the game to update."
     },
     "tirage": {
-      "version": "0.6.45",
+      "version": "0.6.46",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.45/HeffemTirage.dll",
-      "sha256": "c29d6e827efd05a29bcc24c4a0757cb2c5b5c62306437507959577a9b29cc798",
-      "size": 2804224,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.46/HeffemTirage.dll",
+      "sha256": "899448b4fd6faa4d1265ef25a4533215f9e0f26993b32be6cf19a5fff7664678",
+      "size": 2805760,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : certains drapeaux de pays pouvaient être faux quand le jeu est dans une autre langue. Petites corrections d'affichage.",
-      "messageEn": "Fixed: some country flags could be wrong when the game is in another language. Small display fixes."
+      "messageFr": "Fonctionne de nouveau avec FM 27.2 (championnats ajoutés automatiquement). Installateur Mac : message clair si le paquet est décompressé dans le dossier du jeu.",
+      "messageEn": "Works again with FM 27.2 (leagues added automatically). Mac installer: clear message if the package was unzipped inside the game folder."
     },
     "direction": {
       "version": "0.7.8",
