@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-09T15:56:46Z",
+  "published": "2026-12-09T16:59:06Z",
   "mods": {
     "academy": {
-      "version": "1.0.54",
+      "version": "1.0.55",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.54/HeffemAcademy.dll",
-      "sha256": "42ad118a655819d5b7af0abe9375f672e66874a220ae4c113c06dec9ef332b62",
-      "size": 9812992,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.55/HeffemAcademy.dll",
+      "sha256": "ed80d4a1f848975267717e2817f1ab0339ef2db92c3b7c8abc9c0e32b9e4ddcf",
+      "size": 9814528,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne sur FM 27.2 : le mod fonctionne de nouveau quand tu rejoins la partie de quelqu'un.",
-      "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
+      "messageFr": "Corrigé pour FM 27.2 : les enfants de ton académie rejoignent de nouveau la promotion des jeunes.",
+      "messageEn": "Fixed for FM 27.2: your academy kids join the youth intake again."
     },
     "tirage": {
       "version": "0.6.48",
