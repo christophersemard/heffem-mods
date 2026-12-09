@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T18:14:04Z",
+  "published": "2026-12-09T18:58:53Z",
   "mods": {
     "academy": {
       "version": "1.0.56",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.11",
+      "version": "0.7.12",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.11/HeffemDirection.dll",
-      "sha256": "9ae843b6d80caa6627590ac27839cd098ee89f3c3f26bff3673f7659ede248b0",
-      "size": 13530112,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.12/HeffemDirection.dll",
+      "sha256": "161b08682be7eb6f0a6d386aaf2a93c58e2d1448face7b06df91b95ca8762b4a",
+      "size": 14153216,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : après un déménagement vers un stade loué ou neuf, des matchs à domicile (championnat, ou tours européens tirés après le déménagement) pouvaient rester à l'ancien stade ou afficher « Stade inconnu ». Ils sont reportés au chargement de la partie.",
-      "messageEn": "Fixed: after moving to a leased or new ground, some home fixtures (league, or European ties drawn after the move) could stay at the old ground or show \"Unknown stadium\". They are moved when you load your save."
+      "messageFr": "Nouveau : traduction espagnole. Corrigé sur Mac : les chiffres du club (abonnés, affluence, classement) pouvaient rester vides après le chargement d'une autre sauvegarde sans relancer le jeu.",
+      "messageEn": "New: Spanish translation. Fixed on Mac: club figures (followers, attendance, league position) could stay empty after loading another save without restarting the game."
     },
     "amicaux": {
       "version": "0.3.3",
