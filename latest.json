@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T09:56:45Z",
+  "published": "2026-12-09T12:44:37Z",
   "mods": {
     "academy": {
       "version": "1.0.51",
@@ -33,14 +33,14 @@
       "messageEn": "New: Russian translation, thanks to rengolf [AG]. Fixed: when a promise to the city or bondholders caps the ticket price, the price list now says so and until when."
     },
     "amicaux": {
-      "version": "0.3.1",
+      "version": "0.3.2",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.1/HeffemFriendlies.dll",
-      "sha256": "f2807fc38bb0fdbda1a96ef6fc317c10183939ade03eee2358d78a6de5160c49",
-      "size": 2838016,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.2/HeffemFriendlies.dll",
+      "sha256": "adefdf771441f2a7f019c0aff94c2ce90f95fef7cf99283232e828314d3e02a4",
+      "size": 2839040,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : espagnol et hongrois. Corrigé : l'onglet du mod sur le Portail pouvait se coller au bandeau du haut. En ligne : tout le monde doit avoir la même version du mod pour se relier, et l'écran dit qui doit mettre à jour. Petits correctifs (Mac, drapeaux).",
-      "messageEn": "New: Spanish and Hungarian. Fixed: the mod's tab on the Portal could stick to the top bar. Online: everyone in the game needs the same version of the mod to connect, and the screen tells you who has to update. Small fixes (Mac, flags)."
+      "messageFr": "Fonctionne de nouveau avec FM 27.2.",
+      "messageEn": "Works again with FM 27.2."
     }
   }
 }
