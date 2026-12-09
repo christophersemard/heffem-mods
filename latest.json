@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-09T15:17:12Z",
+  "published": "2026-12-09T15:17:31Z",
   "mods": {
     "academy": {
-      "version": "1.0.52",
+      "version": "1.0.53",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.52/HeffemAcademy.dll",
-      "sha256": "ed3d8f43de0fb50878d3d79828533bf0e774c0d0563d4848e949278bd1078613",
-      "size": 9806848,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.53/HeffemAcademy.dll",
+      "sha256": "c90306753ea50d0058dcbb5f1cf292933bacb1f940d185d70a82771384302005",
+      "size": 9810944,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé pour FM 27.2 : ton staff est de nouveau lu (responsable des jeunes, entraîneurs des jeunes, recruteurs). Traduction coréenne complétée (merci Jin). Petits correctifs.",
-      "messageEn": "Fixed for FM 27.2: your staff is read again (head of youth development, youth coaches, scouts). Korean translation completed (thanks Jin). Small fixes."
+      "messageFr": "Mises à jour automatiques : si un autre mod Heffem ne peut pas démarrer (par exemple après une mise à jour du jeu), son correctif est maintenant téléchargé pour lui.",
+      "messageEn": "Automatic updates: if another Heffem mod can't start (for example after a game update), its fix is now downloaded for it."
     },
     "tirage": {
       "version": "0.6.47",
