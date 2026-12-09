@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T15:16:50Z",
+  "published": "2026-12-09T15:17:12Z",
   "mods": {
     "academy": {
       "version": "1.0.52",
@@ -13,14 +13,14 @@
       "messageEn": "Fixed for FM 27.2: your staff is read again (head of youth development, youth coaches, scouts). Korean translation completed (thanks Jin). Small fixes."
     },
     "tirage": {
-      "version": "0.6.46",
+      "version": "0.6.47",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.46/HeffemTirage.dll",
-      "sha256": "899448b4fd6faa4d1265ef25a4533215f9e0f26993b32be6cf19a5fff7664678",
-      "size": 2805760,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.47/HeffemTirage.dll",
+      "sha256": "65fb5351644f6d47640cd37b12371de5e6e67946e955723463f5e67b35642934",
+      "size": 2809344,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Fonctionne de nouveau avec FM 27.2 (championnats ajoutés automatiquement). Installateur Mac : message clair si le paquet est décompressé dans le dossier du jeu.",
-      "messageEn": "Works again with FM 27.2 (leagues added automatically). Mac installer: clear message if the package was unzipped inside the game folder."
+      "messageFr": "Mises à jour automatiques : si un autre mod Heffem ne peut pas démarrer (par exemple après une mise à jour du jeu), son correctif est maintenant téléchargé pour lui.",
+      "messageEn": "Automatic updates: if another Heffem mod can't start (for example after a game update), its fix is now downloaded for it."
     },
     "direction": {
       "version": "0.7.9",
