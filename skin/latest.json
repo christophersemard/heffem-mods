@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "published": "2026-12-09T18:36:03Z",
+ "version": "2.0.0",
+ "messageFr": "Nouveau skin Heffem, refait de zéro pour FM 27.2 : header pleine largeur aux couleurs du club consulté, barre latérale avec toutes les rubriques, pages joueur, club et match redessinées.",
+ "messageEn": "New Heffem skin, rebuilt from scratch for FM 27.2: full-width header in the colours of the club you are viewing, sidebar with every section, redesigned player, club and match pages.",
+ "builds": {
+  "f66863292989f9cfbf7de792e3907dfc": {
+   "version": "2.0.0",
+   "fm": "27.2",
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.0/heffem-skin-2.0.0-fm27.2.zip",
+   "sha256": "27f80f475ea4b8b71ebc3f53f8eacc9314f8fe9c59edfda4513360a18186550a",
+   "size": 50813961,
+   "messageFr": "Nouveau skin Heffem, refait de zéro pour FM 27.2 : header pleine largeur aux couleurs du club consulté, barre latérale avec toutes les rubriques, pages joueur, club et match redessinées.",
+   "messageEn": "New Heffem skin, rebuilt from scratch for FM 27.2: full-width header in the colours of the club you are viewing, sidebar with every section, redesigned player, club and match pages."
+  }
+ },
+ "installer": {
+  "version": "2.0.0",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.0/Heffem-Skin-Setup-2.0.0.exe",
+  "sha256": "8892d32c9555160a0658f2325a7c45a7a100a644dd0730da36f8eeec7bf9be0a",
+  "size": 85309952
+ }
+}
