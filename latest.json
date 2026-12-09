@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-08T23:56:32Z",
+  "published": "2026-12-09T00:17:02Z",
   "mods": {
     "academy": {
       "version": "1.0.50",
@@ -33,14 +33,14 @@
       "messageEn": "Fixed: after moving to a new stadium, league home games could stay at the old ground (they move at the next load). Online games: the host and guests now need the same Front Office version to connect; otherwise the guest is told who has the older version and must restart the game to update. Fixed: in online games, a friend's signings could count as your own and sell you extra season tickets."
     },
     "amicaux": {
-      "version": "0.3.0",
+      "version": "0.3.1",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.0/HeffemFriendlies.dll",
-      "sha256": "b65401811012ab11efe5b376704a184f6f3e512dde53eb5adbe93543d8216a1e",
-      "size": 2745344,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.1/HeffemFriendlies.dll",
+      "sha256": "f2807fc38bb0fdbda1a96ef6fc317c10183939ade03eee2358d78a6de5160c49",
+      "size": 2838016,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : onglet « Le club » : offres d'amicaux des clubs en pré-saison, le trophée de ton club chaque saison, et amicaux avec tes clubs amis. Nouveau : modèles de pré-saison en un clic (montée en puissance, stage à l'étranger). Nouveau : règles du match des amicaux (90 minutes, prolongations, tirs au but). Amélioré : calendrier plus aéré, réglage du staff déplacé dans les Options et corrigé, parties à plusieurs managers sans option d'essai.",
-      "messageEn": "New: \"The club\" tab: clubs send you friendly offers in preseason, your club's own trophy every season, and friendlies with your partner clubs. New: preseason templates in one click (build-up, camp abroad). New: match rules for friendlies (90 minutes, extra time, penalties). Improved: roomier calendar, staff setting moved to Options and fixed, games with several managers work without a test option."
+      "messageFr": "Nouveau : espagnol et hongrois. Corrigé : l'onglet du mod sur le Portail pouvait se coller au bandeau du haut. En ligne : tout le monde doit avoir la même version du mod pour se relier, et l'écran dit qui doit mettre à jour. Petits correctifs (Mac, drapeaux).",
+      "messageEn": "New: Spanish and Hungarian. Fixed: the mod's tab on the Portal could stick to the top bar. Online: everyone in the game needs the same version of the mod to connect, and the screen tells you who has to update. Small fixes (Mac, flags)."
     }
   }
 }
