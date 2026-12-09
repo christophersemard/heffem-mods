@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T08:42:28Z",
+  "published": "2026-12-09T09:56:45Z",
   "mods": {
     "academy": {
       "version": "1.0.51",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed: some country flags could be wrong when the game is in another language. Small display fixes."
     },
     "direction": {
-      "version": "0.7.6",
+      "version": "0.7.7",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.6/HeffemDirection.dll",
-      "sha256": "71a25b3725d250f4dd9a87c7b1d581de8f44ed08b3fcc3ca700ab90f7b4400d6",
-      "size": 12584448,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.7/HeffemDirection.dll",
+      "sha256": "73b246f290fde327096376a5151180881c3c5cc19ab63398438a790adc6b3b44",
+      "size": 13518848,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : des groupes de supporters pouvaient croire leurs chouchous partis alors qu'ils étaient encore au club ; les fausses alertes et l'humeur perdue sont annulées. Corrigé : certains anciens joueurs affichaient leurs initiales au lieu de leur visage dans le onze des légendes.",
-      "messageEn": "Fixed: supporters' groups could think their favourites had left while they were still at the club; the false alerts and the lost mood are undone. Fixed: some former players showed initials instead of their face in the legends XI."
+      "messageFr": "Nouveau : traduction russe, merci à rengolf [AG]. Corrigé : quand une promesse à la ville ou aux souscripteurs plafonne le prix de la place, la grille le dit maintenant, avec la date de fin.",
+      "messageEn": "New: Russian translation, thanks to rengolf [AG]. Fixed: when a promise to the city or bondholders caps the ticket price, the price list now says so and until when."
     },
     "amicaux": {
       "version": "0.3.1",
