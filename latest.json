@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-09T23:50:18Z",
+  "published": "2026-12-09T23:52:44Z",
   "mods": {
     "academy": {
-      "version": "1.0.57",
+      "version": "1.0.58",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.57/HeffemAcademy.dll",
-      "sha256": "b07795a5ebab1cfea5a185dd304d7b13b9a3ae064ae84a14ad10c06d24377c03",
-      "size": 9819136,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.58/HeffemAcademy.dll",
+      "sha256": "3915b2dfe20a5ee9926d4badcaba0c71b13e8ad634ba07221f20645a6994cb29",
+      "size": 9827328,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "FM 27.2 : tes jeunes rejoignent de nouveau la promotion dans les parties où elle n'était pas vue. En ligne : observer un jeune fonctionne de nouveau quand tu rejoins la partie de quelqu'un.",
-      "messageEn": "FM 27.2: your kids join the youth intake again in saves where it was missed. Online: watching a kid works again when you join someone else's game."
+      "messageFr": "Corrigé sur Mac : les montants pouvaient s'afficher dans la mauvaise monnaie. En ligne : si l'hôte coupe le mod, les invités sont prévenus et ne peuvent plus agir.",
+      "messageEn": "Fixed on Mac: amounts could be shown in the wrong currency. Online: if the host turns the mod off, guests are told and can no longer act."
     },
     "tirage": {
       "version": "0.6.48",
