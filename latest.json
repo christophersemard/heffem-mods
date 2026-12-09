@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T15:56:27Z",
+  "published": "2026-12-09T15:56:46Z",
   "mods": {
     "academy": {
       "version": "1.0.54",
@@ -33,14 +33,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "amicaux": {
-      "version": "0.3.2",
+      "version": "0.3.3",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.2/HeffemFriendlies.dll",
-      "sha256": "adefdf771441f2a7f019c0aff94c2ce90f95fef7cf99283232e828314d3e02a4",
-      "size": 2839040,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.3/HeffemFriendlies.dll",
+      "sha256": "6623c487ec226d55dae98b2d762f6e28ff02e5a633d29419c781c473b5bb3762",
+      "size": 2845184,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Fonctionne de nouveau avec FM 27.2.",
-      "messageEn": "Works again with FM 27.2."
+      "messageFr": "Parties en ligne sur FM 27.2 : le mod fonctionne de nouveau quand tu rejoins la partie de quelqu'un.",
+      "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     }
   }
 }
