@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T00:18:36Z",
+  "published": "2026-12-09T08:42:28Z",
   "mods": {
     "academy": {
       "version": "1.0.51",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed: some country flags could be wrong when the game is in another language. Small display fixes."
     },
     "direction": {
-      "version": "0.7.5",
+      "version": "0.7.6",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.5/HeffemDirection.dll",
-      "sha256": "09939e692a22c0c1e568f7cb69cef37599289745acd7734ab193e22d476213bb",
-      "size": 12580352,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.6/HeffemDirection.dll",
+      "sha256": "71a25b3725d250f4dd9a87c7b1d581de8f44ed08b3fcc3ca700ab90f7b4400d6",
+      "size": 12584448,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : après un déménagement, les matchs de championnat à domicile pouvaient rester dans l'ancien stade (ils passent au nouveau au prochain chargement). Parties en ligne : l'hôte et les invités doivent maintenant avoir la même version de Front Office pour se relier ; sinon, l'invité voit qui a la version la plus ancienne et doit relancer le jeu pour se mettre à jour. Corrigé : en partie en ligne, les recrues d'un ami pouvaient compter comme les tiennes et te faire vendre des abonnements en plus.",
-      "messageEn": "Fixed: after moving to a new stadium, league home games could stay at the old ground (they move at the next load). Online games: the host and guests now need the same Front Office version to connect; otherwise the guest is told who has the older version and must restart the game to update. Fixed: in online games, a friend's signings could count as your own and sell you extra season tickets."
+      "messageFr": "Corrigé : des groupes de supporters pouvaient croire leurs chouchous partis alors qu'ils étaient encore au club ; les fausses alertes et l'humeur perdue sont annulées. Corrigé : certains anciens joueurs affichaient leurs initiales au lieu de leur visage dans le onze des légendes.",
+      "messageEn": "Fixed: supporters' groups could think their favourites had left while they were still at the club; the false alerts and the lost mood are undone. Fixed: some former players showed initials instead of their face in the legends XI."
     },
     "amicaux": {
       "version": "0.3.1",
