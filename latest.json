@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-09T16:59:06Z",
+  "published": "2026-12-09T17:11:16Z",
   "mods": {
     "academy": {
-      "version": "1.0.55",
+      "version": "1.0.56",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.55/HeffemAcademy.dll",
-      "sha256": "ed80d4a1f848975267717e2817f1ab0339ef2db92c3b7c8abc9c0e32b9e4ddcf",
-      "size": 9814528,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.56/HeffemAcademy.dll",
+      "sha256": "d6f58e0ada7c4b36673c81190c38bd1a0f4e1d5603f66bab08fb2592d9726b5e",
+      "size": 9815552,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé pour FM 27.2 : les enfants de ton académie rejoignent de nouveau la promotion des jeunes.",
-      "messageEn": "Fixed for FM 27.2: your academy kids join the youth intake again."
+      "messageFr": "FM 27.2 : correctif de la promotion des jeunes complété, tes enfants sont placés dans toutes les parties.",
+      "messageEn": "FM 27.2: youth intake fix completed, your kids are placed in every save."
     },
     "tirage": {
       "version": "0.6.48",
