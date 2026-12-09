@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T17:53:41Z",
+  "published": "2026-12-09T18:14:04Z",
   "mods": {
     "academy": {
       "version": "1.0.56",
@@ -41,6 +41,16 @@
       "minLoader": "BepInEx 6 be.793",
       "messageFr": "Parties en ligne sur FM 27.2 : le mod fonctionne de nouveau quand tu rejoins la partie de quelqu'un.",
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
+    },
+    "tactictest": {
+      "version": "0.0.3",
+      "dll": "HeffemTacticTest.dll",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.3/HeffemTacticTest.dll",
+      "sha256": "423304446d4765ba45b8c0081743bb59f8a5b83178ba595d6ccd92442a8eee31",
+      "size": 2657280,
+      "minLoader": "BepInEx 6 be.793",
+      "messageFr": "Fonctionne avec FM 27.2. Mises à jour automatiques. La tactique est vraiment contrôlée pour chaque club avant le test : si elle ne peut pas être mise en place, le test ne part pas. Les clubs qui ont changé de tactique sont écartés des résultats.",
+      "messageEn": "Works with FM 27.2. Automatic updates. The tactic is now really checked for every club before the test: if it can't be set, the test doesn't start. Clubs that changed tactic are left out of the results."
     }
   }
 }
