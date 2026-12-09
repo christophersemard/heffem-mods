@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T23:03:46Z",
+  "published": "2026-12-09T23:47:22Z",
   "mods": {
     "academy": {
       "version": "1.0.57",
@@ -43,14 +43,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "tactictest": {
-      "version": "0.0.3",
+      "version": "0.0.4",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.3/HeffemTacticTest.dll",
-      "sha256": "423304446d4765ba45b8c0081743bb59f8a5b83178ba595d6ccd92442a8eee31",
-      "size": 2657280,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.4/HeffemTacticTest.dll",
+      "sha256": "2c89e5bdf784a8d3b5ef950946758194dd8182c1ecf701f76ab516c6e1bd948e",
+      "size": 2663936,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Fonctionne avec FM 27.2. Mises à jour automatiques. La tactique est vraiment contrôlée pour chaque club avant le test : si elle ne peut pas être mise en place, le test ne part pas. Les clubs qui ont changé de tactique sont écartés des résultats.",
-      "messageEn": "Works with FM 27.2. Automatic updates. The tactic is now really checked for every club before the test: if it can't be set, the test doesn't start. Clubs that changed tactic are left out of the results."
+      "messageFr": "Nouveau filtre dans les résultats : n'afficher que les tests d'une version du jeu. Chaque test garde maintenant la bonne version du jeu.",
+      "messageEn": "New filter in the results: show only the tests of one game version. Each test now keeps the right game version."
     }
   }
 }
