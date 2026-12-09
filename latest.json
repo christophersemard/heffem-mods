@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T12:44:37Z",
+  "published": "2026-12-09T12:44:56Z",
   "mods": {
     "academy": {
       "version": "1.0.51",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed: some country flags could be wrong when the game is in another language. Small display fixes."
     },
     "direction": {
-      "version": "0.7.7",
+      "version": "0.7.8",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.7/HeffemDirection.dll",
-      "sha256": "73b246f290fde327096376a5151180881c3c5cc19ab63398438a790adc6b3b44",
-      "size": 13518848,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.8/HeffemDirection.dll",
+      "sha256": "5b8eeb02c0c6e8af41c88e0ba0603f73e3df1f18cf5d8e265cec96e118a47aac",
+      "size": 13520384,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : traduction russe, merci à rengolf [AG]. Corrigé : quand une promesse à la ville ou aux souscripteurs plafonne le prix de la place, la grille le dit maintenant, avec la date de fin.",
-      "messageEn": "New: Russian translation, thanks to rengolf [AG]. Fixed: when a promise to the city or bondholders caps the ticket price, the price list now says so and until when."
+      "messageFr": "Fonctionne avec FM 27.2.",
+      "messageEn": "Works with FM 27.2."
     },
     "amicaux": {
       "version": "0.3.2",
