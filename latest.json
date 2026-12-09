@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T14:50:11Z",
+  "published": "2026-12-09T15:16:50Z",
   "mods": {
     "academy": {
       "version": "1.0.52",
@@ -23,14 +23,14 @@
       "messageEn": "Works again with FM 27.2 (leagues added automatically). Mac installer: clear message if the package was unzipped inside the game folder."
     },
     "direction": {
-      "version": "0.7.8",
+      "version": "0.7.9",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.8/HeffemDirection.dll",
-      "sha256": "5b8eeb02c0c6e8af41c88e0ba0603f73e3df1f18cf5d8e265cec96e118a47aac",
-      "size": 13520384,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.9/HeffemDirection.dll",
+      "sha256": "07259b1329b4df148286f33a2205f620bc6e2936add10249dc09951481cccca1",
+      "size": 13523968,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Fonctionne avec FM 27.2.",
-      "messageEn": "Works with FM 27.2."
+      "messageFr": "Mises à jour automatiques : si un autre mod Heffem ne peut pas démarrer (par exemple après une mise à jour du jeu), son correctif est maintenant téléchargé pour lui.",
+      "messageEn": "Automatic updates: if another Heffem mod can't start (for example after a game update), its fix is now downloaded for it."
     },
     "amicaux": {
       "version": "0.3.2",

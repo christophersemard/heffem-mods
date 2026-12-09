@@ -19,7 +19,7 @@ Latest packages of each mod. These links never change: share them as they are. /
 <!-- /downloads:tirage -->
 
 <!-- downloads:direction -->
-**Heffem Front Office** (0.7.8): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Mac.zip)
+**Heffem Front Office** (0.7.9): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Mac.zip)
 <!-- /downloads:direction -->
 <!-- /downloads-section -->
 
