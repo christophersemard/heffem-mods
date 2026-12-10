@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T17:42:51Z",
+  "published": "2026-12-10T17:43:12Z",
   "mods": {
     "academy": {
       "version": "1.0.58",
@@ -33,14 +33,14 @@
       "messageEn": "New: Rivalries page. Add your own rivals, and big matches against the same club create new rivalries. Legends page redesigned with photos, and you can add anyone. You can choose the key that opens the mod. Fixed: youth levels dropping back, shops that never paid off, and national programmes closed in some countries."
     },
     "amicaux": {
-      "version": "0.3.4",
+      "version": "0.3.5",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.4/HeffemFriendlies.dll",
-      "sha256": "19071e1650c6669023bb06849b188493839d2118144c1c41054cc286bb907691",
-      "size": 2852352,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.5/HeffemFriendlies.dll",
+      "sha256": "4fb3936f4af13db724318505c6e29c082a56f66e546a80b2db7052e3ba7f2f30",
+      "size": 2906624,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Amicaux programmés de façon plus fiable. En ligne, les invités ne peuvent plus agir quand l'hôte coupe le mod.",
-      "messageEn": "Friendlies are arranged more reliably. In online games, guests can no longer act when the host turns the mod off."
+      "messageFr": "Nouveau : traduction allemande. Calendrier plus lisible. Corrigé : le mod pouvait rester bloqué au chargement, et le réglage des amicaux par le staff.",
+      "messageEn": "New: German translation. Clearer calendar. Fixed: the mod could stay stuck while loading, and the staff setting for friendlies."
     },
     "tactictest": {
       "version": "0.0.5",
