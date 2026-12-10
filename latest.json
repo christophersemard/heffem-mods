@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T09:40:19Z",
+  "published": "2026-12-10T10:27:15Z",
   "mods": {
     "academy": {
       "version": "1.0.58",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.14",
+      "version": "0.7.15",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.14/HeffemDirection.dll",
-      "sha256": "0746af4997571ff746e1f0c99b396ae4486e477f3e9345df2dbbe7cd290e021d",
-      "size": 14878208,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.15/HeffemDirection.dll",
+      "sha256": "c651fd2ea4c0f2d05adc98ec013f2b5d8f4d500ed079ee86f9f9f9954a1cf182",
+      "size": 14881792,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : traduction allemande. Tournées : quand un de tes amicaux bloque un match, la page Tournées te dit lequel annuler, et les matchs qui n'ont pas pu être programmés sont retentés. Les contrats principaux ne se renégocient plus juste après la signature. Opérations jeunes plus courtes.",
-      "messageEn": "New: German translation. Tours: when one of your friendlies blocks a tour match, the Tours page tells you which one to cancel, and matches that couldn't be arranged are tried again. Main sponsor deals can't be renegotiated right after signing. Shorter youth operations."
+      "messageFr": "Corrigé en ligne : les invités ne pouvaient pas avoir de clubs affiliés ni de club parent.",
+      "messageEn": "Fixed in online games: guests couldn't get affiliates or a parent club."
     },
     "amicaux": {
       "version": "0.3.4",
