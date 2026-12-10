@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T23:46:02Z",
+  "published": "2026-12-10T23:46:25Z",
   "mods": {
     "academy": {
       "version": "1.1.1",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.17",
+      "version": "0.7.18",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.17/HeffemDirection.dll",
-      "sha256": "a836dcce3cf98f7c7aa05ec63d0363ee2359bf25ade7fbad9daa3831ce7bf01a",
-      "size": 15003136,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.18/HeffemDirection.dll",
+      "sha256": "1b760674886960e2d8e63ac4f259c4955b5a4ee142e5a21a9af8f0fdd88ab879",
+      "size": 15009792,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : une montée ratée ou une relégation peut créer une rivalité, et celles des saisons passées sont retrouvées. Les rivalités comptent dans les prix des billets, la boutique et l'humeur des supporters. Logos et visages plus rapides. Corrigé : affiliations qui ne prenaient jamais fin, et niveaux des jeunes longs à revenir.",
-      "messageEn": "New: a missed promotion or a relegation can create a rivalry, and rivalries from past seasons are found. Rivalries now affect ticket prices, merchandise and the mood of your fans. Faster logos and faces. Fixed: affiliations that never ended, and youth levels that took weeks to come back."
+      "messageFr": "Nouveau : les clubs satellites affichent le prix payé et le bénéfice ou la perte à la revente. Corrigé : les joueurs des équipes B et C peuvent être prêtés aux satellites, et les dates en anglais affichent le jour avant le mois.",
+      "messageEn": "New: satellite clubs show what you paid and your profit or loss if you sell. Fixed: B and C team players can be loaned to satellites, and English dates show the day before the month."
     },
     "amicaux": {
       "version": "0.3.5",
