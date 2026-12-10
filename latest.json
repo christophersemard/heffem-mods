@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T10:27:15Z",
+  "published": "2026-12-10T12:01:14Z",
   "mods": {
     "academy": {
       "version": "1.0.58",
@@ -43,14 +43,14 @@
       "messageEn": "Friendlies are arranged more reliably. In online games, guests can no longer act when the host turns the mod off."
     },
     "tactictest": {
-      "version": "0.0.4",
+      "version": "0.0.5",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.4/HeffemTacticTest.dll",
-      "sha256": "2c89e5bdf784a8d3b5ef950946758194dd8182c1ecf701f76ab516c6e1bd948e",
-      "size": 2663936,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.5/HeffemTacticTest.dll",
+      "sha256": "75779d82f63f7a16fd6d78dc1faa38ae0954e90b48aa3d01241d5a90c4a738c9",
+      "size": 2665472,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau filtre dans les résultats : n'afficher que les tests d'une version du jeu. Chaque test garde maintenant la bonne version du jeu.",
-      "messageEn": "New filter in the results: show only the tests of one game version. Each test now keeps the right game version."
+      "messageFr": "Corrigé : un test pouvait refuser de partir parce qu'un club reprenait son ancienne tactique au chargement des CPA.",
+      "messageEn": "Fixed: a test could refuse to start because one club went back to its old tactic when set pieces were loaded."
     }
   }
 }
