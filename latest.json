@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-09T23:52:44Z",
+  "published": "2026-12-10T09:40:01Z",
   "mods": {
     "academy": {
       "version": "1.0.58",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.13",
+      "version": "0.7.14",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.13/HeffemDirection.dll",
-      "sha256": "26432bdd6551313ee6cce31dae1320378f5068c0eabd49ad31e76d1d25fd5b93",
-      "size": 14191104,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.14/HeffemDirection.dll",
+      "sha256": "0746af4997571ff746e1f0c99b396ae4486e477f3e9345df2dbbe7cd290e021d",
+      "size": 14878208,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Messagerie plus claire : chaque nouvelle montre ce qu'elle a rapporté, avec un bouton vers la bonne page. Espagnol relu. En ligne, les invités ne peuvent plus agir quand l'hôte coupe le mod. Corrigé : la pastille du menu restait après lecture, et la mauvaise monnaie sur Mac.",
-      "messageEn": "Clearer inbox: news now shows what you gained, with a button to the right page. Spanish reviewed. In online games, guests can no longer act when the host turns the mod off. Fixed: the menu badge stayed on after reading, and the wrong currency on Mac."
+      "messageFr": "Nouveau : traduction allemande. Tournées : quand un de tes amicaux bloque un match, la page Tournées te dit lequel annuler, et les matchs qui n'ont pas pu être programmés sont retentés. Les contrats principaux ne se renégocient plus juste après la signature. Opérations jeunes plus courtes.",
+      "messageEn": "New: German translation. Tours: when one of your friendlies blocks a tour match, the Tours page tells you which one to cancel, and matches that couldn't be arranged are tried again. Main sponsor deals can't be renegotiated right after signing. Shorter youth operations."
     },
     "amicaux": {
       "version": "0.3.3",
