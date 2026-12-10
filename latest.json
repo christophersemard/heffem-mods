@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-10T17:52:48Z",
+  "published": "2026-12-10T21:56:14Z",
   "mods": {
     "academy": {
-      "version": "1.0.59",
+      "version": "1.1.0",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.59/HeffemAcademy.dll",
-      "sha256": "586992255389941ace7d341347243a3a18559a676a674c48df2def2200c57dc2",
-      "size": 9840640,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.1.0/HeffemAcademy.dll",
+      "sha256": "30f12781f5c424e32169a285e48b9a8e92b9a239d04a26cee85519a88426a20a",
+      "size": 9844736,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : lance en un clic toutes les détections conseillées par ton staff.",
-      "messageEn": "New: start all the scouting trips your staff advises in one click."
+      "messageFr": "Nouveau filtre : les repérés qui ont une place libre. Les jeunes arrivent désormais proches du potentiel annoncé par ton staff. Repérage rééquilibré, avec un peu plus de U15 les premières saisons. Les listes se trient selon les lettres affichées. Mac : correctif de lancement.",
+      "messageEn": "New filter: scouted kids with a free place. Kids now arrive close to the potential your staff announced. Youth scouting rebalanced, with a few more U15s in your first seasons. Lists now sort by the grades shown. Mac: launch fix."
     },
     "tirage": {
       "version": "0.6.48",
