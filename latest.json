@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-10T17:43:12Z",
+  "published": "2026-12-10T17:52:48Z",
   "mods": {
     "academy": {
-      "version": "1.0.58",
+      "version": "1.0.59",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.58/HeffemAcademy.dll",
-      "sha256": "3915b2dfe20a5ee9926d4badcaba0c71b13e8ad634ba07221f20645a6994cb29",
-      "size": 9827328,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.0.59/HeffemAcademy.dll",
+      "sha256": "586992255389941ace7d341347243a3a18559a676a674c48df2def2200c57dc2",
+      "size": 9840640,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé sur Mac : les montants pouvaient s'afficher dans la mauvaise monnaie. En ligne : si l'hôte coupe le mod, les invités sont prévenus et ne peuvent plus agir.",
-      "messageEn": "Fixed on Mac: amounts could be shown in the wrong currency. Online: if the host turns the mod off, guests are told and can no longer act."
+      "messageFr": "Nouveau : lance en un clic toutes les détections conseillées par ton staff.",
+      "messageEn": "New: start all the scouting trips your staff advises in one click."
     },
     "tirage": {
       "version": "0.6.48",
