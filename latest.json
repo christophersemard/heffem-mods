@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T12:01:14Z",
+  "published": "2026-12-10T17:42:51Z",
   "mods": {
     "academy": {
       "version": "1.0.58",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.15",
+      "version": "0.7.16",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.15/HeffemDirection.dll",
-      "sha256": "c651fd2ea4c0f2d05adc98ec013f2b5d8f4d500ed079ee86f9f9f9954a1cf182",
-      "size": 14881792,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.16/HeffemDirection.dll",
+      "sha256": "e7c2ba576958ec796994addb3b8250ad12891257988edfdf2690e191d24422b5",
+      "size": 14981120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé en ligne : les invités ne pouvaient pas avoir de clubs affiliés ni de club parent.",
-      "messageEn": "Fixed in online games: guests couldn't get affiliates or a parent club."
+      "messageFr": "Nouveau : page Rivalités. Ajoute tes propres rivaux, et les grands matchs contre un même club créent de nouvelles rivalités. Page Légendes refaite avec photos, et tu peux ajouter qui tu veux. La touche qui ouvre le mod se choisit. Corrigé : niveaux des jeunes qui redescendaient, boutiques jamais rentables, et programmes nationaux fermés dans certains pays.",
+      "messageEn": "New: Rivalries page. Add your own rivals, and big matches against the same club create new rivalries. Legends page redesigned with photos, and you can add anyone. You can choose the key that opens the mod. Fixed: youth levels dropping back, shops that never paid off, and national programmes closed in some countries."
     },
     "amicaux": {
       "version": "0.3.4",
