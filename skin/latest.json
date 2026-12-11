@@ -1,24 +1,24 @@
 {
  "format": 1,
- "published": "2026-12-10T14:09:54Z",
- "version": "2.0.1",
- "messageFr": "Fiche joueur, pages club et compétition, Tactiques et calendrier retravaillés, nouvelles options et beaucoup de corrections.",
- "messageEn": "Player profile, club and competition pages, Tactics and calendar reworked, new options and many fixes.",
+ "published": "2026-12-11T01:24:34Z",
+ "version": "2.0.2",
+ "messageFr": "La plus grosse mise à jour du skin : recherche de joueurs intégrée, Portail, écran Continuer, accueil et listes de matchs refaits, fiche joueur, club, compétition et Tactiques retravaillés.",
+ "messageEn": "The biggest update of the skin so far: built-in player search, new Portal, Continue screen, home screen and match lists, and reworked player, club, competition and Tactics pages.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.1",
+   "version": "2.0.2",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.1/heffem-skin-2.0.1-fm27.2.zip",
-   "sha256": "11d6826302dbf16c3bf31075f3b4a7a4ad76a062f635b811d1243c2861bd5740",
-   "size": 52089687,
-   "messageFr": "Fiche joueur, pages club et compétition, Tactiques et calendrier retravaillés, nouvelles options et beaucoup de corrections.",
-   "messageEn": "Player profile, club and competition pages, Tactics and calendar reworked, new options and many fixes."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.2/heffem-skin-2.0.2-fm27.2.zip",
+   "sha256": "0f4022606fd1dd1603ffac2637b68ac045ab9b4fd7963d39b56ee3c44fcdb53f",
+   "size": 53307267,
+   "messageFr": "La plus grosse mise à jour du skin : recherche de joueurs intégrée, Portail, écran Continuer, accueil et listes de matchs refaits, fiche joueur, club, compétition et Tactiques retravaillés.",
+   "messageEn": "The biggest update of the skin so far: built-in player search, new Portal, Continue screen, home screen and match lists, and reworked player, club, competition and Tactics pages."
   }
  },
  "installer": {
-  "version": "2.0.1",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.1/Heffem-Skin-Setup-2.0.1.exe",
-  "sha256": "694f5237285c1f599a653675ad3df77bace7690a9a894fc34097403118285c1c",
-  "size": 86638080
+  "version": "2.0.2",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.2/Heffem-Skin-Setup-2.0.2.exe",
+  "sha256": "e58c733c2cd21837923f29e85b07374dcacae00a888953fd01756c014be07588",
+  "size": 87863808
  }
 }
