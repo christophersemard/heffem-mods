@@ -1,24 +1,24 @@
 {
  "format": 1,
- "published": "2026-12-11T01:24:34Z",
- "version": "2.0.2",
- "messageFr": "La plus grosse mise à jour du skin : recherche de joueurs intégrée, Portail, écran Continuer, accueil et listes de matchs refaits, fiche joueur, club, compétition et Tactiques retravaillés.",
- "messageEn": "The biggest update of the skin so far: built-in player search, new Portal, Continue screen, home screen and match lists, and reworked player, club, competition and Tactics pages.",
+ "published": "2026-12-11T14:49:42Z",
+ "version": "2.0.3",
+ "messageFr": "Popup après un résultat immédiat, trophées dans les palmarès, onglet Packs graphiques, installateur refait et première version Mac.",
+ "messageEn": "Instant result pop-up, trophies in honours lists, Graphics packs tab, rebuilt installer and first Mac version.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.2",
+   "version": "2.0.3",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.2/heffem-skin-2.0.2-fm27.2.zip",
-   "sha256": "0f4022606fd1dd1603ffac2637b68ac045ab9b4fd7963d39b56ee3c44fcdb53f",
-   "size": 53307267,
-   "messageFr": "La plus grosse mise à jour du skin : recherche de joueurs intégrée, Portail, écran Continuer, accueil et listes de matchs refaits, fiche joueur, club, compétition et Tactiques retravaillés.",
-   "messageEn": "The biggest update of the skin so far: built-in player search, new Portal, Continue screen, home screen and match lists, and reworked player, club, competition and Tactics pages."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.3/heffem-skin-2.0.3-fm27.2.zip",
+   "sha256": "171acc9ebbe3f1624a3f44766aa57e1831ea036d15dc7aee27230483ae004396",
+   "size": 53415395,
+   "messageFr": "Popup après un résultat immédiat, trophées dans les palmarès, onglet Packs graphiques, installateur refait et première version Mac.",
+   "messageEn": "Instant result pop-up, trophies in honours lists, Graphics packs tab, rebuilt installer and first Mac version."
   }
  },
  "installer": {
-  "version": "2.0.2",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.2/Heffem-Skin-Setup-2.0.2.exe",
-  "sha256": "e58c733c2cd21837923f29e85b07374dcacae00a888953fd01756c014be07588",
-  "size": 87863808
+  "version": "2.0.3",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.3/Heffem-Skin-Setup-2.0.3.exe",
+  "sha256": "363b0f0854870b198e6df9744770576f34f0136dc4a2d7b0d27a7ccdd7820093",
+  "size": 88079872
  }
 }
