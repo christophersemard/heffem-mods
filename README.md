@@ -21,6 +21,10 @@ Latest packages of each mod. These links never change: share them as they are. /
 <!-- downloads:direction -->
 **Heffem Front Office** (0.7.20): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/direction-latest/Heffem-Front-Office-Mac.zip)
 <!-- /downloads:direction -->
+
+<!-- downloads:amicaux -->
+**Heffem Friendlies** (1.0.0): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Mac.zip)
+<!-- /downloads:amicaux -->
 <!-- /downloads-section -->
 
 ## What's in here

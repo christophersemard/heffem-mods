@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T17:26:47Z",
+  "published": "2026-12-11T18:53:38Z",
   "mods": {
     "academy": {
       "version": "1.2.0",
@@ -33,14 +33,14 @@
       "messageEn": "New: choose the date format in Options. Fixed: followers, stadium fill and legends going empty after reloading a save, and very large stadiums stuck in read-only."
     },
     "amicaux": {
-      "version": "0.3.5",
+      "version": "1.0.0",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-0.3.5/HeffemFriendlies.dll",
-      "sha256": "4fb3936f4af13db724318505c6e29c082a56f66e546a80b2db7052e3ba7f2f30",
-      "size": 2906624,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.0/HeffemFriendlies.dll",
+      "sha256": "86ffe55f00764405ae8494a0d35213e14e666cee06aab42b715d8af6f8f6e2d1",
+      "size": 2920960,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : traduction allemande. Calendrier plus lisible. Corrigé : le mod pouvait rester bloqué au chargement, et le réglage des amicaux par le staff.",
-      "messageEn": "New: German translation. Clearer calendar. Fixed: the mod could stay stuck while loading, and the staff setting for friendlies."
+      "messageFr": "Première sortie publique. Nouveau : la réserve et les jeunes affrontent des équipes de leur catégorie. Correctifs du trophée du club et des noms d'équipes après un changement de partie.",
+      "messageEn": "First public release. New: reserve and youth teams play teams of their own category. Fixes for the club's trophy and for team names after changing save."
     },
     "tactictest": {
       "version": "0.0.5",
