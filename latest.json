@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-11T21:05:38Z",
+  "published": "2026-12-11T21:06:01Z",
   "mods": {
     "academy": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.0/HeffemAcademy.dll",
-      "sha256": "ce9d1fcbd4e5d0499b88cac97c88d2640f6dca3dc3c7fabee53437ce9260bde9",
-      "size": 9958400,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.1/HeffemAcademy.dll",
+      "sha256": "7561739b9cc61430295504a7f32966aa242b08c755d56e7fe39c067f6bbff3b7",
+      "size": 9945600,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mon centre fait peau neuve : une vue isométrique qui évolue avec tes pôles. Double nationalité corrigée. Les étiquettes NEW s'effacent dès la visite. Divers correctifs.",
-      "messageEn": "My centre has a brand new look: an isometric view that grows with your units. Dual nationality fixed. NEW tags clear as soon as you visit. Various fixes."
+      "messageFr": "Tes programmes sont conservés après le rechargement d'une partie. Russe complété, merci à map788. Divers correctifs.",
+      "messageEn": "Your programmes are kept after reloading a save. Russian completed, thanks to map788. Various fixes."
     },
     "tirage": {
       "version": "0.6.48",
