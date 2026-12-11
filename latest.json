@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-10T23:46:25Z",
+  "published": "2026-12-11T01:09:36Z",
   "mods": {
     "academy": {
       "version": "1.1.1",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.18",
+      "version": "0.7.19",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.18/HeffemDirection.dll",
-      "sha256": "1b760674886960e2d8e63ac4f259c4955b5a4ee142e5a21a9af8f0fdd88ab879",
-      "size": 15009792,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.19/HeffemDirection.dll",
+      "sha256": "8f12da42f8f5906d6a30e4d87a99d7190fd1c09152e36f6cd98ce7648d0577b7",
+      "size": 15010304,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : les clubs satellites affichent le prix payé et le bénéfice ou la perte à la revente. Corrigé : les joueurs des équipes B et C peuvent être prêtés aux satellites, et les dates en anglais affichent le jour avant le mois.",
-      "messageEn": "New: satellite clubs show what you paid and your profit or loss if you sell. Fixed: B and C team players can be loaned to satellites, and English dates show the day before the month."
+      "messageFr": "Corrigé : les joueurs des équipes B et C apparaissent vraiment dans les prêts aux satellites. Photos des joueurs dans la fenêtre de prêt.",
+      "messageEn": "Fixed: B and C team players now really show up in satellite loans. Player photos in the loan window."
     },
     "amicaux": {
       "version": "0.3.5",
