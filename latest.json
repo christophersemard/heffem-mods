@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T21:06:22Z",
+  "published": "2026-12-11T22:13:00Z",
   "mods": {
     "academy": {
       "version": "1.2.1",
@@ -33,14 +33,14 @@
       "messageEn": "New \"What's new\" page in the Options. Russian improved, thanks to map788. Small fixes."
     },
     "amicaux": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.1/HeffemFriendlies.dll",
-      "sha256": "af20eddc362d182487d3f06bee2816600fead4923e9a8d12a9024f610273c678",
-      "size": 3041280,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.2/HeffemFriendlies.dll",
+      "sha256": "6db3647ba60667218e586d959d535c7a063a3a78d64a873ccc7babaff5f65acc",
+      "size": 3040768,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Disponible en russe et en arabe, merci à map788 et A.Salah91. Petits correctifs.",
-      "messageEn": "Now in Russian and Arabic, thanks to map788 and A.Salah91. Small fixes."
+      "messageFr": "Mac : correctif des amicaux bloqués sur « Loading... » avec certains chargeurs de mods.",
+      "messageEn": "Mac: fixed friendlies stuck on \"Loading...\" with some mod loaders."
     },
     "tactictest": {
       "version": "0.0.5",
