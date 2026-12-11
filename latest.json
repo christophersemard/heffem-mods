@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T21:05:09Z",
+  "published": "2026-12-11T21:05:38Z",
   "mods": {
     "academy": {
       "version": "1.2.0",
@@ -33,14 +33,14 @@
       "messageEn": "New \"What's new\" page in the Options. Russian improved, thanks to map788. Small fixes."
     },
     "amicaux": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.0/HeffemFriendlies.dll",
-      "sha256": "86ffe55f00764405ae8494a0d35213e14e666cee06aab42b715d8af6f8f6e2d1",
-      "size": 2920960,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.1/HeffemFriendlies.dll",
+      "sha256": "af20eddc362d182487d3f06bee2816600fead4923e9a8d12a9024f610273c678",
+      "size": 3041280,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Première sortie publique. Nouveau : la réserve et les jeunes affrontent des équipes de leur catégorie. Correctifs du trophée du club et des noms d'équipes après un changement de partie.",
-      "messageEn": "First public release. New: reserve and youth teams play teams of their own category. Fixes for the club's trophy and for team names after changing save."
+      "messageFr": "Disponible en russe et en arabe, merci à map788 et A.Salah91. Petits correctifs.",
+      "messageEn": "Now in Russian and Arabic, thanks to map788 and A.Salah91. Small fixes."
     },
     "tactictest": {
       "version": "0.0.5",
