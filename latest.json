@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T22:13:21Z",
+  "published": "2026-12-11T23:19:39Z",
   "mods": {
     "academy": {
       "version": "1.2.1",
@@ -13,14 +13,14 @@
       "messageEn": "Your programmes are kept after reloading a save. Russian completed, thanks to map788. Various fixes."
     },
     "tirage": {
-      "version": "0.6.49",
+      "version": "0.6.50",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.49/HeffemTirage.dll",
-      "sha256": "a63d0ba2b910fa05df52954109e6de8fddbe03509cf2a2c27824460b20da2e36",
-      "size": 2817536,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.50/HeffemTirage.dll",
+      "sha256": "c9e1f4e708c50f07ddf13d60e3feff6508900a1fc83d07ac309c5b4783cb78f4",
+      "size": 2844672,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "La date est de nouveau juste après le rechargement d'une partie. Correctif Mac pour les parties en ligne. Divers correctifs.",
-      "messageEn": "The date is right again after reloading a save. Mac fix for online games. Various fixes."
+      "messageFr": "Le mod ne reste plus en pause quand une mauvaise date s'affiche à l'écran. Message plus clair quand le mod est en pause.",
+      "messageEn": "The mod no longer stays paused when a wrong date shows on screen. Clearer message when the mod is paused."
     },
     "direction": {
       "version": "1.0.2",
