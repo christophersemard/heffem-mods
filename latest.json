@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-11T10:18:11Z",
+  "published": "2026-12-11T17:26:47Z",
   "mods": {
     "academy": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.1.1/HeffemAcademy.dll",
-      "sha256": "ff4d86a5a2144e3bd209b0b835ed81eb005ba864def03e1ddde75fe8af01a9ff",
-      "size": 9852416,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.0/HeffemAcademy.dll",
+      "sha256": "ce9d1fcbd4e5d0499b88cac97c88d2640f6dca3dc3c7fabee53437ce9260bde9",
+      "size": 9958400,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mac : le mur des anciens se remplit. Fiches des anciens corrigées. Conseils de repérage corrigés. Les visages se chargent plus vite.",
-      "messageEn": "Mac: your Alumni wall now fills up. Former players' pages fixed. Scouting advice fixed. Faces load faster."
+      "messageFr": "Mon centre fait peau neuve : une vue isométrique qui évolue avec tes pôles. Double nationalité corrigée. Les étiquettes NEW s'effacent dès la visite. Divers correctifs.",
+      "messageEn": "My centre has a brand new look: an isometric view that grows with your units. Dual nationality fixed. NEW tags clear as soon as you visit. Various fixes."
     },
     "tirage": {
       "version": "0.6.48",
