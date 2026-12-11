@@ -1,24 +1,24 @@
 {
  "format": 1,
- "published": "2026-12-11T14:49:42Z",
- "version": "2.0.3",
- "messageFr": "Popup après un résultat immédiat, trophées dans les palmarès, onglet Packs graphiques, installateur refait et première version Mac.",
- "messageEn": "Instant result pop-up, trophies in honours lists, Graphics packs tab, rebuilt installer and first Mac version.",
+ "published": "2026-12-11T16:26:24Z",
+ "version": "2.0.4",
+ "messageFr": "Mises à jour bien visibles, têtes des packs dans la Composition, choix de la police et installation Mac corrigée.",
+ "messageEn": "Updates you can't miss, face packs on the Lineup screen, font choice and fixed Mac installation.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.3",
+   "version": "2.0.4",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.3/heffem-skin-2.0.3-fm27.2.zip",
-   "sha256": "171acc9ebbe3f1624a3f44766aa57e1831ea036d15dc7aee27230483ae004396",
-   "size": 53415395,
-   "messageFr": "Popup après un résultat immédiat, trophées dans les palmarès, onglet Packs graphiques, installateur refait et première version Mac.",
-   "messageEn": "Instant result pop-up, trophies in honours lists, Graphics packs tab, rebuilt installer and first Mac version."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.4/heffem-skin-2.0.4-fm27.2.zip",
+   "sha256": "a845550901fb378a6a5dc8cf4880961dc2ce80eb4a2e02a9ad467f089fa76f56",
+   "size": 53427362,
+   "messageFr": "Mises à jour bien visibles, têtes des packs dans la Composition, choix de la police et installation Mac corrigée.",
+   "messageEn": "Updates you can't miss, face packs on the Lineup screen, font choice and fixed Mac installation."
   }
  },
  "installer": {
-  "version": "2.0.3",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.3/Heffem-Skin-Setup-2.0.3.exe",
-  "sha256": "363b0f0854870b198e6df9744770576f34f0136dc4a2d7b0d27a7ccdd7820093",
-  "size": 88079872
+  "version": "2.0.4",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.4/Heffem-Skin-Setup-2.0.4.exe",
+  "sha256": "e5c56d8471d38c81538e7a2010ccd062fac45f8142c4f82c53388bfbd0bfc9e8",
+  "size": 88107520
  }
 }
