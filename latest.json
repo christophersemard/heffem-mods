@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T18:53:38Z",
+  "published": "2026-12-11T19:04:44Z",
   "mods": {
     "academy": {
       "version": "1.2.0",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.20",
+      "version": "1.0.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.20/HeffemDirection.dll",
-      "sha256": "f4fd5b86afb16871d4bcd0be397f659d64d05ad91c4b25869b2e66a9fa78c986",
-      "size": 15014912,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.0/HeffemDirection.dll",
+      "sha256": "58a3cd1c3507d28e15bf5482312eaa78a77df5aa86b9c1041a4997833a7af434",
+      "size": 15019008,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : format des dates au choix dans les Options. Corrigé : abonnés, remplissage du stade et légendes vides après le rechargement d'une partie, et très grands stades bloqués en lecture seule.",
-      "messageEn": "New: choose the date format in Options. Fixed: followers, stadium fill and legends going empty after reloading a save, and very large stadiums stuck in read-only."
+      "messageFr": "Première sortie publique, merci à tous les bêta-testeurs ! Financement des projets et fenêtres à étapes plus clairs, carte du territoire plus grande. Corrigé : un joueur prêté revenu plus tôt libère sa place au satellite, et un stade du jeu déjà ouvert ne bloque plus tes projets.",
+      "messageEn": "First public release, thanks to all the beta testers! Clearer project funding and step windows, a bigger territory map. Fixed: a loaned player back early frees his satellite slot, and a game stadium already open no longer blocks your projects."
     },
     "amicaux": {
       "version": "1.0.0",
