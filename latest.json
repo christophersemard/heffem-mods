@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T01:09:36Z",
+  "published": "2026-12-11T10:18:11Z",
   "mods": {
     "academy": {
       "version": "1.1.1",
@@ -23,14 +23,14 @@
       "messageEn": "Online games on FM 27.2: the mod works again when you join someone else's game."
     },
     "direction": {
-      "version": "0.7.19",
+      "version": "0.7.20",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.19/HeffemDirection.dll",
-      "sha256": "8f12da42f8f5906d6a30e4d87a99d7190fd1c09152e36f6cd98ce7648d0577b7",
-      "size": 15010304,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-0.7.20/HeffemDirection.dll",
+      "sha256": "f4fd5b86afb16871d4bcd0be397f659d64d05ad91c4b25869b2e66a9fa78c986",
+      "size": 15014912,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : les joueurs des équipes B et C apparaissent vraiment dans les prêts aux satellites. Photos des joueurs dans la fenêtre de prêt.",
-      "messageEn": "Fixed: B and C team players now really show up in satellite loans. Player photos in the loan window."
+      "messageFr": "Nouveau : format des dates au choix dans les Options. Corrigé : abonnés, remplissage du stade et légendes vides après le rechargement d'une partie, et très grands stades bloqués en lecture seule.",
+      "messageEn": "New: choose the date format in Options. Fixed: followers, stadium fill and legends going empty after reloading a save, and very large stadiums stuck in read-only."
     },
     "amicaux": {
       "version": "0.3.5",
