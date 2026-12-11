@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T22:13:00Z",
+  "published": "2026-12-11T22:13:21Z",
   "mods": {
     "academy": {
       "version": "1.2.1",
@@ -23,14 +23,14 @@
       "messageEn": "The date is right again after reloading a save. Mac fix for online games. Various fixes."
     },
     "direction": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.1/HeffemDirection.dll",
-      "sha256": "11e452a95096c595e57d91cf04f77823a759424bacb4a31e6a6f043785277a79",
-      "size": 15006720,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.2/HeffemDirection.dll",
+      "sha256": "1401c16917758f1fe8b394b37e3b0f89c1239cd00580759435e73f8b23b17928",
+      "size": 15006208,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouvelle page « Nouveautés » dans les Options. Russe amélioré, merci à map788. Petits correctifs.",
-      "messageEn": "New \"What's new\" page in the Options. Russian improved, thanks to map788. Small fixes."
+      "messageFr": "Mac : correctif des amicaux bloqués sur « Loading... » avec certains chargeurs de mods.",
+      "messageEn": "Mac: fixed friendlies stuck on \"Loading...\" with some mod loaders."
     },
     "amicaux": {
       "version": "1.0.2",
