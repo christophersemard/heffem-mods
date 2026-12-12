@@ -1,33 +1,33 @@
 {
  "format": 1,
- "published": "2026-12-12T00:47:57Z",
- "version": "2.0.5",
- "messageFr": "Thèmes du skin, féliciter ou critiquer tout l'effectif d'un clic, et pourcentages de condition, forme et fatigue.",
- "messageEn": "Skin themes, praise or criticise the whole squad in one click, and condition, form and fatigue percentages.",
+ "published": "2026-12-12T11:53:08Z",
+ "version": "2.0.6",
+ "messageFr": "Option de force de la couleur, thème clair peaufiné sur de nombreux écrans, et jeu plus fluide.",
+ "messageEn": "Colour strength option, light theme polished on many screens, and smoother play.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.5",
+   "version": "2.0.6",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.5/heffem-skin-2.0.5-fm27.2.zip",
-   "sha256": "67ef3ffeae5f3ef58c60b687a97984b50914b1a46a9ee2e3a67612b2018273a0",
-   "size": 55555311,
-   "messageFr": "Thèmes du skin, féliciter ou critiquer tout l'effectif d'un clic, et pourcentages de condition, forme et fatigue.",
-   "messageEn": "Skin themes, praise or criticise the whole squad in one click, and condition, form and fatigue percentages."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.6/heffem-skin-2.0.6-fm27.2.zip",
+   "sha256": "88d1fcffa7aaf57a380c37555d7eee22f7f0b77dfd58067c722e1ecfb3c04fae",
+   "size": 55561542,
+   "messageFr": "Option de force de la couleur, thème clair peaufiné sur de nombreux écrans, et jeu plus fluide.",
+   "messageEn": "Colour strength option, light theme polished on many screens, and smoother play."
   },
   "e0eb00203019e66677845b67e8349e85": {
-   "version": "2.0.5",
+   "version": "2.0.6",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.5/heffem-skin-2.0.5-fm27.2-gamepass.zip",
-   "sha256": "4906f4f3e24c0011a0ee7984a36dd7a66be0260fc896acdcb0c0217a83f2b90b",
-   "size": 55555312,
-   "messageFr": "Thèmes du skin, féliciter ou critiquer tout l'effectif d'un clic, et pourcentages de condition, forme et fatigue.",
-   "messageEn": "Skin themes, praise or criticise the whole squad in one click, and condition, form and fatigue percentages."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.6/heffem-skin-2.0.6-fm27.2-gamepass.zip",
+   "sha256": "9ca50fa561cf18c64e20ccf23b188675d4cebbf4fe74dad5146febbe4bba592b",
+   "size": 55561542,
+   "messageFr": "Option de force de la couleur, thème clair peaufiné sur de nombreux écrans, et jeu plus fluide.",
+   "messageEn": "Colour strength option, light theme polished on many screens, and smoother play."
   }
  },
  "installer": {
-  "version": "2.0.5",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.5/Heffem-Skin-Setup-2.0.5.exe",
-  "sha256": "27bc3b039890d129ca67548b776a2bdd673ace7bc08f4c5f293d4d7c09622476",
-  "size": 90247168
+  "version": "2.0.6",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.6/Heffem-Skin-Setup-2.0.6.exe",
+  "sha256": "4c5371f9b76d868229d7995ad1ec3ebe4e8b553990017e5082779f71ab9f1734",
+  "size": 90255360
  }
 }
