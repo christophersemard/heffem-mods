@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T10:09:25Z",
+  "published": "2026-12-12T10:09:44Z",
   "mods": {
     "academy": {
       "version": "1.2.2",
@@ -33,14 +33,14 @@
       "messageEn": "Looks better with the Heffem skin: light map in the light theme, icons and rivalry banner follow the theme. Portuguese translation, thanks to EduardoLBF. Small fixes."
     },
     "amicaux": {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.3/HeffemFriendlies.dll",
-      "sha256": "625df1891297eba76bc8b2b7e8768c0243fef73baf71e901cf8f5512291a4ef7",
-      "size": 3051520,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.4/HeffemFriendlies.dll",
+      "sha256": "591ef9ac031e8fa78698d7f1145a5044dc71345b6144c0191b1133039b40e97a",
+      "size": 3057152,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
-      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
+      "messageFr": "Les équipes B et C engagées en championnat peuvent maintenant jouer des amicaux. Plus beau avec le skin Heffem.",
+      "messageEn": "B and C teams playing in a league can now have friendlies. Looks better with the Heffem skin."
     },
     "tactictest": {
       "version": "0.0.5",
