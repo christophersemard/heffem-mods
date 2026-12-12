@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T13:40:22Z",
+  "published": "2026-12-12T13:40:41Z",
   "mods": {
     "academy": {
       "version": "1.2.4",
@@ -33,14 +33,14 @@
       "messageEn": "Japanese translation. Smoother career creation, especially on the team selection screen."
     },
     "amicaux": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.4/HeffemFriendlies.dll",
-      "sha256": "591ef9ac031e8fa78698d7f1145a5044dc71345b6144c0191b1133039b40e97a",
-      "size": 3057152,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.5/HeffemFriendlies.dll",
+      "sha256": "7dcb328c55b9faac053c4ae381d325a0ac93fd860c6b1df1854f94f6f560e7df",
+      "size": 3057664,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les équipes B et C engagées en championnat peuvent maintenant jouer des amicaux. Plus beau avec le skin Heffem.",
-      "messageEn": "B and C teams playing in a league can now have friendlies. Looks better with the Heffem skin."
+      "messageFr": "Création de carrière plus fluide, surtout au choix de l'équipe.",
+      "messageEn": "Smoother career creation, especially on the team selection screen."
     },
     "tactictest": {
       "version": "0.0.5",
