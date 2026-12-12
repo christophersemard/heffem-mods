@@ -1,33 +1,33 @@
 {
  "format": 1,
- "published": "2026-12-12T13:28:54Z",
- "version": "2.0.7",
- "messageFr": "Beaucoup moins de mémoire utilisée, et Start Your Journey lisible en thème clair.",
- "messageEn": "Much lower memory use, and Start Your Journey readable in the light theme.",
+ "published": "2026-12-12T18:24:33Z",
+ "version": "2.0.8",
+ "messageFr": "Option Terrain, thème clair lisible en match, dans les messages et en Tactiques, et cartes de match plus propres.",
+ "messageEn": "Pitch option, light theme readable in matches, messages and Tactics, and tidier match cards.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.7",
+   "version": "2.0.8",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.7/heffem-skin-2.0.7-fm27.2.zip",
-   "sha256": "007d0ceeba7f8843a8bae142f54f97452f5edb92ceb1b574029cbb93ffff7f35",
-   "size": 55552123,
-   "messageFr": "Beaucoup moins de mémoire utilisée, et Start Your Journey lisible en thème clair.",
-   "messageEn": "Much lower memory use, and Start Your Journey readable in the light theme."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.8/heffem-skin-2.0.8-fm27.2.zip",
+   "sha256": "4cc105633e83396a6ee875bcb1b6a22d2ea50572792a2362053f507d763bf0c4",
+   "size": 55706771,
+   "messageFr": "Option Terrain, thème clair lisible en match, dans les messages et en Tactiques, et cartes de match plus propres.",
+   "messageEn": "Pitch option, light theme readable in matches, messages and Tactics, and tidier match cards."
   },
   "e0eb00203019e66677845b67e8349e85": {
-   "version": "2.0.7",
+   "version": "2.0.8",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.7/heffem-skin-2.0.7-fm27.2-gamepass.zip",
-   "sha256": "2f3a770023a015d41707df5978808b2e34900ed937f167230f80f83d43658012",
-   "size": 55552123,
-   "messageFr": "Beaucoup moins de mémoire utilisée, et Start Your Journey lisible en thème clair.",
-   "messageEn": "Much lower memory use, and Start Your Journey readable in the light theme."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.8/heffem-skin-2.0.8-fm27.2-gamepass.zip",
+   "sha256": "919742d16c469fa2126fe937441d5f0502abc5f7e4caa5bbd364f429f84ef35f",
+   "size": 55706770,
+   "messageFr": "Option Terrain, thème clair lisible en match, dans les messages et en Tactiques, et cartes de match plus propres.",
+   "messageEn": "Pitch option, light theme readable in matches, messages and Tactics, and tidier match cards."
   }
  },
  "installer": {
-  "version": "2.0.7",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.7/Heffem-Skin-Setup-2.0.7.exe",
-  "sha256": "3f365e94de5469ed8a41dc1178efbef9a4932c60ad487a2ef790ddbb6f21e4b9",
-  "size": 90246656
+  "version": "2.0.8",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.8/Heffem-Skin-Setup-2.0.8.exe",
+  "sha256": "6b9c0afa0e6ccb22bbe99523ddcaf1f48c3334a67e24f4e104742d3bb40fcd9f",
+  "size": 90404352
  }
 }
