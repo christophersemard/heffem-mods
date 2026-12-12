@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T13:53:48Z",
+  "published": "2026-12-12T13:54:06Z",
   "mods": {
     "academy": {
       "version": "1.2.5",
@@ -43,14 +43,14 @@
       "messageEn": "Even smoother career creation."
     },
     "tactictest": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.5/HeffemTacticTest.dll",
-      "sha256": "75779d82f63f7a16fd6d78dc1faa38ae0954e90b48aa3d01241d5a90c4a738c9",
-      "size": 2665472,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.6/HeffemTacticTest.dll",
+      "sha256": "64db80c1c0e96a5dcc10d141da9cd496e480efd00b05c56aaee2b04089e55296",
+      "size": 2685952,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : un test pouvait refuser de partir parce qu'un club reprenait son ancienne tactique au chargement des CPA.",
-      "messageEn": "Fixed: a test could refuse to start because one club went back to its old tactic when set pieces were loaded."
+      "messageFr": "Création de carrière plus fluide, surtout au choix de l'équipe.",
+      "messageEn": "Smoother career creation, especially on the team selection screen."
     }
   }
 }
