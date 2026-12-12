@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T13:38:23Z",
+  "published": "2026-12-12T13:40:22Z",
   "mods": {
     "academy": {
       "version": "1.2.4",
@@ -23,14 +23,14 @@
       "messageEn": "Smoother career creation, especially on the team selection screen."
     },
     "direction": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.4/HeffemDirection.dll",
-      "sha256": "108a94ae8aa78366bb7788b44517a2338271ebc121609cf231a805308fd7263a",
-      "size": 15680000,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.5/HeffemDirection.dll",
+      "sha256": "aa366fe95cdb57f26a27fcc700f768728b56d51f88019c7094051baf979a6d9f",
+      "size": 16441344,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Plus beau avec le skin Heffem : carte claire en thème clair, icônes et bannière de rivalité au thème. Traduction portugaise, merci à EduardoLBF. Petits correctifs.",
-      "messageEn": "Looks better with the Heffem skin: light map in the light theme, icons and rivalry banner follow the theme. Portuguese translation, thanks to EduardoLBF. Small fixes."
+      "messageFr": "Traduction japonaise. Création de carrière plus fluide, surtout au choix de l'équipe.",
+      "messageEn": "Japanese translation. Smoother career creation, especially on the team selection screen."
     },
     "amicaux": {
       "version": "1.0.4",
