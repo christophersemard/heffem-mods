@@ -1,24 +1,33 @@
 {
  "format": 1,
- "published": "2026-12-11T16:26:24Z",
- "version": "2.0.4",
- "messageFr": "Mises à jour bien visibles, têtes des packs dans la Composition, choix de la police et installation Mac corrigée.",
- "messageEn": "Updates you can't miss, face packs on the Lineup screen, font choice and fixed Mac installation.",
+ "published": "2026-12-12T00:47:57Z",
+ "version": "2.0.5",
+ "messageFr": "Thèmes du skin, féliciter ou critiquer tout l'effectif d'un clic, et pourcentages de condition, forme et fatigue.",
+ "messageEn": "Skin themes, praise or criticise the whole squad in one click, and condition, form and fatigue percentages.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.4",
+   "version": "2.0.5",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.4/heffem-skin-2.0.4-fm27.2.zip",
-   "sha256": "a845550901fb378a6a5dc8cf4880961dc2ce80eb4a2e02a9ad467f089fa76f56",
-   "size": 53427362,
-   "messageFr": "Mises à jour bien visibles, têtes des packs dans la Composition, choix de la police et installation Mac corrigée.",
-   "messageEn": "Updates you can't miss, face packs on the Lineup screen, font choice and fixed Mac installation."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.5/heffem-skin-2.0.5-fm27.2.zip",
+   "sha256": "67ef3ffeae5f3ef58c60b687a97984b50914b1a46a9ee2e3a67612b2018273a0",
+   "size": 55555311,
+   "messageFr": "Thèmes du skin, féliciter ou critiquer tout l'effectif d'un clic, et pourcentages de condition, forme et fatigue.",
+   "messageEn": "Skin themes, praise or criticise the whole squad in one click, and condition, form and fatigue percentages."
+  },
+  "e0eb00203019e66677845b67e8349e85": {
+   "version": "2.0.5",
+   "fm": "27.2",
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.5/heffem-skin-2.0.5-fm27.2-gamepass.zip",
+   "sha256": "4906f4f3e24c0011a0ee7984a36dd7a66be0260fc896acdcb0c0217a83f2b90b",
+   "size": 55555312,
+   "messageFr": "Thèmes du skin, féliciter ou critiquer tout l'effectif d'un clic, et pourcentages de condition, forme et fatigue.",
+   "messageEn": "Skin themes, praise or criticise the whole squad in one click, and condition, form and fatigue percentages."
   }
  },
  "installer": {
-  "version": "2.0.4",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.4/Heffem-Skin-Setup-2.0.4.exe",
-  "sha256": "e5c56d8471d38c81538e7a2010ccd062fac45f8142c4f82c53388bfbd0bfc9e8",
-  "size": 88107520
+  "version": "2.0.5",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.5/Heffem-Skin-Setup-2.0.5.exe",
+  "sha256": "27bc3b039890d129ca67548b776a2bdd673ace7bc08f4c5f293d4d7c09622476",
+  "size": 90247168
  }
 }
