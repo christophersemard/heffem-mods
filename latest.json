@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T19:17:49Z",
+  "published": "2026-12-12T19:48:13Z",
   "mods": {
     "academy": {
       "version": "1.2.6",
@@ -23,14 +23,14 @@
       "messageEn": "Even smoother career creation."
     },
     "direction": {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.7/HeffemDirection.dll",
-      "sha256": "3912ec2f7461f4bb891d3dd86d9b3ea820948793dcfb7b3678588a1fbbbf4e69",
-      "size": 16449024,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.8/HeffemDirection.dll",
+      "sha256": "9f155c92e7bd0bfe87d5fd77ce4c2f2ad3715600ca9b42cb637a517d23987c95",
+      "size": 16449536,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Rappel épinglé au-dessus de ta messagerie tant qu'une décision attend, avec options. Japonais amélioré, merci à もう、ダメ. Correctif de la dette.",
-      "messageEn": "Pinned reminder above your inbox while a decision is waiting, with options. Japanese improved, thanks to もう、ダメ. Debt fix."
+      "messageFr": "Partie en ligne réparée entre Game Pass et Steam.",
+      "messageEn": "Online play fixed between Game Pass and Steam."
     },
     "amicaux": {
       "version": "1.0.7",
