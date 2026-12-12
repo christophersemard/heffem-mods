@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T13:53:00Z",
+  "published": "2026-12-12T13:53:31Z",
   "mods": {
     "academy": {
       "version": "1.2.5",
@@ -23,14 +23,14 @@
       "messageEn": "Even smoother career creation."
     },
     "direction": {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.5/HeffemDirection.dll",
-      "sha256": "aa366fe95cdb57f26a27fcc700f768728b56d51f88019c7094051baf979a6d9f",
-      "size": 16441344,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.6/HeffemDirection.dll",
+      "sha256": "a2ae7263d2eea3d62a59dffff83856976cbb57bd6ce3c9d606dcd6770c9c9e7d",
+      "size": 16441856,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction japonaise. Création de carrière plus fluide, surtout au choix de l'équipe.",
-      "messageEn": "Japanese translation. Smoother career creation, especially on the team selection screen."
+      "messageFr": "Création de carrière encore plus fluide.",
+      "messageEn": "Even smoother career creation."
     },
     "amicaux": {
       "version": "1.0.5",
