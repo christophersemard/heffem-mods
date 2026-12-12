@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T10:10:02Z",
+  "published": "2026-12-12T10:10:22Z",
   "mods": {
     "academy": {
       "version": "1.2.3",
@@ -13,14 +13,14 @@
       "messageEn": "Looks better with the Heffem skin background."
     },
     "tirage": {
-      "version": "0.6.51",
+      "version": "0.6.52",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.51/HeffemTirage.dll",
-      "sha256": "13851d042d5962d7ca4786e04e6af2083d1fb9bf0ff5d807ed61405f1a58b57d",
-      "size": 2855424,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.52/HeffemTirage.dll",
+      "sha256": "80c62b6265802a2ba23849db0c39bd074e3f4a18f4121dc1cf54d16303b96aa7",
+      "size": 2857984,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
-      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
+      "messageFr": "Plus beau sur le fond du skin Heffem.",
+      "messageEn": "Looks better with the Heffem skin background."
     },
     "direction": {
       "version": "1.0.4",
