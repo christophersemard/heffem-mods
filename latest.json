@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-12T10:10:22Z",
+  "published": "2026-12-12T13:38:23Z",
   "mods": {
     "academy": {
-      "version": "1.2.3",
+      "version": "1.2.4",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.3/HeffemAcademy.dll",
-      "sha256": "1548c3acb428f1aeb188c5897d8c693427aa74f28a9646d01a3c5722e980efe9",
-      "size": 9963520,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.4/HeffemAcademy.dll",
+      "sha256": "bd7a41b62fdec8e1db957846381a3db35bdc329aae51ee1c8f331f4e7bb510d0",
+      "size": 9964032,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Plus beau sur le fond du skin Heffem.",
-      "messageEn": "Looks better with the Heffem skin background."
+      "messageFr": "Création de carrière plus fluide, surtout au choix de l'équipe.",
+      "messageEn": "Smoother career creation, especially on the team selection screen."
     },
     "tirage": {
-      "version": "0.6.52",
+      "version": "0.6.53",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.52/HeffemTirage.dll",
-      "sha256": "80c62b6265802a2ba23849db0c39bd074e3f4a18f4121dc1cf54d16303b96aa7",
-      "size": 2857984,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.53/HeffemTirage.dll",
+      "sha256": "977fd1705f446a11672aad246b4cacbc4d3d3fa93dc70ba8e9bbc249aaf07db4",
+      "size": 2858496,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Plus beau sur le fond du skin Heffem.",
-      "messageEn": "Looks better with the Heffem skin background."
+      "messageFr": "Création de carrière plus fluide, surtout au choix de l'équipe.",
+      "messageEn": "Smoother career creation, especially on the team selection screen."
     },
     "direction": {
       "version": "1.0.4",
