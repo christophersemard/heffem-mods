@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-12T15:22:28Z",
+  "published": "2026-12-12T19:17:49Z",
   "mods": {
     "academy": {
-      "version": "1.2.5",
+      "version": "1.2.6",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.5/HeffemAcademy.dll",
-      "sha256": "32c4d0d256da802416081ae8007e7cb06038cdfd32314558b848a5f5f704292d",
-      "size": 9964544,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.6/HeffemAcademy.dll",
+      "sha256": "92bdd65a9bbba9043fed807cc53fa3aeeebffa4492b109b6d2a794e4534b3999",
+      "size": 9988096,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Création de carrière encore plus fluide.",
-      "messageEn": "Even smoother career creation."
+      "messageFr": "Donne un nom à ton académie : crayon à côté du titre dans Mon centre. Le caractère de tes jeunes prend maintenant un peu de celui du capitaine et du responsable des jeunes. Corrigé : encadrement des jeunes mal lu dans certains petits clubs.",
+      "messageEn": "Name your academy: pencil next to the title in My centre. Your kids' character now takes a little from the captain and the Head of Youth Development. Fixed: youth coaching misread at some small clubs."
     },
     "tirage": {
       "version": "0.6.54",
