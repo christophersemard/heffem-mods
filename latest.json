@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-12T10:09:44Z",
+  "published": "2026-12-12T10:10:02Z",
   "mods": {
     "academy": {
-      "version": "1.2.2",
+      "version": "1.2.3",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.2/HeffemAcademy.dll",
-      "sha256": "fd73534b147c36fa5f12f10c9b7621219bea3557c89b25364cae0b9ca86dc09d",
-      "size": 9959424,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.3/HeffemAcademy.dll",
+      "sha256": "1548c3acb428f1aeb188c5897d8c693427aa74f28a9646d01a3c5722e980efe9",
+      "size": 9963520,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
-      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
+      "messageFr": "Plus beau sur le fond du skin Heffem.",
+      "messageEn": "Looks better with the Heffem skin background."
     },
     "tirage": {
       "version": "0.6.51",
