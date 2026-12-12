@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T00:44:40Z",
+  "published": "2026-12-12T00:45:00Z",
   "mods": {
     "academy": {
       "version": "1.2.2",
@@ -13,14 +13,14 @@
       "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
     },
     "tirage": {
-      "version": "0.6.50",
+      "version": "0.6.51",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.50/HeffemTirage.dll",
-      "sha256": "c9e1f4e708c50f07ddf13d60e3feff6508900a1fc83d07ac309c5b4783cb78f4",
-      "size": 2844672,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.51/HeffemTirage.dll",
+      "sha256": "13851d042d5962d7ca4786e04e6af2083d1fb9bf0ff5d807ed61405f1a58b57d",
+      "size": 2855424,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le mod ne reste plus en pause quand une mauvaise date s'affiche à l'écran. Message plus clair quand le mod est en pause.",
-      "messageEn": "The mod no longer stays paused when a wrong date shows on screen. Clearer message when the mod is paused."
+      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
+      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
     },
     "direction": {
       "version": "1.0.3",
