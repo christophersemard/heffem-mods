@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-11T23:19:39Z",
+  "published": "2026-12-12T00:44:01Z",
   "mods": {
     "academy": {
       "version": "1.2.1",
@@ -23,14 +23,14 @@
       "messageEn": "The mod no longer stays paused when a wrong date shows on screen. Clearer message when the mod is paused."
     },
     "direction": {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.2/HeffemDirection.dll",
-      "sha256": "1401c16917758f1fe8b394b37e3b0f89c1239cd00580759435e73f8b23b17928",
-      "size": 15006208,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.3/HeffemDirection.dll",
+      "sha256": "ff99c839e321c7bd9f57aa169fbbea4290bb9e15f5ba29351ec83462431cd02f",
+      "size": 15018496,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mac : correctif des amicaux bloqués sur « Loading... » avec certains chargeurs de mods.",
-      "messageEn": "Mac: fixed friendlies stuck on \"Loading...\" with some mod loaders."
+      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
+      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
     },
     "amicaux": {
       "version": "1.0.2",
