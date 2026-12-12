@@ -23,7 +23,7 @@ Latest packages of each mod. These links never change: share them as they are. /
 <!-- /downloads:direction -->
 
 <!-- downloads:amicaux -->
-**Heffem Friendlies** (1.0.5): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Mac.zip)
+**Heffem Friendlies** (1.0.6): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/amicaux-latest/Heffem-Friendlies-Mac.zip)
 <!-- /downloads:amicaux -->
 <!-- /downloads-section -->
 

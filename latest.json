@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T13:53:31Z",
+  "published": "2026-12-12T13:53:48Z",
   "mods": {
     "academy": {
       "version": "1.2.5",
@@ -33,14 +33,14 @@
       "messageEn": "Even smoother career creation."
     },
     "amicaux": {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.5/HeffemFriendlies.dll",
-      "sha256": "7dcb328c55b9faac053c4ae381d325a0ac93fd860c6b1df1854f94f6f560e7df",
-      "size": 3057664,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.6/HeffemFriendlies.dll",
+      "sha256": "e93734678b4fe1b8770886b697070a0752c1a8509875f91db6846ecc5fec0116",
+      "size": 3058176,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Création de carrière plus fluide, surtout au choix de l'équipe.",
-      "messageEn": "Smoother career creation, especially on the team selection screen."
+      "messageFr": "Création de carrière encore plus fluide.",
+      "messageEn": "Even smoother career creation."
     },
     "tactictest": {
       "version": "0.0.5",
