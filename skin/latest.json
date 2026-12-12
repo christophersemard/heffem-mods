@@ -1,33 +1,33 @@
 {
  "format": 1,
- "published": "2026-12-12T11:53:08Z",
- "version": "2.0.6",
- "messageFr": "Option de force de la couleur, thème clair peaufiné sur de nombreux écrans, et jeu plus fluide.",
- "messageEn": "Colour strength option, light theme polished on many screens, and smoother play.",
+ "published": "2026-12-12T13:28:54Z",
+ "version": "2.0.7",
+ "messageFr": "Beaucoup moins de mémoire utilisée, et Start Your Journey lisible en thème clair.",
+ "messageEn": "Much lower memory use, and Start Your Journey readable in the light theme.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.6",
+   "version": "2.0.7",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.6/heffem-skin-2.0.6-fm27.2.zip",
-   "sha256": "88d1fcffa7aaf57a380c37555d7eee22f7f0b77dfd58067c722e1ecfb3c04fae",
-   "size": 55561542,
-   "messageFr": "Option de force de la couleur, thème clair peaufiné sur de nombreux écrans, et jeu plus fluide.",
-   "messageEn": "Colour strength option, light theme polished on many screens, and smoother play."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.7/heffem-skin-2.0.7-fm27.2.zip",
+   "sha256": "007d0ceeba7f8843a8bae142f54f97452f5edb92ceb1b574029cbb93ffff7f35",
+   "size": 55552123,
+   "messageFr": "Beaucoup moins de mémoire utilisée, et Start Your Journey lisible en thème clair.",
+   "messageEn": "Much lower memory use, and Start Your Journey readable in the light theme."
   },
   "e0eb00203019e66677845b67e8349e85": {
-   "version": "2.0.6",
+   "version": "2.0.7",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.6/heffem-skin-2.0.6-fm27.2-gamepass.zip",
-   "sha256": "9ca50fa561cf18c64e20ccf23b188675d4cebbf4fe74dad5146febbe4bba592b",
-   "size": 55561542,
-   "messageFr": "Option de force de la couleur, thème clair peaufiné sur de nombreux écrans, et jeu plus fluide.",
-   "messageEn": "Colour strength option, light theme polished on many screens, and smoother play."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.7/heffem-skin-2.0.7-fm27.2-gamepass.zip",
+   "sha256": "2f3a770023a015d41707df5978808b2e34900ed937f167230f80f83d43658012",
+   "size": 55552123,
+   "messageFr": "Beaucoup moins de mémoire utilisée, et Start Your Journey lisible en thème clair.",
+   "messageEn": "Much lower memory use, and Start Your Journey readable in the light theme."
   }
  },
  "installer": {
-  "version": "2.0.6",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.6/Heffem-Skin-Setup-2.0.6.exe",
-  "sha256": "4c5371f9b76d868229d7995ad1ec3ebe4e8b553990017e5082779f71ab9f1734",
-  "size": 90255360
+  "version": "2.0.7",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.7/Heffem-Skin-Setup-2.0.7.exe",
+  "sha256": "3f365e94de5469ed8a41dc1178efbef9a4932c60ad487a2ef790ddbb6f21e4b9",
+  "size": 90246656
  }
 }
