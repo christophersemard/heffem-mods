@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T00:44:01Z",
+  "published": "2026-12-12T00:44:21Z",
   "mods": {
     "academy": {
       "version": "1.2.1",
@@ -33,14 +33,14 @@
       "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
     },
     "amicaux": {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.2/HeffemFriendlies.dll",
-      "sha256": "6db3647ba60667218e586d959d535c7a063a3a78d64a873ccc7babaff5f65acc",
-      "size": 3040768,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.3/HeffemFriendlies.dll",
+      "sha256": "625df1891297eba76bc8b2b7e8768c0243fef73baf71e901cf8f5512291a4ef7",
+      "size": 3051520,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mac : correctif des amicaux bloqués sur « Loading... » avec certains chargeurs de mods.",
-      "messageEn": "Mac: fixed friendlies stuck on \"Loading...\" with some mod loaders."
+      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
+      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
     },
     "tactictest": {
       "version": "0.0.5",
