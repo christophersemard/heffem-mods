@@ -1,33 +1,33 @@
 {
  "format": 1,
- "published": "2026-12-12T18:24:33Z",
- "version": "2.0.8",
- "messageFr": "Option Terrain, thème clair lisible en match, dans les messages et en Tactiques, et cartes de match plus propres.",
- "messageEn": "Pitch option, light theme readable in matches, messages and Tactics, and tidier match cards.",
+ "published": "2026-12-12T19:11:01Z",
+ "version": "2.0.9",
+ "messageFr": "Page État de la partie de nouveau utilisable, et noms des joueurs plus légers sur le terrain de Tactiques.",
+ "messageEn": "Game Status page usable again, and lighter player names on the Tactics pitch.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.8",
+   "version": "2.0.9",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.8/heffem-skin-2.0.8-fm27.2.zip",
-   "sha256": "4cc105633e83396a6ee875bcb1b6a22d2ea50572792a2362053f507d763bf0c4",
-   "size": 55706771,
-   "messageFr": "Option Terrain, thème clair lisible en match, dans les messages et en Tactiques, et cartes de match plus propres.",
-   "messageEn": "Pitch option, light theme readable in matches, messages and Tactics, and tidier match cards."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.9/heffem-skin-2.0.9-fm27.2.zip",
+   "sha256": "a4f565ec19d7fa25f405eb7001d555af4ca9812fb301ea2e3c281e850c2cf84c",
+   "size": 55707491,
+   "messageFr": "Page État de la partie de nouveau utilisable, et noms des joueurs plus légers sur le terrain de Tactiques.",
+   "messageEn": "Game Status page usable again, and lighter player names on the Tactics pitch."
   },
   "e0eb00203019e66677845b67e8349e85": {
-   "version": "2.0.8",
+   "version": "2.0.9",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.8/heffem-skin-2.0.8-fm27.2-gamepass.zip",
-   "sha256": "919742d16c469fa2126fe937441d5f0502abc5f7e4caa5bbd364f429f84ef35f",
-   "size": 55706770,
-   "messageFr": "Option Terrain, thème clair lisible en match, dans les messages et en Tactiques, et cartes de match plus propres.",
-   "messageEn": "Pitch option, light theme readable in matches, messages and Tactics, and tidier match cards."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.9/heffem-skin-2.0.9-fm27.2-gamepass.zip",
+   "sha256": "64d91bc3a1f2611e5f525edd298eda4077715311b3f94bf8f695b2b501e9fd05",
+   "size": 55707491,
+   "messageFr": "Page État de la partie de nouveau utilisable, et noms des joueurs plus légers sur le terrain de Tactiques.",
+   "messageEn": "Game Status page usable again, and lighter player names on the Tactics pitch."
   }
  },
  "installer": {
-  "version": "2.0.8",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.8/Heffem-Skin-Setup-2.0.8.exe",
-  "sha256": "6b9c0afa0e6ccb22bbe99523ddcaf1f48c3334a67e24f4e104742d3bb40fcd9f",
-  "size": 90404352
+  "version": "2.0.9",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.9/Heffem-Skin-Setup-2.0.9.exe",
+  "sha256": "b7508ca330db9a112cdb63da0ab9394b2e8cde5c363feba39374e228e162f988",
+  "size": 90405376
  }
 }
