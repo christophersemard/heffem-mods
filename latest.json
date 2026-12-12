@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T19:48:13Z",
+  "published": "2026-12-12T19:48:31Z",
   "mods": {
     "academy": {
       "version": "1.2.6",
@@ -33,14 +33,14 @@
       "messageEn": "Online play fixed between Game Pass and Steam."
     },
     "amicaux": {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.7/HeffemFriendlies.dll",
-      "sha256": "e8ebd13f10324a7bd56c23ee7296aee48a4f9d70b21392ea39b9ade9b5afac86",
-      "size": 3120640,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.8/HeffemFriendlies.dll",
+      "sha256": "ffdeef7c54f206ed96f3bba1489456af80c381d2ae79ec7a3e0d05954d758313",
+      "size": 3121152,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction japonaise, merci à もう、ダメ. Rappel épinglé au-dessus de ta messagerie tant qu'une demande d'amical attend, avec options.",
-      "messageEn": "Japanese translation, thanks to もう、ダメ. Pinned reminder above your inbox while a friendly request is waiting, with options."
+      "messageFr": "Partie en ligne réparée entre Game Pass et Steam.",
+      "messageEn": "Online play fixed between Game Pass and Steam."
     },
     "tactictest": {
       "version": "0.0.6",
