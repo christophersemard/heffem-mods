@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T15:22:09Z",
+  "published": "2026-12-12T15:22:28Z",
   "mods": {
     "academy": {
       "version": "1.2.5",
@@ -33,14 +33,14 @@
       "messageEn": "Pinned reminder above your inbox while a decision is waiting, with options. Japanese improved, thanks to もう、ダメ. Debt fix."
     },
     "amicaux": {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.6/HeffemFriendlies.dll",
-      "sha256": "e93734678b4fe1b8770886b697070a0752c1a8509875f91db6846ecc5fec0116",
-      "size": 3058176,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.7/HeffemFriendlies.dll",
+      "sha256": "e8ebd13f10324a7bd56c23ee7296aee48a4f9d70b21392ea39b9ade9b5afac86",
+      "size": 3120640,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Création de carrière encore plus fluide.",
-      "messageEn": "Even smoother career creation."
+      "messageFr": "Traduction japonaise, merci à もう、ダメ. Rappel épinglé au-dessus de ta messagerie tant qu'une demande d'amical attend, avec options.",
+      "messageEn": "Japanese translation, thanks to もう、ダメ. Pinned reminder above your inbox while a friendly request is waiting, with options."
     },
     "tactictest": {
       "version": "0.0.6",
