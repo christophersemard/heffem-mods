@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T00:45:00Z",
+  "published": "2026-12-12T10:09:25Z",
   "mods": {
     "academy": {
       "version": "1.2.2",
@@ -23,14 +23,14 @@
       "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
     },
     "direction": {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.3/HeffemDirection.dll",
-      "sha256": "ff99c839e321c7bd9f57aa169fbbea4290bb9e15f5ba29351ec83462431cd02f",
-      "size": 15018496,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.4/HeffemDirection.dll",
+      "sha256": "108a94ae8aa78366bb7788b44517a2338271ebc121609cf231a805308fd7263a",
+      "size": 15680000,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Suit les thèmes du skin Heffem (marine, anthracite, clair, club) et sa photo de fond.",
-      "messageEn": "Follows the Heffem skin themes (navy, anthracite, light, club) and its background photo."
+      "messageFr": "Plus beau avec le skin Heffem : carte claire en thème clair, icônes et bannière de rivalité au thème. Traduction portugaise, merci à EduardoLBF. Petits correctifs.",
+      "messageEn": "Looks better with the Heffem skin: light map in the light theme, icons and rivalry banner follow the theme. Portuguese translation, thanks to EduardoLBF. Small fixes."
     },
     "amicaux": {
       "version": "1.0.3",
