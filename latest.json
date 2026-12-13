@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T10:00:52Z",
+  "published": "2026-12-13T14:13:28Z",
   "mods": {
     "academy": {
       "version": "1.2.7",
@@ -23,14 +23,14 @@
       "messageEn": "Even smoother career creation."
     },
     "direction": {
-      "version": "1.0.9",
+      "version": "1.0.10",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.9/HeffemDirection.dll",
-      "sha256": "15525db55e070c38bd424cc44a811bc4ab32f3b8ce2c951f6b38000a7770c4a5",
-      "size": 17092096,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.10/HeffemDirection.dll",
+      "sha256": "7b5c85b9118c33ccb5261cf8c4daec46e1f2bbcdce44316f3015362f3843db04",
+      "size": 17091584,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction néerlandaise, merci à desprinter. Objectifs des partenaires plus justes, pénalité réduite quand c'est manqué de peu. Une notification pour les objectifs nouveaux et manqués (partenaires, mairie, région, direction, supporters). Correctifs, dont un plantage Mac au renommage du stade.",
-      "messageEn": "Dutch translation, thanks to desprinter. Fairer partner targets, with a smaller penalty for a near miss. One notification for new and missed goals (partners, town hall, region, board, supporters). Fixes, including a Mac crash when renaming the stadium."
+      "messageFr": "Japonais amélioré, merci à もう、ダメ. Espagnol amélioré, merci à Nemesis. Les joueurs à l'essai ne deviennent plus les chouchous des supporters. Correctifs.",
+      "messageEn": "Japanese improved, thanks to もう、ダメ. Spanish improved, thanks to Nemesis. Players on trial no longer become supporter favourites. Fixes."
     },
     "amicaux": {
       "version": "1.0.9",
