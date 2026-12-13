@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T18:11:38Z",
+  "published": "2026-12-13T18:12:03Z",
   "mods": {
     "academy": {
       "version": "1.2.8",
@@ -33,14 +33,14 @@
       "messageEn": "On Mac, partner deals are now real game deals. Better partner negotiation. Faces and logos from your packs found even outside Documents. Smoother online games for the host. Fixes."
     },
     "amicaux": {
-      "version": "1.0.9",
+      "version": "1.0.10",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.9/HeffemFriendlies.dll",
-      "sha256": "206395a5537601cffe55650b96bc72590b5fb9d95f4b4e8843e0db4ba21c7738",
-      "size": 3164672,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.10/HeffemFriendlies.dll",
+      "sha256": "31b64799d14f95e0d7c72e0f1a6b6445ad904438b65eccb273bb57c22b7726bc",
+      "size": 3172352,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction italienne, merci à ZeXoGod.",
-      "messageEn": "Italian translation, thanks to ZeXoGod."
+      "messageFr": "Parties en ligne plus fluides pour l'hôte. Logos de tes packs trouvés même hors de Documents. Correctifs.",
+      "messageEn": "Smoother online games for the host. Logos from your packs found even outside Documents. Fixes."
     },
     "tactictest": {
       "version": "0.0.6",
