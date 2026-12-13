@@ -1,33 +1,33 @@
 {
  "format": 1,
- "published": "2026-12-12T19:11:01Z",
- "version": "2.0.9",
- "messageFr": "Page État de la partie de nouveau utilisable, et noms des joueurs plus légers sur le terrain de Tactiques.",
- "messageEn": "Game Status page usable again, and lighter player names on the Tactics pitch.",
+ "published": "2026-12-13T15:02:33Z",
+ "version": "2.0.10",
+ "messageFr": "Touche des options au choix, valeurs à choisir dans une liste, étoiles blanches du potentiel comptées, et horaires corrigés dans les résultats d'après-match.",
+ "messageEn": "Choose the key that opens the skin options, pick values from a list, white potential stars counted, and fixed times in the post-match results.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
-   "version": "2.0.9",
+   "version": "2.0.10",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.9/heffem-skin-2.0.9-fm27.2.zip",
-   "sha256": "a4f565ec19d7fa25f405eb7001d555af4ca9812fb301ea2e3c281e850c2cf84c",
-   "size": 55707491,
-   "messageFr": "Page État de la partie de nouveau utilisable, et noms des joueurs plus légers sur le terrain de Tactiques.",
-   "messageEn": "Game Status page usable again, and lighter player names on the Tactics pitch."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.10/heffem-skin-2.0.10-fm27.2.zip",
+   "sha256": "c940ca0b7439daed2e121556d123c35ddc0ef5d7da249628a9469ed9331a5cc6",
+   "size": 55712830,
+   "messageFr": "Touche des options au choix, valeurs à choisir dans une liste, étoiles blanches du potentiel comptées, et horaires corrigés dans les résultats d'après-match.",
+   "messageEn": "Choose the key that opens the skin options, pick values from a list, white potential stars counted, and fixed times in the post-match results."
   },
   "e0eb00203019e66677845b67e8349e85": {
-   "version": "2.0.9",
+   "version": "2.0.10",
    "fm": "27.2",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.9/heffem-skin-2.0.9-fm27.2-gamepass.zip",
-   "sha256": "64d91bc3a1f2611e5f525edd298eda4077715311b3f94bf8f695b2b501e9fd05",
-   "size": 55707491,
-   "messageFr": "Page État de la partie de nouveau utilisable, et noms des joueurs plus légers sur le terrain de Tactiques.",
-   "messageEn": "Game Status page usable again, and lighter player names on the Tactics pitch."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.10/heffem-skin-2.0.10-fm27.2-gamepass.zip",
+   "sha256": "f097844b0e5e2e45763331e447cf335e40c79880a043255b5a8fd6364299946b",
+   "size": 55712830,
+   "messageFr": "Touche des options au choix, valeurs à choisir dans une liste, étoiles blanches du potentiel comptées, et horaires corrigés dans les résultats d'après-match.",
+   "messageEn": "Choose the key that opens the skin options, pick values from a list, white potential stars counted, and fixed times in the post-match results."
   }
  },
  "installer": {
-  "version": "2.0.9",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.9/Heffem-Skin-Setup-2.0.9.exe",
-  "sha256": "b7508ca330db9a112cdb63da0ab9394b2e8cde5c363feba39374e228e162f988",
-  "size": 90405376
+  "version": "2.0.10",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.10/Heffem-Skin-Setup-2.0.10.exe",
+  "sha256": "4049ff69a042ac6b132fbc86c8293d00cd3f93c1aadbc8d5ccd2e41b60c22a07",
+  "size": 90413056
  }
 }
