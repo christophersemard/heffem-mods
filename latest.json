@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T10:00:24Z",
+  "published": "2026-12-13T10:00:52Z",
   "mods": {
     "academy": {
       "version": "1.2.7",
@@ -33,14 +33,14 @@
       "messageEn": "Dutch translation, thanks to desprinter. Fairer partner targets, with a smaller penalty for a near miss. One notification for new and missed goals (partners, town hall, region, board, supporters). Fixes, including a Mac crash when renaming the stadium."
     },
     "amicaux": {
-      "version": "1.0.8",
+      "version": "1.0.9",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.8/HeffemFriendlies.dll",
-      "sha256": "ffdeef7c54f206ed96f3bba1489456af80c381d2ae79ec7a3e0d05954d758313",
-      "size": 3121152,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.9/HeffemFriendlies.dll",
+      "sha256": "206395a5537601cffe55650b96bc72590b5fb9d95f4b4e8843e0db4ba21c7738",
+      "size": 3164672,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Partie en ligne réparée entre Game Pass et Steam.",
-      "messageEn": "Online play fixed between Game Pass and Steam."
+      "messageFr": "Traduction italienne, merci à ZeXoGod.",
+      "messageEn": "Italian translation, thanks to ZeXoGod."
     },
     "tactictest": {
       "version": "0.0.6",
