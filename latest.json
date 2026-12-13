@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-12T22:17:05Z",
+  "published": "2026-12-13T10:00:24Z",
   "mods": {
     "academy": {
       "version": "1.2.7",
@@ -23,14 +23,14 @@
       "messageEn": "Even smoother career creation."
     },
     "direction": {
-      "version": "1.0.8",
+      "version": "1.0.9",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.8/HeffemDirection.dll",
-      "sha256": "9f155c92e7bd0bfe87d5fd77ce4c2f2ad3715600ca9b42cb637a517d23987c95",
-      "size": 16449536,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.9/HeffemDirection.dll",
+      "sha256": "15525db55e070c38bd424cc44a811bc4ab32f3b8ce2c951f6b38000a7770c4a5",
+      "size": 17092096,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Partie en ligne réparée entre Game Pass et Steam.",
-      "messageEn": "Online play fixed between Game Pass and Steam."
+      "messageFr": "Traduction néerlandaise, merci à desprinter. Objectifs des partenaires plus justes, pénalité réduite quand c'est manqué de peu. Une notification pour les objectifs nouveaux et manqués (partenaires, mairie, région, direction, supporters). Correctifs, dont un plantage Mac au renommage du stade.",
+      "messageEn": "Dutch translation, thanks to desprinter. Fairer partner targets, with a smaller penalty for a near miss. One notification for new and missed goals (partners, town hall, region, board, supporters). Fixes, including a Mac crash when renaming the stadium."
     },
     "amicaux": {
       "version": "1.0.8",
