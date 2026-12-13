@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T15:38:54Z",
+  "published": "2026-12-13T18:11:38Z",
   "mods": {
     "academy": {
       "version": "1.2.8",
@@ -23,14 +23,14 @@
       "messageEn": "Even smoother career creation."
     },
     "direction": {
-      "version": "1.0.10",
+      "version": "1.0.11",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.10/HeffemDirection.dll",
-      "sha256": "7b5c85b9118c33ccb5261cf8c4daec46e1f2bbcdce44316f3015362f3843db04",
-      "size": 17091584,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.11/HeffemDirection.dll",
+      "sha256": "6f2e5f0733b66a647d651084b98834b18cb232860106c00db2694ed08630cc77",
+      "size": 17101312,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Japonais amélioré, merci à もう、ダメ. Espagnol amélioré, merci à Nemesis. Les joueurs à l'essai ne deviennent plus les chouchous des supporters. Correctifs.",
-      "messageEn": "Japanese improved, thanks to もう、ダメ. Spanish improved, thanks to Nemesis. Players on trial no longer become supporter favourites. Fixes."
+      "messageFr": "Sur Mac, les contrats des partenaires sont maintenant de vrais contrats du jeu. Négociation des partenaires améliorée. Visages et logos de tes packs trouvés même hors de Documents. Parties en ligne plus fluides pour l'hôte. Correctifs.",
+      "messageEn": "On Mac, partner deals are now real game deals. Better partner negotiation. Faces and logos from your packs found even outside Documents. Smoother online games for the host. Fixes."
     },
     "amicaux": {
       "version": "1.0.9",
