@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-13T18:12:03Z",
+  "published": "2026-12-14T14:30:24Z",
   "mods": {
     "academy": {
       "version": "1.2.8",
@@ -23,14 +23,14 @@
       "messageEn": "Even smoother career creation."
     },
     "direction": {
-      "version": "1.0.11",
+      "version": "1.0.12",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.11/HeffemDirection.dll",
-      "sha256": "6f2e5f0733b66a647d651084b98834b18cb232860106c00db2694ed08630cc77",
-      "size": 17101312,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.12/HeffemDirection.dll",
+      "sha256": "1469fa2d1106c93de2001a62a5312cc0cefb8b0d0fedfbaaed7bf21d36333f1a",
+      "size": 17816064,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Sur Mac, les contrats des partenaires sont maintenant de vrais contrats du jeu. Négociation des partenaires améliorée. Visages et logos de tes packs trouvés même hors de Documents. Parties en ligne plus fluides pour l'hôte. Correctifs.",
-      "messageEn": "On Mac, partner deals are now real game deals. Better partner negotiation. Faces and logos from your packs found even outside Documents. Smoother online games for the host. Fixes."
+      "messageFr": "Parties en ligne refaites : plus légères, plus fluides, et tes choix ne se perdent plus. Turc, merci à Mete. Réglage de la langue dans les options. Clique sur un montant pour le choisir dans une liste. Un mécène au premier plan peut payer une partie du stade. Ton salaire de sélectionneur compte maintenant. Correctifs.",
+      "messageEn": "Online games reworked: lighter, smoother, and your choices no longer get lost or come back. Turkish, thanks to Mete. Language setting in the options. Click an amount to pick it from a list. A foreground benefactor can pay part of the stadium. Your national team salary now counts. Fixes."
     },
     "amicaux": {
       "version": "1.0.10",
