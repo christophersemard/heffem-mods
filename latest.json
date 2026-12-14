@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-14T14:30:45Z",
+  "published": "2026-12-14T14:31:05Z",
   "mods": {
     "academy": {
       "version": "1.2.8",
@@ -13,14 +13,14 @@
       "messageEn": "Your youth intake is recognised on its arrival day, and you are told if your kids have to wait a year. Fixed: reloading an old save could pick the wrong academy copy."
     },
     "tirage": {
-      "version": "0.6.54",
+      "version": "0.6.55",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.54/HeffemTirage.dll",
-      "sha256": "a2f26dea21db92ab834429989fd902df5bd53a927c214f7151c84335564b11e9",
-      "size": 2859008,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.55/HeffemTirage.dll",
+      "sha256": "f024981155c22660bffdf45aa20f05445acaee9bffaa21babd6e29ae9607f33b",
+      "size": 2870272,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Création de carrière encore plus fluide.",
-      "messageEn": "Even smoother career creation."
+      "messageFr": "Parties en ligne : le tirage s'affiche de nouveau chez les joueurs qui rejoignent. L'hôte et les invités doivent tous mettre à jour. Correctifs.",
+      "messageEn": "Online games: the draw shows again for players who join. Host and guests must all update. Fixes."
     },
     "direction": {
       "version": "1.0.12",
