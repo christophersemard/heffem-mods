@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-14T14:43:48Z",
+  "published": "2026-12-14T18:50:22Z",
   "mods": {
     "academy": {
       "version": "1.2.9",
@@ -13,14 +13,14 @@
       "messageEn": "Fixed: loading another save of the same career could overwrite your academy with an older one."
     },
     "tirage": {
-      "version": "0.6.55",
+      "version": "0.6.56",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.55/HeffemTirage.dll",
-      "sha256": "f024981155c22660bffdf45aa20f05445acaee9bffaa21babd6e29ae9607f33b",
-      "size": 2870272,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-0.6.56/HeffemTirage.dll",
+      "sha256": "eb8f867a0a5967f32ef03c3de5abc6b2d0ac527019ee1cbf275b483497747b28",
+      "size": 2872320,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne : le tirage s'affiche de nouveau chez les joueurs qui rejoignent. L'hôte et les invités doivent tous mettre à jour. Correctifs.",
-      "messageEn": "Online games: the draw shows again for players who join. Host and guests must all update. Fixes."
+      "messageFr": "Matchs plus fluides. Correctifs.",
+      "messageEn": "Smoother matches. Fixes."
     },
     "direction": {
       "version": "1.0.12",
