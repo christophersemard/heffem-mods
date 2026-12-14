@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-14T14:31:05Z",
+  "published": "2026-12-14T14:43:48Z",
   "mods": {
     "academy": {
-      "version": "1.2.8",
+      "version": "1.2.9",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.8/HeffemAcademy.dll",
-      "sha256": "f27348575012085e83db6a7a197064afa1ab8812e27b87eb1f242e6b7af69998",
-      "size": 9996288,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.9/HeffemAcademy.dll",
+      "sha256": "3803e5fd3386673299662ee0797079dd810259b4da348d5ff062801a494218a5",
+      "size": 10008576,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Ta promotion de jeunes est reconnue le jour de son arrivée, et tu es prévenu si tes enfants doivent attendre un an. Corrigé : recharger une ancienne sauvegarde pouvait reprendre la mauvaise copie de l'académie.",
-      "messageEn": "Your youth intake is recognised on its arrival day, and you are told if your kids have to wait a year. Fixed: reloading an old save could pick the wrong academy copy."
+      "messageFr": "Corrigé : charger une autre sauvegarde de la même carrière pouvait remplacer ton académie par une plus ancienne.",
+      "messageEn": "Fixed: loading another save of the same career could overwrite your academy with an older one."
     },
     "tirage": {
       "version": "0.6.55",
