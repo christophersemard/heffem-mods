@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-14T18:51:04Z",
+  "published": "2026-12-14T18:51:22Z",
   "mods": {
     "academy": {
       "version": "1.2.10",
@@ -23,14 +23,14 @@
       "messageEn": "Smoother matches. Fixes."
     },
     "direction": {
-      "version": "1.0.12",
+      "version": "1.0.13",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.12/HeffemDirection.dll",
-      "sha256": "1469fa2d1106c93de2001a62a5312cc0cefb8b0d0fedfbaaed7bf21d36333f1a",
-      "size": 17816064,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.13/HeffemDirection.dll",
+      "sha256": "52707b9a871ed167a3f26c103579a44e912da535c0f9d57b9ecfbd38a7b1c6d3",
+      "size": 17843712,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne refaites : plus légères, plus fluides, et tes choix ne se perdent plus. Turc, merci à Mete. Réglage de la langue dans les options. Clique sur un montant pour le choisir dans une liste. Un mécène au premier plan peut payer une partie du stade. Ton salaire de sélectionneur compte maintenant. Correctifs.",
-      "messageEn": "Online games reworked: lighter, smoother, and your choices no longer get lost or come back. Turkish, thanks to Mete. Language setting in the options. Click an amount to pick it from a list. A foreground benefactor can pay part of the stadium. Your national team salary now counts. Fixes."
+      "messageFr": "Jours et matchs plus fluides. Chaque bulle ouvre la bonne page, et les décisions s'ouvrent directement. Les objectifs de la saison arrivent avec un bilan. Salaires de l'équipe de direction plus justes, et des boutiques à l'échelle des petits clubs. Ton sponsor maillot reste. Correctifs.",
+      "messageEn": "Smoother days and matches. Every pop-up now opens the right page, and decisions open directly. Season goals come with a report. Fairer board staff wages, and shops that make sense for small clubs. Your shirt sponsor stays. Fixes."
     },
     "amicaux": {
       "version": "1.0.12",
