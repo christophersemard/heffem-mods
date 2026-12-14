@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-14T18:50:43Z",
+  "published": "2026-12-14T18:51:04Z",
   "mods": {
     "academy": {
       "version": "1.2.10",
@@ -33,14 +33,14 @@
       "messageEn": "Online games reworked: lighter, smoother, and your choices no longer get lost or come back. Turkish, thanks to Mete. Language setting in the options. Click an amount to pick it from a list. A foreground benefactor can pay part of the stadium. Your national team salary now counts. Fixes."
     },
     "amicaux": {
-      "version": "1.0.11",
+      "version": "1.0.12",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.11/HeffemFriendlies.dll",
-      "sha256": "a6ea710f2dcaa295ba3aea34c1623afc8eba386e14fcf179e1d9265f5f75e729",
-      "size": 3176960,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.12/HeffemFriendlies.dll",
+      "sha256": "9bf9522bb09d1829e135937e6c0cf2ab27c133c6c3414cfe2796e04799c1f590",
+      "size": 3188224,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Textes en arabe réparés dans la fenêtre d'avancement. Clique sur une valeur pour la choisir dans une liste.",
-      "messageEn": "Arabic text fixed in the progress window. Click a value to pick it from a list."
+      "messageFr": "Jours et matchs plus fluides, parties en ligne plus légères. Règles du match lisibles dans toutes les langues. Correctifs.",
+      "messageEn": "Smoother days and matches, lighter online games. Match rules readable in every language. Fixes."
     },
     "tactictest": {
       "version": "0.0.6",
