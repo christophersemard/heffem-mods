@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-14T18:50:22Z",
+  "published": "2026-12-14T18:50:43Z",
   "mods": {
     "academy": {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.9/HeffemAcademy.dll",
-      "sha256": "3803e5fd3386673299662ee0797079dd810259b4da348d5ff062801a494218a5",
-      "size": 10008576,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.2.10/HeffemAcademy.dll",
+      "sha256": "317398bdfaf702a569414591a03677235bd2aa3eb41cfa6d7e899af875676939",
+      "size": 10021888,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : charger une autre sauvegarde de la même carrière pouvait remplacer ton académie par une plus ancienne.",
-      "messageEn": "Fixed: loading another save of the same career could overwrite your academy with an older one."
+      "messageFr": "Jours et matchs plus fluides. Le rappel de la boîte de réception ouvre la décision affichée. Correctifs.",
+      "messageEn": "Smoother days and matches. The inbox reminder opens the decision it shows. Fixes."
     },
     "tirage": {
       "version": "0.6.56",
