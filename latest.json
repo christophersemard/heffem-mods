@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-15T12:43:29Z",
+  "published": "2026-12-15T12:43:49Z",
   "mods": {
     "academy": {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.0/HeffemAcademy.dll",
-      "sha256": "cb9ba444d2cb84584180978f742d12bd793169aead960f9cefda716ae1bffdaf",
-      "size": 10297856,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.1/HeffemAcademy.dll",
+      "sha256": "5dec2aaf4d4e19ad24c83fc7d47c2bb686ae6a9abb884a677f85578e7faa7bb0",
+      "size": 10298368,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Une messagerie avec les nouvelles de ton staff. Une 4e détection pour les académies prestigieuses. Les titres et récompenses de tes anciens comptent dans le prestige. Plus de places par génération avec de très bonnes installations jeunes. Notes en pastilles comme le skin Heffem. Jeunes repérés aux tournois accueillis par ton club (avec Front Office). Équilibrage et correctifs.",
-      "messageEn": "An inbox with news from your staff. A 4th scouting round for prestigious academies. Your former players' titles and awards count towards prestige. More places per generation with top youth facilities. Rating badges matching the Heffem skin. Youngsters spotted at tournaments hosted by your club (with Front Office). Balancing and fixes."
+      "messageFr": "Corrigé : la progression pouvait repartir de zéro après avoir chargé une autre partie sans repasser par le menu principal.",
+      "messageEn": "Fixed: progress could restart from zero after loading another save without going back to the main menu."
     },
     "tirage": {
       "version": "1.0.0",
