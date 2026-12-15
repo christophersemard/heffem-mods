@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2026-12-15T13:12:55Z",
- "version": "2.0.11",
- "messageFr": "Thème clair beaucoup plus lisible, écrans de match retravaillés, vitrine de trophées, comparaison de joueurs refaite et skin plus léger quand l'écran ne bouge pas.",
- "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle.",
+ "published": "2026-12-15T14:23:41Z",
+ "version": "2.0.12",
+ "messageFr": "FM 27.2.1 pris en charge.",
+ "messageEn": "FM 27.2.1 supported.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -22,12 +22,21 @@
    "size": 57061799,
    "messageFr": "Thème clair beaucoup plus lisible, écrans de match retravaillés, vitrine de trophées, comparaison de joueurs refaite et skin plus léger quand l'écran ne bouge pas.",
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
+  },
+  "1608793538003fb469b49cbfedc3f365": {
+   "version": "2.0.12",
+   "fm": "27.2.1",
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.12/heffem-skin-2.0.12-fm27.2.1.zip",
+   "sha256": "f9bdbfdebca68c8670e7d9f39e0bb1b3cfbf1290b0cd122ca0cd8547cd685788",
+   "size": 57065987,
+   "messageFr": "FM 27.2.1 pris en charge.",
+   "messageEn": "FM 27.2.1 supported."
   }
  },
  "installer": {
-  "version": "2.0.11",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.11/Heffem-Skin-Setup-2.0.11.exe",
-  "sha256": "960a1a73b873b293ced16202bbfdb0d69c231cf90c9148de214156b5dfa6b2c5",
-  "size": 91764736
+  "version": "2.0.12",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.12/Heffem-Skin-Setup-2.0.12.exe",
+  "sha256": "0aacb08766229fc0d73d3466c44c25ccbb27040c6a6f8abd2cda61bda6d13024",
+  "size": 91769856
  }
 }
