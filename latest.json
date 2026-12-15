@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-15T16:21:53Z",
+  "published": "2026-12-15T16:22:15Z",
   "mods": {
     "academy": {
-      "version": "1.3.1",
+      "version": "1.3.2",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.1/HeffemAcademy.dll",
-      "sha256": "5dec2aaf4d4e19ad24c83fc7d47c2bb686ae6a9abb884a677f85578e7faa7bb0",
-      "size": 10298368,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.2/HeffemAcademy.dll",
+      "sha256": "9225233a31498cff21ccc693af63c3a06dcf39e957d241cfa18bba7a1aa20693",
+      "size": 10298880,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : la progression pouvait repartir de zéro après avoir chargé une autre partie sans repasser par le menu principal.",
-      "messageEn": "Fixed: progress could restart from zero after loading another save without going back to the main menu."
+      "messageFr": "Corrigé : le mod pouvait rester en lecture seule sur certains clubs amateurs.",
+      "messageEn": "Fixed: the mod could stay read-only on some amateur clubs."
     },
     "tirage": {
       "version": "1.0.0",
