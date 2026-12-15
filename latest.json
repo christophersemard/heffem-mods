@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-15T16:22:15Z",
+  "published": "2026-12-15T16:42:48Z",
   "mods": {
     "academy": {
       "version": "1.3.2",
@@ -23,14 +23,14 @@
       "messageEn": "In online games, everyone watches the host's draw live. Fixes."
     },
     "direction": {
-      "version": "1.1.2",
+      "version": "1.1.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.2/HeffemDirection.dll",
-      "sha256": "a4a1be6bc330be118fb12da82e4b25fb2282fa477d675c38b3f30e67746d915e",
-      "size": 19081728,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.3/HeffemDirection.dll",
+      "sha256": "f9f4caa47b1a19fb95a995853c616c295810526635780d88fb9c6357dbb22d19",
+      "size": 19082752,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : le design d'un stade neuf construit avec le mod peut être changé une fois, gratuitement. Corrigé : le mod pouvait rester en lecture seule sur certains clubs amateurs.",
-      "messageEn": "New: the design of a new stadium built with the mod can be changed once, for free. Fixed: the mod could stay read-only on some amateur clubs."
+      "messageFr": "Corrigé : sur Game Pass, le mod pouvait redémarrer en boucle depuis la dernière mise à jour du jeu. Corrigé : le menu du mod dans le Portail était illisible avec un skin clair.",
+      "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin."
     },
     "amicaux": {
       "version": "1.0.14",
