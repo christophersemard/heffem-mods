@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-14T18:51:22Z",
+  "published": "2026-12-15T12:29:37Z",
   "mods": {
     "academy": {
       "version": "1.2.10",
@@ -23,14 +23,14 @@
       "messageEn": "Smoother matches. Fixes."
     },
     "direction": {
-      "version": "1.0.13",
+      "version": "1.1.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.0.13/HeffemDirection.dll",
-      "sha256": "52707b9a871ed167a3f26c103579a44e912da535c0f9d57b9ecfbd38a7b1c6d3",
-      "size": 17843712,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.0/HeffemDirection.dll",
+      "sha256": "8af0c78a34b629bfea870e913da27476dd70b80398f5fbe0738368c78489e596",
+      "size": 19067392,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Jours et matchs plus fluides. Chaque bulle ouvre la bonne page, et les décisions s'ouvrent directement. Les objectifs de la saison arrivent avec un bilan. Salaires de l'équipe de direction plus justes, et des boutiques à l'échelle des petits clubs. Ton sponsor maillot reste. Correctifs.",
-      "messageEn": "Smoother days and matches. Every pop-up now opens the right page, and decisions open directly. Season goals come with a report. Fairer board staff wages, and shops that make sense for small clubs. Your shirt sponsor stays. Fixes."
+      "messageFr": "Rembourser ou renégocier tes prêts. Styles de stade, toits et pelouse chauffée pour ton nouveau stade. Des clauses de contrat qui s'appliquent vraiment. Acheter des petites parts de ton club à tout moment. La carte du Territoire se dézoome jusqu'au monde entier. Clubs parents étrangers et prêts demandés au club parent. Vietnamien. Salaire de sélectionneur compté. Corrigé : passage d'un manager à l'autre en multijoueur. Équilibrage et correctifs.",
+      "messageEn": "Repay or renegotiate your loans. Stadium styles, roofs and heated pitch for your new stadium. Contract clauses that really apply. Buy small stakes in your club at any time. The Territory map zooms out to the whole world. Foreign parent clubs, and loans from your parent club. Vietnamese. National team manager wages counted. Fixed: switching between managers in multiplayer. Balancing and fixes."
     },
     "amicaux": {
       "version": "1.0.12",
