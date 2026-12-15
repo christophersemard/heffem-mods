@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-15T12:30:38Z",
+  "published": "2026-12-15T12:43:29Z",
   "mods": {
     "academy": {
       "version": "1.3.0",
@@ -23,14 +23,14 @@
       "messageEn": "In online games, everyone watches the host's draw live. Fixes."
     },
     "direction": {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.0/HeffemDirection.dll",
-      "sha256": "8af0c78a34b629bfea870e913da27476dd70b80398f5fbe0738368c78489e596",
-      "size": 19067392,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.1/HeffemDirection.dll",
+      "sha256": "8242f91418dd807dd653cdb2a4d9ce2a3d7c91f2b44da079f0ca7573c587aa3e",
+      "size": 19068416,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Rembourser ou renégocier tes prêts. Styles de stade, toits et pelouse chauffée pour ton nouveau stade. Des clauses de contrat qui s'appliquent vraiment. Acheter des petites parts de ton club à tout moment. La carte du Territoire se dézoome jusqu'au monde entier. Clubs parents étrangers et prêts demandés au club parent. Vietnamien. Salaire de sélectionneur compté. Corrigé : passage d'un manager à l'autre en multijoueur. Équilibrage et correctifs.",
-      "messageEn": "Repay or renegotiate your loans. Stadium styles, roofs and heated pitch for your new stadium. Contract clauses that really apply. Buy small stakes in your club at any time. The Territory map zooms out to the whole world. Foreign parent clubs, and loans from your parent club. Vietnamese. National team manager wages counted. Fixed: switching between managers in multiplayer. Balancing and fixes."
+      "messageFr": "Corrigé : la progression pouvait repartir de zéro après avoir chargé une autre partie sans repasser par le menu principal.",
+      "messageEn": "Fixed: progress could restart from zero after loading another save without going back to the main menu."
     },
     "amicaux": {
       "version": "1.0.13",
