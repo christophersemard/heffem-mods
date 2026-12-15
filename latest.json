@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-15T16:43:11Z",
+  "published": "2026-12-15T16:43:31Z",
   "mods": {
     "academy": {
       "version": "1.3.3",
@@ -33,14 +33,14 @@
       "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin."
     },
     "amicaux": {
-      "version": "1.0.14",
+      "version": "1.0.15",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.14/HeffemFriendlies.dll",
-      "sha256": "74d70eba5aae1254703f6a8159333911f38ec8b045ae143a884ae9a593d1a5c6",
-      "size": 3201024,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.15/HeffemFriendlies.dll",
+      "sha256": "d8c1022591d79c18ce688c2577c90582bc623217361c26a9893b3b01b695cbc0",
+      "size": 3202560,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : la progression pouvait repartir de zéro après avoir chargé une autre partie sans repasser par le menu principal.",
-      "messageEn": "Fixed: progress could restart from zero after loading another save without going back to the main menu."
+      "messageFr": "Corrigé : sur Game Pass, le mod pouvait redémarrer en boucle depuis la dernière mise à jour du jeu. Corrigé : le menu du mod dans le Portail était illisible avec un skin clair. Amélioré : traduction japonaise.",
+      "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin. Improved: Japanese translation."
     },
     "tactictest": {
       "version": "0.0.6",
