@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2026-12-15T14:23:41Z",
- "version": "2.0.12",
- "messageFr": "FM 27.2.1 pris en charge.",
- "messageEn": "FM 27.2.1 supported.",
+ "published": "2026-12-15T16:23:24Z",
+ "version": "2.0.13",
+ "messageFr": "Centre des données : les tuiles radar gardent leurs libellés dans la tuile.",
+ "messageEn": "Data Hub: radar tiles keep their labels inside the tile.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,19 +24,19 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.0.12",
+   "version": "2.0.13",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.12/heffem-skin-2.0.12-fm27.2.1.zip",
-   "sha256": "f9bdbfdebca68c8670e7d9f39e0bb1b3cfbf1290b0cd122ca0cd8547cd685788",
-   "size": 57065987,
-   "messageFr": "FM 27.2.1 pris en charge.",
-   "messageEn": "FM 27.2.1 supported."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.13/heffem-skin-2.0.13-fm27.2.1.zip",
+   "sha256": "3198fb19dd1c38c5d0ba533ca409f69bcb30277daa3cf4ec6c4ff78a66107602",
+   "size": 57102609,
+   "messageFr": "Centre des données : les tuiles radar gardent leurs libellés dans la tuile.",
+   "messageEn": "Data Hub: radar tiles keep their labels inside the tile."
   }
  },
  "installer": {
-  "version": "2.0.12",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.12/Heffem-Skin-Setup-2.0.12.exe",
-  "sha256": "0aacb08766229fc0d73d3466c44c25ccbb27040c6a6f8abd2cda61bda6d13024",
-  "size": 91769856
+  "version": "2.0.13",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.13/Heffem-Skin-Setup-2.0.13.exe",
+  "sha256": "967c015756a806ab585e4491aa86c5111a4354019b07c4ca414990a6f32b0ad2",
+  "size": 91808256
  }
 }
