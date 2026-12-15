@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-15T18:09:32Z",
+  "published": "2026-12-15T22:52:13Z",
   "mods": {
     "academy": {
-      "version": "1.3.3",
+      "version": "1.3.4",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.3/HeffemAcademy.dll",
-      "sha256": "fa047d93936b487abb5f03df43d7991c9d474e166b3ad46e372ed90f21703063",
-      "size": 10299904,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.4/HeffemAcademy.dll",
+      "sha256": "b9cbc521baed6ef97dd68e47e5965451a90e172af0242009490bb774d6c39b43",
+      "size": 10309120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : sur Game Pass, le mod pouvait redémarrer en boucle depuis la dernière mise à jour du jeu. Corrigé : le menu du mod dans le Portail était illisible avec un skin clair.",
-      "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin."
+      "messageFr": "Corrigé : depuis la dernière mise à jour du jeu, la promotion pouvait passer inaperçue et les enfants de l'académie être repoussés d'un an ; ils la rejoignent maintenant. Un message clair quand ton club n'a plus de structures de formation : le jeu ne fait alors aucune promotion.",
+      "messageEn": "Fixed: since the game's latest update, the youth intake could go unseen and academy kids be pushed back a year; they now join it. A clear message when your club has no youth facilities, as the game then holds no intake."
     },
     "tirage": {
       "version": "1.0.1",
