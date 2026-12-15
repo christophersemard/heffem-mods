@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-15T22:52:13Z",
+  "published": "2026-12-15T22:52:45Z",
   "mods": {
     "academy": {
       "version": "1.3.4",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin. Fixed: the mod could stay read-only on some amateur clubs."
     },
     "direction": {
-      "version": "1.1.4",
+      "version": "1.1.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.4/HeffemDirection.dll",
-      "sha256": "41344d106a1e556a792baf79a586e4a246c3eb5928427eb10f2da6c4b242b537",
-      "size": 19086848,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.5/HeffemDirection.dll",
+      "sha256": "c8f3f9d0f44d4f4f14be391a9c28a2fb3eded17dd2fa1e00471acaa955d6afe3",
+      "size": 19097088,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : déplacer des joueurs dans Tactiques pouvait faire basculer le jeu sur un autre poste et bloquer des écrans. Corrigé : le salaire de sélectionneur est de nouveau compté.",
-      "messageEn": "Fixed: moving players in Tactics could switch the game to another job and block some screens. Fixed: the national team salary is counted again."
+      "messageFr": "Traduction japonaise corrigée. Équilibrage et correctifs.",
+      "messageEn": "Japanese translation corrected. Balancing and fixes."
     },
     "amicaux": {
       "version": "1.0.15",
