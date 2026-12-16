@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-16T00:28:12Z",
+  "published": "2026-12-16T14:02:32Z",
   "mods": {
     "academy": {
       "version": "1.3.5",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin. Fixed: the mod could stay read-only on some amateur clubs."
     },
     "direction": {
-      "version": "1.1.6",
+      "version": "1.1.7",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.6/HeffemDirection.dll",
-      "sha256": "67ca84b0850c434219428082f3db43853471f6fdb0d421167b132f758617d9d8",
-      "size": 19104768,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.7/HeffemDirection.dll",
+      "sha256": "344db0c2cf5158aa9bacfd3779c4e16471c9b4e53fe85f4e5f824403411963f3",
+      "size": 19136512,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les statistiques des légendes correspondent maintenant à celles de l'effectif du jeu, dans toutes les langues. La grille des prix de la saison suivante s'applique dès que le jeu fixe ses nouveaux prix. Les clubs parents étrangers sont plus logiques. Équilibrage et correctifs.",
-      "messageEn": "Legend statistics now match the game's squad figures, in every language. The next season's ticket price list now applies as soon as the game sets its new prices. Foreign parent clubs are more logical. Balancing and fixes."
+      "messageFr": "Les travaux du mod restent sur leur stade quand le jeu installe ton club ailleurs. Page Assurances plus claire, avec l'assurance chantier. Confirmation avant de rendre du budget. Vue du stade centrée sur le stade. Traduction japonaise améliorée. Équilibrage et correctifs.",
+      "messageEn": "The mod's stadium works now stay on their own ground when the game moves your club elsewhere. Clearer Insurance page, now including works insurance. Confirmation before handing back budget. Stadium view centred on the ground. Improved Japanese translation. Balancing and fixes."
     },
     "amicaux": {
       "version": "1.0.15",
