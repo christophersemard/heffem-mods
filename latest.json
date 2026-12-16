@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-16T20:42:27Z",
+  "published": "2026-12-16T20:42:53Z",
   "mods": {
     "academy": {
       "version": "1.3.6",
@@ -33,14 +33,14 @@
       "messageEn": "Faster save loading. Stadium expansions can no longer overlap, and stands bent out of shape by overlapping works are rebalanced once. Legends show the right career totals. Online: clearer club links for guests. Fixes."
     },
     "amicaux": {
-      "version": "1.0.16",
+      "version": "1.0.17",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.16/HeffemFriendlies.dll",
-      "sha256": "df399d1c18d00ae2e57154a03e56c28f0dada31cc4209816ccd7be26bcd77c98",
-      "size": 3204096,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.17/HeffemFriendlies.dll",
+      "sha256": "1c2d0a55185b3ef514bd7d74ce22de774fc85b3e5dbd048d3a355d9304994386",
+      "size": 3212800,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les jours où les clubs sont encore en congés ne sont plus proposés. Le trophée annuel ne retente plus une date fermée. Correctifs pour les parties en ligne. Traduction japonaise améliorée.",
-      "messageEn": "Days when the clubs are still on holiday are no longer offered. The annual trophy no longer retries a closed date. Fixes for online games. Improved Japanese translation."
+      "messageFr": "Chargement des parties plus rapide. Le mod apparaît dans la barre latérale pendant sa préparation. En ligne : liens des invités à leur club plus clairs. Correctifs.",
+      "messageEn": "Faster save loading. The mod shows up in the sidebar while it gets ready. Online: clearer club links for guests. Fixes."
     },
     "tactictest": {
       "version": "0.0.6",
