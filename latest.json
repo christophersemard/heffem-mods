@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-16T14:03:10Z",
+  "published": "2026-12-16T14:03:39Z",
   "mods": {
     "academy": {
-      "version": "1.3.5",
+      "version": "1.3.6",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.5/HeffemAcademy.dll",
-      "sha256": "cac97e8e2f35e6b1997b1c2c2cff357cb0471f0cfa7342f902c05b2b240476bc",
-      "size": 10309120,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.6/HeffemAcademy.dll",
+      "sha256": "357998adc7ce41b53ae47d79a065e5164b47024f6a10e093fa8ec4448768cd37",
+      "size": 10314752,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : un enfant de l'académie parti chez un club rival pouvait y arriver avec un mauvais potentiel. Correctifs pour les parties en ligne.",
-      "messageEn": "Fixed: an academy kid who left for a rival club could arrive there with the wrong potential. Fixes for online games."
+      "messageFr": "Corrigé : au chargement d'une partie, les enfants de l'académie pouvaient prendre de mauvais âges et des repérés disparaître ; les parties touchées sont réparées. Pastilles de niveau plus nettes.",
+      "messageEn": "Fixed: after loading a save, academy kids could get wrong ages and scouted players could disappear; affected saves are repaired. Tidier level badges."
     },
     "tirage": {
       "version": "1.0.1",
