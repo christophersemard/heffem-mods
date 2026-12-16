@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-16T00:27:51Z",
+  "published": "2026-12-16T00:28:12Z",
   "mods": {
     "academy": {
-      "version": "1.3.4",
+      "version": "1.3.5",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.4/HeffemAcademy.dll",
-      "sha256": "b9cbc521baed6ef97dd68e47e5965451a90e172af0242009490bb774d6c39b43",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.5/HeffemAcademy.dll",
+      "sha256": "cac97e8e2f35e6b1997b1c2c2cff357cb0471f0cfa7342f902c05b2b240476bc",
       "size": 10309120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : depuis la dernière mise à jour du jeu, la promotion pouvait passer inaperçue et les enfants de l'académie être repoussés d'un an ; ils la rejoignent maintenant. Un message clair quand ton club n'a plus de structures de formation : le jeu ne fait alors aucune promotion.",
-      "messageEn": "Fixed: since the game's latest update, the youth intake could go unseen and academy kids be pushed back a year; they now join it. A clear message when your club has no youth facilities, as the game then holds no intake."
+      "messageFr": "Corrigé : un enfant de l'académie parti chez un club rival pouvait y arriver avec un mauvais potentiel. Correctifs pour les parties en ligne.",
+      "messageEn": "Fixed: an academy kid who left for a rival club could arrive there with the wrong potential. Fixes for online games."
     },
     "tirage": {
       "version": "1.0.1",
