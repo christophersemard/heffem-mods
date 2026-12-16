@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-15T22:52:45Z",
+  "published": "2026-12-16T00:27:51Z",
   "mods": {
     "academy": {
       "version": "1.3.4",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin. Fixed: the mod could stay read-only on some amateur clubs."
     },
     "direction": {
-      "version": "1.1.5",
+      "version": "1.1.6",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.5/HeffemDirection.dll",
-      "sha256": "c8f3f9d0f44d4f4f14be391a9c28a2fb3eded17dd2fa1e00471acaa955d6afe3",
-      "size": 19097088,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.6/HeffemDirection.dll",
+      "sha256": "67ca84b0850c434219428082f3db43853471f6fdb0d421167b132f758617d9d8",
+      "size": 19104768,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction japonaise corrigée. Équilibrage et correctifs.",
-      "messageEn": "Japanese translation corrected. Balancing and fixes."
+      "messageFr": "Les statistiques des légendes correspondent maintenant à celles de l'effectif du jeu, dans toutes les langues. La grille des prix de la saison suivante s'applique dès que le jeu fixe ses nouveaux prix. Les clubs parents étrangers sont plus logiques. Équilibrage et correctifs.",
+      "messageEn": "Legend statistics now match the game's squad figures, in every language. The next season's ticket price list now applies as soon as the game sets its new prices. Foreign parent clubs are more logical. Balancing and fixes."
     },
     "amicaux": {
       "version": "1.0.15",
