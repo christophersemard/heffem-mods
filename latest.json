@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-16T20:44:35Z",
+  "published": "2026-12-16T21:07:18Z",
   "mods": {
     "academy": {
-      "version": "1.3.7",
+      "version": "1.3.8",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.7/HeffemAcademy.dll",
-      "sha256": "04942bb4da75b026833fde3950bcae6103c5bb13366fb5e097aa26f124391152",
-      "size": 10326016,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.8/HeffemAcademy.dll",
+      "sha256": "ec7645f0f202b914f29487be59ef8c4b58e7fea83517de35bf7e8211124425b6",
+      "size": 10326528,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Chargement des parties plus rapide. Le mod apparaît dans la barre latérale pendant sa préparation. Mac : les boutons ne cessent plus de répondre après une session lente. En ligne : liens des invités à leur club plus clairs. Correctifs.",
-      "messageEn": "Faster save loading. The mod shows up in the sidebar while it gets ready. Mac: buttons no longer stop responding after a slow session. Online: clearer club links for guests. Fixes."
+      "messageFr": "Invités en ligne : tes jeunes et tes détections s'affichent de nouveau.",
+      "messageEn": "Online guests: your kids and scouting trips show again."
     },
     "tirage": {
       "version": "1.0.2",
