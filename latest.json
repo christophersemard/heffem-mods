@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-16T20:43:22Z",
+  "published": "2026-12-16T20:43:59Z",
   "mods": {
     "academy": {
       "version": "1.3.7",
@@ -13,14 +13,14 @@
       "messageEn": "Faster save loading. The mod shows up in the sidebar while it gets ready. Mac: buttons no longer stop responding after a slow session. Online: clearer club links for guests. Fixes."
     },
     "tirage": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.1/HeffemTirage.dll",
-      "sha256": "9d3ae94ab72417b214e422826ba9dabbe725ea0d69424ac9a89eab2e5690387f",
-      "size": 2886656,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.2/HeffemTirage.dll",
+      "sha256": "c6994a5e09db5ced72acb2895d9f9213ade653d16ae74e248044cc7c1f228a0c",
+      "size": 2888704,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : sur Game Pass, le mod pouvait redémarrer en boucle depuis la dernière mise à jour du jeu. Corrigé : le menu du mod dans le Portail était illisible avec un skin clair. Corrigé : le mod pouvait rester en lecture seule sur certains clubs amateurs.",
-      "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin. Fixed: the mod could stay read-only on some amateur clubs."
+      "messageFr": "Chargement des parties plus rapide.",
+      "messageEn": "Faster save loading."
     },
     "direction": {
       "version": "1.1.8",
