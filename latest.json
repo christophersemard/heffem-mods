@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-16T20:43:59Z",
+  "published": "2026-12-16T20:44:35Z",
   "mods": {
     "academy": {
       "version": "1.3.7",
@@ -43,14 +43,14 @@
       "messageEn": "Faster save loading. The mod shows up in the sidebar while it gets ready. Online: clearer club links for guests. Fixes."
     },
     "tactictest": {
-      "version": "0.0.6",
+      "version": "0.0.7",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.6/HeffemTacticTest.dll",
-      "sha256": "64db80c1c0e96a5dcc10d141da9cd496e480efd00b05c56aaee2b04089e55296",
-      "size": 2685952,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.7/HeffemTacticTest.dll",
+      "sha256": "1b5432fcc46370043bb69452d13042b91646288c6ffe38ea8c107294666fa28c",
+      "size": 2719744,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Création de carrière plus fluide, surtout au choix de l'équipe.",
-      "messageEn": "Smoother career creation, especially on the team selection screen."
+      "messageFr": "Chargement des parties plus rapide. Le mod apparaît dans la barre latérale pendant sa préparation.",
+      "messageEn": "Faster save loading. The mod shows up in the sidebar while it gets ready."
     }
   }
 }
