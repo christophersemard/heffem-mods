@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-16T14:02:32Z",
+  "published": "2026-12-16T14:03:10Z",
   "mods": {
     "academy": {
       "version": "1.3.5",
@@ -33,14 +33,14 @@
       "messageEn": "The mod's stadium works now stay on their own ground when the game moves your club elsewhere. Clearer Insurance page, now including works insurance. Confirmation before handing back budget. Stadium view centred on the ground. Improved Japanese translation. Balancing and fixes."
     },
     "amicaux": {
-      "version": "1.0.15",
+      "version": "1.0.16",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.15/HeffemFriendlies.dll",
-      "sha256": "d8c1022591d79c18ce688c2577c90582bc623217361c26a9893b3b01b695cbc0",
-      "size": 3202560,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.16/HeffemFriendlies.dll",
+      "sha256": "df399d1c18d00ae2e57154a03e56c28f0dada31cc4209816ccd7be26bcd77c98",
+      "size": 3204096,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : sur Game Pass, le mod pouvait redémarrer en boucle depuis la dernière mise à jour du jeu. Corrigé : le menu du mod dans le Portail était illisible avec un skin clair. Amélioré : traduction japonaise.",
-      "messageEn": "Fixed: on Game Pass, the mod could restart in a loop since the game's latest update. Fixed: the mod's menu in the Portal was unreadable with a light skin. Improved: Japanese translation."
+      "messageFr": "Les jours où les clubs sont encore en congés ne sont plus proposés. Le trophée annuel ne retente plus une date fermée. Correctifs pour les parties en ligne. Traduction japonaise améliorée.",
+      "messageEn": "Days when the clubs are still on holiday are no longer offered. The annual trophy no longer retries a closed date. Fixes for online games. Improved Japanese translation."
     },
     "tactictest": {
       "version": "0.0.6",
