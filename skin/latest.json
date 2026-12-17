@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2026-12-17T01:01:35Z",
- "version": "2.0.15",
- "messageFr": "Féliciter / critiquer revu : sans fenêtres de discussion, pour toutes les équipes du club (réserve, U19…). Une fenêtre montre qui sera félicité ou critiqué, avec les seuils réglables, puis « Lancer ». Le bouton est aussi dans le mail du rapport d'entraînement, et les pouces d'un joueur agissent sans ouvrir la discussion.\nRoue de la prestation : les 16 stats et le choix du poste reviennent, avec le vrai classement du joueur dans sa division ; « Pas assez de données » quand il a trop peu joué.\nPolice des attributs appliquée partout.\nCorrigé : fond de stade qui ne changeait pas de club ; désinstallation bloquée sous OneDrive.",
- "messageEn": "Praise / criticise reworked: no conversation windows, every team of the club (reserve, U19s…). A window shows who will be praised or criticised, with adjustable thresholds, then \"Start\". The button is also in the training report message, and a player's thumbs work without opening the conversation.\nPerformance wheel: the 16 stats and the position switch are back, showing the player's real rank in his division; \"Not enough data\" when he has played too little.\nAttribute font used everywhere.\nFixed: stadium background not changing club; uninstall blocked on OneDrive.",
+ "published": "2026-12-17T14:35:42Z",
+ "version": "2.0.16",
+ "messageFr": "Nouveau : Agenda (lien de la sidebar) : grands rendez-vous de FM (Ballon d'Or, Coupe du monde, Euro, compétitions…), contrats qui expirent et vos propres rappels, avec note et lien vers n'importe quelle page du jeu. Rangé par coach et par partie.\nNouveau : sidebar repliable (option) et recherche dans les préférences (onglet All Preferences).\nFenêtre joueur en match agrandie : attributs lisibles, Carrière, Saison et Forme en grand.\nFéliciter / critiquer : les joueurs prêtés aussi. Cartons jaunes sur les joueurs du terrain. Consignes individuelles : les options tiennent dans leur tuile. Textes du skin traduits en espagnol, allemand, italien et portugais.\nMac : l'installateur trouve et installe lui-même la dernière version, à partir de la prochaine mise à jour.\nCorrigé : cadenas de tactique qui réécrivaient la compo pendant le match ; montants mal lus dans certaines langues ; arabe (cases vides, traits par-dessus les coups de pied arrêtés) ; résultat immédiat vide en turc ; compteur de messages absent de la sidebar ; texte sombre sur fond sombre quand le jeu chargeait un ancien skin.",
+ "messageEn": "New: Agenda (sidebar link): FM's big dates (Ballon d'Or, World Cup, EURO, competitions…), expiring contracts and your own reminders, with a note and a link to any game page. Kept per manager and per save.\nNew: collapsible sidebar (option) and search in the preferences (\"All Preferences\" tab).\nBigger player window in matches: readable attributes, larger Career, Season and Form.\nPraise / criticise: loaned-out players too. Yellow cards on the players of the pitch. Individual instructions: options fit in their tile. Skin texts translated into Spanish, German, Italian and Portuguese.\nMac: the installer finds and installs the latest version by itself, from the next update on.\nFixed: tactic padlocks rewriting the line-up during a match; amounts misread in some languages; Arabic (empty boxes, traits over set pieces); instant result empty in Turkish; unread messages count missing from the sidebar; dark text on dark background when the game loaded an old skin.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,28 +24,34 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.0.15",
+   "version": "2.0.16",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.15/heffem-skin-2.0.15-fm27.2.1.zip",
-   "sha256": "1950b22691d66cf7c677ee733b0bc97ab730ee219c5e7b673b9d5d173471665a",
-   "size": 56903936,
-   "messageFr": "Féliciter / critiquer revu : sans fenêtres de discussion, pour toutes les équipes du club (réserve, U19…). Une fenêtre montre qui sera félicité ou critiqué, avec les seuils réglables, puis « Lancer ». Le bouton est aussi dans le mail du rapport d'entraînement, et les pouces d'un joueur agissent sans ouvrir la discussion.\nRoue de la prestation : les 16 stats et le choix du poste reviennent, avec le vrai classement du joueur dans sa division ; « Pas assez de données » quand il a trop peu joué.\nPolice des attributs appliquée partout.\nCorrigé : fond de stade qui ne changeait pas de club ; désinstallation bloquée sous OneDrive.",
-   "messageEn": "Praise / criticise reworked: no conversation windows, every team of the club (reserve, U19s…). A window shows who will be praised or criticised, with adjustable thresholds, then \"Start\". The button is also in the training report message, and a player's thumbs work without opening the conversation.\nPerformance wheel: the 16 stats and the position switch are back, showing the player's real rank in his division; \"Not enough data\" when he has played too little.\nAttribute font used everywhere.\nFixed: stadium background not changing club; uninstall blocked on OneDrive."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.16/heffem-skin-2.0.16-fm27.2.1.zip",
+   "sha256": "67c3128ff2ac14a4679fa28af6a5b7c9837b5d8e24714d386a429bd095ccfb67",
+   "size": 57015350,
+   "messageFr": "Nouveau : Agenda (lien de la sidebar) : grands rendez-vous de FM (Ballon d'Or, Coupe du monde, Euro, compétitions…), contrats qui expirent et vos propres rappels, avec note et lien vers n'importe quelle page du jeu. Rangé par coach et par partie.\nNouveau : sidebar repliable (option) et recherche dans les préférences (onglet All Preferences).\nFenêtre joueur en match agrandie : attributs lisibles, Carrière, Saison et Forme en grand.\nFéliciter / critiquer : les joueurs prêtés aussi. Cartons jaunes sur les joueurs du terrain. Consignes individuelles : les options tiennent dans leur tuile. Textes du skin traduits en espagnol, allemand, italien et portugais.\nMac : l'installateur trouve et installe lui-même la dernière version, à partir de la prochaine mise à jour.\nCorrigé : cadenas de tactique qui réécrivaient la compo pendant le match ; montants mal lus dans certaines langues ; arabe (cases vides, traits par-dessus les coups de pied arrêtés) ; résultat immédiat vide en turc ; compteur de messages absent de la sidebar ; texte sombre sur fond sombre quand le jeu chargeait un ancien skin.",
+   "messageEn": "New: Agenda (sidebar link): FM's big dates (Ballon d'Or, World Cup, EURO, competitions…), expiring contracts and your own reminders, with a note and a link to any game page. Kept per manager and per save.\nNew: collapsible sidebar (option) and search in the preferences (\"All Preferences\" tab).\nBigger player window in matches: readable attributes, larger Career, Season and Form.\nPraise / criticise: loaned-out players too. Yellow cards on the players of the pitch. Individual instructions: options fit in their tile. Skin texts translated into Spanish, German, Italian and Portuguese.\nMac: the installer finds and installs the latest version by itself, from the next update on.\nFixed: tactic padlocks rewriting the line-up during a match; amounts misread in some languages; Arabic (empty boxes, traits over set pieces); instant result empty in Turkish; unread messages count missing from the sidebar; dark text on dark background when the game loaded an old skin."
   },
   "4d158c976e11a1d51314b1024006cbbc": {
-   "version": "2.0.15",
+   "version": "2.0.16",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.15/heffem-skin-2.0.15-fm27.2.1-gamepass.zip",
-   "sha256": "27c9e65075ae7b4a943b90af1b656c337480e14730e3a4efa3997c4241e5b49d",
-   "size": 56903936,
-   "messageFr": "Féliciter / critiquer revu : sans fenêtres de discussion, pour toutes les équipes du club (réserve, U19…). Une fenêtre montre qui sera félicité ou critiqué, avec les seuils réglables, puis « Lancer ». Le bouton est aussi dans le mail du rapport d'entraînement, et les pouces d'un joueur agissent sans ouvrir la discussion.\nRoue de la prestation : les 16 stats et le choix du poste reviennent, avec le vrai classement du joueur dans sa division ; « Pas assez de données » quand il a trop peu joué.\nPolice des attributs appliquée partout.\nCorrigé : fond de stade qui ne changeait pas de club ; désinstallation bloquée sous OneDrive.",
-   "messageEn": "Praise / criticise reworked: no conversation windows, every team of the club (reserve, U19s…). A window shows who will be praised or criticised, with adjustable thresholds, then \"Start\". The button is also in the training report message, and a player's thumbs work without opening the conversation.\nPerformance wheel: the 16 stats and the position switch are back, showing the player's real rank in his division; \"Not enough data\" when he has played too little.\nAttribute font used everywhere.\nFixed: stadium background not changing club; uninstall blocked on OneDrive."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.16/heffem-skin-2.0.16-fm27.2.1-gamepass.zip",
+   "sha256": "f909745d9f8bc4f10408d3c75df7c2bd75180f593c641df1144554adbd78942d",
+   "size": 57015350,
+   "messageFr": "Nouveau : Agenda (lien de la sidebar) : grands rendez-vous de FM (Ballon d'Or, Coupe du monde, Euro, compétitions…), contrats qui expirent et vos propres rappels, avec note et lien vers n'importe quelle page du jeu. Rangé par coach et par partie.\nNouveau : sidebar repliable (option) et recherche dans les préférences (onglet All Preferences).\nFenêtre joueur en match agrandie : attributs lisibles, Carrière, Saison et Forme en grand.\nFéliciter / critiquer : les joueurs prêtés aussi. Cartons jaunes sur les joueurs du terrain. Consignes individuelles : les options tiennent dans leur tuile. Textes du skin traduits en espagnol, allemand, italien et portugais.\nMac : l'installateur trouve et installe lui-même la dernière version, à partir de la prochaine mise à jour.\nCorrigé : cadenas de tactique qui réécrivaient la compo pendant le match ; montants mal lus dans certaines langues ; arabe (cases vides, traits par-dessus les coups de pied arrêtés) ; résultat immédiat vide en turc ; compteur de messages absent de la sidebar ; texte sombre sur fond sombre quand le jeu chargeait un ancien skin.",
+   "messageEn": "New: Agenda (sidebar link): FM's big dates (Ballon d'Or, World Cup, EURO, competitions…), expiring contracts and your own reminders, with a note and a link to any game page. Kept per manager and per save.\nNew: collapsible sidebar (option) and search in the preferences (\"All Preferences\" tab).\nBigger player window in matches: readable attributes, larger Career, Season and Form.\nPraise / criticise: loaned-out players too. Yellow cards on the players of the pitch. Individual instructions: options fit in their tile. Skin texts translated into Spanish, German, Italian and Portuguese.\nMac: the installer finds and installs the latest version by itself, from the next update on.\nFixed: tactic padlocks rewriting the line-up during a match; amounts misread in some languages; Arabic (empty boxes, traits over set pieces); instant result empty in Turkish; unread messages count missing from the sidebar; dark text on dark background when the game loaded an old skin."
   }
  },
  "installer": {
-  "version": "2.0.15",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.15/Heffem-Skin-Setup-2.0.15.exe",
-  "sha256": "17ceb493646bef93e5609dfa57399212b0431c6d41f9fe6dd1330fc842365f4f",
-  "size": 91627520
+  "version": "2.0.16",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.16/Heffem-Skin-Setup-2.0.16.exe",
+  "sha256": "c6e5b38756773d302d323a1b5772504fe2c32d6e2039309210b9b9ccea865ab1",
+  "size": 91817472
+ },
+ "mac": {
+  "version": "2.0.16",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.16/Heffem-Skin-Mac-2.0.16.zip",
+  "sha256": "1282b93bbd3ea0627b1349c211e4289a50807046437f6b95dbd5cf789c2bdbd1",
+  "size": 89184628
  }
 }
