@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-17T21:37:08Z",
+  "published": "2026-12-17T22:19:25Z",
   "mods": {
     "academy": {
       "version": "1.3.8",
@@ -23,14 +23,14 @@
       "messageEn": "Faster save loading."
     },
     "direction": {
-      "version": "1.1.12",
+      "version": "1.1.13",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.12/HeffemDirection.dll",
-      "sha256": "2c4ed9df9b9a297f62fbbfa6327fdb07256c7e4f452ca2a7521182e12cca12d6",
-      "size": 20005376,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.13/HeffemDirection.dll",
+      "sha256": "eb5b20c6ef74615111966c73ca1f5e2f30d600f304511b13608825af32fb73a6",
+      "size": 20034048,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les sponsors tiennent compte du championnat : un club monté vite n'est plus payé comme un club de division inférieure. Les contrats en cours négociés dans Front Office sont revus une fois. Le rattrapage du sponsoring envoie maintenant un message.",
-      "messageEn": "Sponsors now value the league you play in: a club promoted quickly is no longer paid like a lower-division club. Current deals negotiated in Front Office are revised once. Sponsorship catch-up now sends a message."
+      "messageFr": "Stade neuf : taille du terrain plus claire, et possibilité d'abandonner le projet avant les travaux. Agrandissements mieux dosés pour les petits stades. Correctif des budgets des jeunes.",
+      "messageEn": "New stadium: clearer plot size labels, and you can abandon a project before the works start. Better expansion sizes for small grounds. Youth budgets fix."
     },
     "amicaux": {
       "version": "1.0.17",
