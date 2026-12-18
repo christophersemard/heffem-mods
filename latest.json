@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-18T01:03:55Z",
+  "published": "2026-12-18T10:23:34Z",
   "mods": {
     "academy": {
-      "version": "1.3.9",
+      "version": "1.3.10",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.9/HeffemAcademy.dll",
-      "sha256": "f44dbcf31eab31a45eeeb145e500d9f2c83c7f5d4ecc773c48c23bd3d31497b7",
-      "size": 10328064,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.10/HeffemAcademy.dll",
+      "sha256": "aed846f34b78c1f954db183eb7e19baadbdb06eea91eb87b0c7ad4cba6c45c6e",
+      "size": 10328576,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Profils des promotions légèrement revus. La fenêtre de mise à jour ne bloque plus les clics. Correctifs.",
-      "messageEn": "Youth intake profiles reworked a little. The update window no longer blocks clicks. Fixes."
+      "messageFr": "Game Pass : plus de gel au choix du club en création de carrière.",
+      "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
     },
     "tirage": {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.2/HeffemTirage.dll",
-      "sha256": "c6994a5e09db5ced72acb2895d9f9213ade653d16ae74e248044cc7c1f228a0c",
-      "size": 2888704,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.3/HeffemTirage.dll",
+      "sha256": "b6478ea6c08e34c5f714d6831a9b3ee3118041c4095c3c534a08511c4ee8fe68",
+      "size": 2889728,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Chargement des parties plus rapide.",
-      "messageEn": "Faster save loading."
+      "messageFr": "Game Pass : plus de gel au choix du club en création de carrière.",
+      "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
     },
     "direction": {
       "version": "1.1.14",
