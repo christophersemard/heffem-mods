@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-18T11:05:04Z",
+  "published": "2026-12-18T11:38:07Z",
   "mods": {
     "academy": {
       "version": "1.3.10",
@@ -23,14 +23,14 @@
       "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
     },
     "direction": {
-      "version": "1.1.16",
+      "version": "1.1.17",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.16/HeffemDirection.dll",
-      "sha256": "e3b774b042fdb0690682e0524a89baee451b151508396ef05211b7f1d814ec6d",
-      "size": 20074496,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.17/HeffemDirection.dll",
+      "sha256": "ba06bcf762e53642d4733165ef53a9a0b1c2624fac2039279648d9d253e4cb2b",
+      "size": 20077056,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Affiliés : nouvel avantage « Accord définitif », le lien ne s'arrête plus de lui-même.",
-      "messageEn": "Affiliates: new \"Permanent deal\" perk, the link no longer ends on its own."
+      "messageFr": "Affiliés : l'« Accord définitif » tient vraiment, même quand le club monte dans ta division.",
+      "messageEn": "Affiliates: the \"Permanent deal\" perk now really holds, even when the club moves up into your division."
     },
     "amicaux": {
       "version": "1.0.18",
