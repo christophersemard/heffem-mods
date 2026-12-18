@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-18T10:23:34Z",
+  "published": "2026-12-18T10:24:19Z",
   "mods": {
     "academy": {
       "version": "1.3.10",
@@ -23,14 +23,14 @@
       "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
     },
     "direction": {
-      "version": "1.1.14",
+      "version": "1.1.15",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.14/HeffemDirection.dll",
-      "sha256": "969f5fa524779c7012b62dcf4af2f8705bee30522f2154b58a2d2daeb525e1db",
-      "size": 20034560,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.15/HeffemDirection.dll",
+      "sha256": "a32b0d3f30cf6f8da3cf4f04093dc24b4dc280afb6df59e8622259562a866e2e",
+      "size": 20069376,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Correctif du stade : un stade construit ou agrandi avec Front Office n'est plus pris pour un projet de stade du jeu.",
-      "messageEn": "Stadium fix: a ground you built or expanded with Front Office is no longer taken for a stadium project of the game."
+      "messageFr": "En ligne : les invités peuvent chercher tous les clubs pour les affiliés, satellites et rachats, modifier leurs rivalités et légendes, et leurs tournées sont de nouveau programmées. Nouveaux petits projets de centre d'entraînement et de formation pour les clubs qui partent de zéro. Éditions spéciales de maillots : ventes attendues en fourchette, bilan quelques semaines plus tard. Les prix de billetterie choisis ne redescendent plus tout seuls. Correctif du stade après le chargement d'une partie. Game Pass : plus de gel au choix du club en création de carrière.",
+      "messageEn": "Online: guests can search every club for affiliates, satellites and takeovers, edit their rivalries and legends, and their pre-season tours are arranged again. New smaller training and youth centre projects for clubs starting from scratch. Special shirt editions: expected sales shown as a range, results arrive later. Ticket prices you set no longer drop back on their own. Stadium fix after loading a save. Game Pass: no more freeze when choosing a club for a new career."
     },
     "amicaux": {
       "version": "1.0.17",
