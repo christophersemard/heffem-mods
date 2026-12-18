@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-17T22:19:25Z",
+  "published": "2026-12-18T00:33:08Z",
   "mods": {
     "academy": {
-      "version": "1.3.8",
+      "version": "1.3.9",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.8/HeffemAcademy.dll",
-      "sha256": "ec7645f0f202b914f29487be59ef8c4b58e7fea83517de35bf7e8211124425b6",
-      "size": 10326528,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.9/HeffemAcademy.dll",
+      "sha256": "f44dbcf31eab31a45eeeb145e500d9f2c83c7f5d4ecc773c48c23bd3d31497b7",
+      "size": 10328064,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Invités en ligne : tes jeunes et tes détections s'affichent de nouveau.",
-      "messageEn": "Online guests: your kids and scouting trips show again."
+      "messageFr": "Profils des promotions légèrement revus. La fenêtre de mise à jour ne bloque plus les clics. Correctifs.",
+      "messageEn": "Youth intake profiles reworked a little. The update window no longer blocks clicks. Fixes."
     },
     "tirage": {
       "version": "1.0.2",
