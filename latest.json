@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-18T15:53:49Z",
+  "published": "2026-12-18T15:54:29Z",
   "mods": {
     "academy": {
       "version": "1.3.10",
@@ -33,14 +33,14 @@
       "messageEn": "Expected position now stays the pre-season prediction all season. Social media: extra reach now depends on what you invest. Friendlies: unanswered offers free their date, Game Pass fix."
     },
     "amicaux": {
-      "version": "1.0.18",
+      "version": "1.0.19",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.18/HeffemFriendlies.dll",
-      "sha256": "02967a79df17d3482ba21ccaa56ae55edcec0f94ae097584f8503d3240f47acf",
-      "size": 3213824,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.19/HeffemFriendlies.dll",
+      "sha256": "f6956a4cbde8c42274745032b485071693c81909cf923a6ce5b025a69704975a",
+      "size": 3214848,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Game Pass : plus de gel au choix du club en création de carrière.",
-      "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
+      "messageFr": "Une proposition sans réponse libère maintenant sa date. Game Pass : correctif de l'acceptation forcée.",
+      "messageEn": "Unanswered offers now free their date. Game Pass: forced acceptance fix."
     },
     "tactictest": {
       "version": "0.0.8",
