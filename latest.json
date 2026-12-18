@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-18T15:54:29Z",
+  "published": "2026-12-18T23:00:14Z",
   "mods": {
     "academy": {
-      "version": "1.3.10",
+      "version": "1.3.11",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.10/HeffemAcademy.dll",
-      "sha256": "aed846f34b78c1f954db183eb7e19baadbdb06eea91eb87b0c7ad4cba6c45c6e",
-      "size": 10328576,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.11/HeffemAcademy.dll",
+      "sha256": "38b886a54824ed8c933d045d846c79705741bcc382472a49a4d1991490be8565",
+      "size": 10335232,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Game Pass : plus de gel au choix du club en création de carrière.",
-      "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
+      "messageFr": "Changer de nom : cherche un nom du jeu et choisis-le, ou garde le tirage au hasard. Correctifs.",
+      "messageEn": "Change name: search the game's names and pick one, or keep drawing at random. Fixes."
     },
     "tirage": {
       "version": "1.0.3",
