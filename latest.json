@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-18T00:33:08Z",
+  "published": "2026-12-18T01:03:55Z",
   "mods": {
     "academy": {
       "version": "1.3.9",
@@ -23,14 +23,14 @@
       "messageEn": "Faster save loading."
     },
     "direction": {
-      "version": "1.1.13",
+      "version": "1.1.14",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.13/HeffemDirection.dll",
-      "sha256": "eb5b20c6ef74615111966c73ca1f5e2f30d600f304511b13608825af32fb73a6",
-      "size": 20034048,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.14/HeffemDirection.dll",
+      "sha256": "969f5fa524779c7012b62dcf4af2f8705bee30522f2154b58a2d2daeb525e1db",
+      "size": 20034560,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Stade neuf : taille du terrain plus claire, et possibilité d'abandonner le projet avant les travaux. Agrandissements mieux dosés pour les petits stades. Correctif des budgets des jeunes.",
-      "messageEn": "New stadium: clearer plot size labels, and you can abandon a project before the works start. Better expansion sizes for small grounds. Youth budgets fix."
+      "messageFr": "Correctif du stade : un stade construit ou agrandi avec Front Office n'est plus pris pour un projet de stade du jeu.",
+      "messageEn": "Stadium fix: a ground you built or expanded with Front Office is no longer taken for a stadium project of the game."
     },
     "amicaux": {
       "version": "1.0.17",
