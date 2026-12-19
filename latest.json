@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-19T22:53:16Z",
+  "published": "2026-12-19T23:03:16Z",
   "mods": {
     "academy": {
       "version": "1.3.12",
@@ -33,14 +33,14 @@
       "messageEn": "Satellite clubs: loans are now real game loans, kept in the player's history (Steam on Windows). Their season, matches, youth coaching and youth recruitment. Stadium: move back to one of your former grounds, and your stadium's name is kept. Shop: the season's shirt order is now a real bet. Fixes: ticket prices, follower targets, hospitality boxes. Mac: no more endless loading."
     },
     "amicaux": {
-      "version": "1.0.20",
+      "version": "1.0.21",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.20/HeffemFriendlies.dll",
-      "sha256": "00915ccab765ab70f704be1ca97d5ecce5e4befc3866f2e3b6da6598cecbf158",
-      "size": 3228672,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.21/HeffemFriendlies.dll",
+      "sha256": "0958b253cdac837f2d71b66ff536c5aa54ae6a460224e7765b4a792c6446813d",
+      "size": 3244544,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Amicaux plus rapprochés : un seul jour libre entre deux. Game Pass : l'acceptation forcée fonctionne. Le calendrier de l'adversaire est vérifié avant de proposer. Correctifs.",
-      "messageEn": "Friendlies can be closer together: one free day between two of them. Game Pass: forced acceptance now works. The opponent's fixtures are checked before an offer. Fixes."
+      "messageFr": "En ligne : l'invité voit quand ses amicaux s'organisent, et ce qu'ils ont donné. Organisation plus rapide. Le bouton Arrêter réagit tout de suite. Correctifs.",
+      "messageEn": "Online: guests now see when their friendlies are being arranged, and what came of them. Faster arranging. The Stop button responds right away. Fixes."
     },
     "tactictest": {
       "version": "0.0.8",
