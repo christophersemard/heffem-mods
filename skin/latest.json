@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2026-12-19T00:48:54Z",
- "version": "2.0.18",
- "messageFr": "Couleurs du header et des bandeaux : affichées bien plus vite, sans passer par les couleurs d'un autre club.\nPhotos de stade : elles arrivent plus vite dans les fonds de page et les bandeaux de match.\nThème clair : plus de passage par le thème sombre à l'ouverture d'un écran ou à l'arrêt de Continuer, textes corrigés plus vite, case de recherche du header plus légère.\nContinuer : écran affiché plus vite, skin moins gourmand pendant que les jours défilent.\nMatch : les boutons du haut forment une seule barre.\nFinances : montants dans la devise choisie dans FM (couronnes, zlotys, forints…), au lieu de l'euro.\nAgenda : confédération indiquée après le nom des coupes de clubs.\nCorrigé : liste des messages coupée en hauteur ; radar vide dans les colonnes Profil pour un joueur que tu viens de superviser.",
- "messageEn": "Header and banner colours: shown much faster, without flashing another club's colours first.\nStadium photos: they load faster in page backgrounds and match banners.\nLight theme: no more flash of the dark theme when a screen opens or when you stop Continue, text colours fixed faster, lighter header search box.\nContinue: the screen appears faster and the skin uses less power while days go by.\nMatch: the top buttons now form a single bar.\nFinances: amounts shown in the currency set in FM (kroner, zloty, forint…) instead of euros.\nAgenda: confederation shown after the name of club cups.\nFixed: messages list cut off in height; empty radar in the Profile columns for a player you have just scouted.",
+ "published": "2026-12-19T21:37:15Z",
+ "version": "2.0.19",
+ "messageFr": "Nouveau : comparatif dans Tactiques. Pendant que tu glisses un joueur sur un autre, une fenêtre les compare : radar des attributs clés, données par 90 minutes, condition et forme physiques, 5 derniers matchs, note moyenne, apparitions, buts et passes (matchs sans encaisser et buts encaissés pour un gardien). Échange entre deux titulaires : le niveau de chacun à son poste avant et après.\nEffectif : bouton Repos à côté d'Avec / Sans le ballon, pour le onze de départ seul ou avec les remplaçants.\nMatch : maillots des deux équipes affichés.\nTactiques : force des deux pieds à côté du niveau, sur le terrain.\nAccueil : Career & Life, notre prochain mod, annoncé dans « Nos mods FM ».\nCorrigé : nombre de messages non lus absent de la barre de gauche ; noms de clubs et « Remp. » coupés pendant un match.",
+ "messageEn": "New: player comparison in Tactics. While you drag a player onto another, a window compares them: key attributes radar, per 90 minutes data, condition and sharpness, last 5 matches, average rating, appearances, goals and assists (clean sheets and goals conceded for a goalkeeper). Swapping two starters: each player's level in his position before and after.\nSquad: Rest button next to In / Out of possession, for the starting eleven alone or with the substitutes.\nMatch: kits of both teams shown.\nTactics: strength of both feet next to the level, on the pitch.\nHome: Career & Life, our next mod, announced in \"Our FM mods\".\nFixed: number of unread messages missing from the left sidebar; club names and \"Sub\" labels cut off during a match.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,34 +24,34 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.0.18",
+   "version": "2.0.19",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.18/heffem-skin-2.0.18-fm27.2.1.zip",
-   "sha256": "68561eb1b707a3efd5fa835e72577322bc80056d4df783598f3da2e86edd328e",
-   "size": 57084077,
-   "messageFr": "Couleurs du header et des bandeaux : affichées bien plus vite, sans passer par les couleurs d'un autre club.\nPhotos de stade : elles arrivent plus vite dans les fonds de page et les bandeaux de match.\nThème clair : plus de passage par le thème sombre à l'ouverture d'un écran ou à l'arrêt de Continuer, textes corrigés plus vite, case de recherche du header plus légère.\nContinuer : écran affiché plus vite, skin moins gourmand pendant que les jours défilent.\nMatch : les boutons du haut forment une seule barre.\nFinances : montants dans la devise choisie dans FM (couronnes, zlotys, forints…), au lieu de l'euro.\nAgenda : confédération indiquée après le nom des coupes de clubs.\nCorrigé : liste des messages coupée en hauteur ; radar vide dans les colonnes Profil pour un joueur que tu viens de superviser.",
-   "messageEn": "Header and banner colours: shown much faster, without flashing another club's colours first.\nStadium photos: they load faster in page backgrounds and match banners.\nLight theme: no more flash of the dark theme when a screen opens or when you stop Continue, text colours fixed faster, lighter header search box.\nContinue: the screen appears faster and the skin uses less power while days go by.\nMatch: the top buttons now form a single bar.\nFinances: amounts shown in the currency set in FM (kroner, zloty, forint…) instead of euros.\nAgenda: confederation shown after the name of club cups.\nFixed: messages list cut off in height; empty radar in the Profile columns for a player you have just scouted."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.19/heffem-skin-2.0.19-fm27.2.1.zip",
+   "sha256": "bb656296084d79b75cd59f6817e20d0d34d589cd68d7bfe3e2a44519fe55939a",
+   "size": 57562942,
+   "messageFr": "Nouveau : comparatif dans Tactiques. Pendant que tu glisses un joueur sur un autre, une fenêtre les compare : radar des attributs clés, données par 90 minutes, condition et forme physiques, 5 derniers matchs, note moyenne, apparitions, buts et passes (matchs sans encaisser et buts encaissés pour un gardien). Échange entre deux titulaires : le niveau de chacun à son poste avant et après.\nEffectif : bouton Repos à côté d'Avec / Sans le ballon, pour le onze de départ seul ou avec les remplaçants.\nMatch : maillots des deux équipes affichés.\nTactiques : force des deux pieds à côté du niveau, sur le terrain.\nAccueil : Career & Life, notre prochain mod, annoncé dans « Nos mods FM ».\nCorrigé : nombre de messages non lus absent de la barre de gauche ; noms de clubs et « Remp. » coupés pendant un match.",
+   "messageEn": "New: player comparison in Tactics. While you drag a player onto another, a window compares them: key attributes radar, per 90 minutes data, condition and sharpness, last 5 matches, average rating, appearances, goals and assists (clean sheets and goals conceded for a goalkeeper). Swapping two starters: each player's level in his position before and after.\nSquad: Rest button next to In / Out of possession, for the starting eleven alone or with the substitutes.\nMatch: kits of both teams shown.\nTactics: strength of both feet next to the level, on the pitch.\nHome: Career & Life, our next mod, announced in \"Our FM mods\".\nFixed: number of unread messages missing from the left sidebar; club names and \"Sub\" labels cut off during a match."
   },
   "4d158c976e11a1d51314b1024006cbbc": {
-   "version": "2.0.18",
+   "version": "2.0.19",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.18/heffem-skin-2.0.18-fm27.2.1-gamepass.zip",
-   "sha256": "1180c5e8c5f890421783ad9affac8b78ce606a043b681debc045e125dfe450d2",
-   "size": 57084078,
-   "messageFr": "Couleurs du header et des bandeaux : affichées bien plus vite, sans passer par les couleurs d'un autre club.\nPhotos de stade : elles arrivent plus vite dans les fonds de page et les bandeaux de match.\nThème clair : plus de passage par le thème sombre à l'ouverture d'un écran ou à l'arrêt de Continuer, textes corrigés plus vite, case de recherche du header plus légère.\nContinuer : écran affiché plus vite, skin moins gourmand pendant que les jours défilent.\nMatch : les boutons du haut forment une seule barre.\nFinances : montants dans la devise choisie dans FM (couronnes, zlotys, forints…), au lieu de l'euro.\nAgenda : confédération indiquée après le nom des coupes de clubs.\nCorrigé : liste des messages coupée en hauteur ; radar vide dans les colonnes Profil pour un joueur que tu viens de superviser.",
-   "messageEn": "Header and banner colours: shown much faster, without flashing another club's colours first.\nStadium photos: they load faster in page backgrounds and match banners.\nLight theme: no more flash of the dark theme when a screen opens or when you stop Continue, text colours fixed faster, lighter header search box.\nContinue: the screen appears faster and the skin uses less power while days go by.\nMatch: the top buttons now form a single bar.\nFinances: amounts shown in the currency set in FM (kroner, zloty, forint…) instead of euros.\nAgenda: confederation shown after the name of club cups.\nFixed: messages list cut off in height; empty radar in the Profile columns for a player you have just scouted."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.19/heffem-skin-2.0.19-fm27.2.1-gamepass.zip",
+   "sha256": "c064b943f789cfa82034bbbc095a6dceef500da940424f9ff0eddc656cfb97d4",
+   "size": 57562943,
+   "messageFr": "Nouveau : comparatif dans Tactiques. Pendant que tu glisses un joueur sur un autre, une fenêtre les compare : radar des attributs clés, données par 90 minutes, condition et forme physiques, 5 derniers matchs, note moyenne, apparitions, buts et passes (matchs sans encaisser et buts encaissés pour un gardien). Échange entre deux titulaires : le niveau de chacun à son poste avant et après.\nEffectif : bouton Repos à côté d'Avec / Sans le ballon, pour le onze de départ seul ou avec les remplaçants.\nMatch : maillots des deux équipes affichés.\nTactiques : force des deux pieds à côté du niveau, sur le terrain.\nAccueil : Career & Life, notre prochain mod, annoncé dans « Nos mods FM ».\nCorrigé : nombre de messages non lus absent de la barre de gauche ; noms de clubs et « Remp. » coupés pendant un match.",
+   "messageEn": "New: player comparison in Tactics. While you drag a player onto another, a window compares them: key attributes radar, per 90 minutes data, condition and sharpness, last 5 matches, average rating, appearances, goals and assists (clean sheets and goals conceded for a goalkeeper). Swapping two starters: each player's level in his position before and after.\nSquad: Rest button next to In / Out of possession, for the starting eleven alone or with the substitutes.\nMatch: kits of both teams shown.\nTactics: strength of both feet next to the level, on the pitch.\nHome: Career & Life, our next mod, announced in \"Our FM mods\".\nFixed: number of unread messages missing from the left sidebar; club names and \"Sub\" labels cut off during a match."
   }
  },
  "installer": {
-  "version": "2.0.18",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.18/Heffem-Skin-Setup-2.0.18.exe",
-  "sha256": "e37c33ee6978cd2865c60f7df3f2a3a3b7c1271c5acba360949799a4090c2349",
-  "size": 91890688
+  "version": "2.0.19",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.19/Heffem-Skin-Setup-2.0.19.exe",
+  "sha256": "f1aca0d7ac1243d1700212189612c5106d51a01f9df65612d7382b1e33bc17f6",
+  "size": 92374528
  },
  "mac": {
-  "version": "2.0.18",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.18/Heffem-Skin-Mac-2.0.18.zip",
-  "sha256": "fb83542399a9bcc7314103f5e8e8e86d3d9981cc7cb5bbd4d7cfe892278b2964",
-  "size": 89253397
+  "version": "2.0.19",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.19/Heffem-Skin-Mac-2.0.19.zip",
+  "sha256": "86b6c81d66597a5b3dbf547b1f529e92c191703d2a3c0c2127319c1ff8a1b44b",
+  "size": 89732391
  }
 }
