@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-19T20:05:33Z",
+  "published": "2026-12-19T22:53:16Z",
   "mods": {
     "academy": {
       "version": "1.3.12",
@@ -23,14 +23,14 @@
       "messageEn": "New language: Arabic, thanks to A.Salah91."
     },
     "direction": {
-      "version": "1.1.19",
+      "version": "1.2.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.1.19/HeffemDirection.dll",
-      "sha256": "e012e35d14daf1fc77bf95e3c0ff842ca17d0aeb9eea4221a2898fb4edb37543",
-      "size": 20108288,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.0/HeffemDirection.dll",
+      "sha256": "a45dce3a11a12fb8f5cb514a2e108cb1c41f4b870383f1a0aaa16d0482f462d2",
+      "size": 20270592,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Loges VIP : les travaux montent vraiment le niveau dans le jeu, et les niveaux déjà payés sont rendus au mois suivant.",
-      "messageEn": "Corporate facilities: projects now really raise the level in the game, and levels you already paid for are given back at the next month."
+      "messageFr": "Clubs satellites : les prêts sont de vrais prêts du jeu, gardés dans l'historique du joueur (Steam sur Windows). Leur saison, leurs matchs, l'encadrement et le recrutement de leurs jeunes. Stade : retour possible dans un ancien stade du club, et nom du stade conservé. Boutique : la commande de maillots devient un vrai pari sur ta saison. Correctifs : prix des places, objectifs d'abonnés, loges. Mac : plus de chargement sans fin.",
+      "messageEn": "Satellite clubs: loans are now real game loans, kept in the player's history (Steam on Windows). Their season, matches, youth coaching and youth recruitment. Stadium: move back to one of your former grounds, and your stadium's name is kept. Shop: the season's shirt order is now a real bet. Fixes: ticket prices, follower targets, hospitality boxes. Mac: no more endless loading."
     },
     "amicaux": {
       "version": "1.0.20",
