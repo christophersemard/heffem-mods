@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-19T11:16:04Z",
+  "published": "2026-12-19T20:05:33Z",
   "mods": {
     "academy": {
-      "version": "1.3.11",
+      "version": "1.3.12",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.11/HeffemAcademy.dll",
-      "sha256": "38b886a54824ed8c933d045d846c79705741bcc382472a49a4d1991490be8565",
-      "size": 10335232,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.12/HeffemAcademy.dll",
+      "sha256": "efb02f9a3112133eba9db847585dab70d273e8bd34949ee61585ae4d587bc760",
+      "size": 10354688,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Changer de nom : cherche un nom du jeu et choisis-le, ou garde le tirage au hasard. Correctifs.",
-      "messageEn": "Change name: search the game's names and pick one, or keep drawing at random. Fixes."
+      "messageFr": "Mac : l'Académie ne reste plus bloquée sur le chargement.",
+      "messageEn": "Mac: the Academy no longer stays stuck on \"loading\"."
     },
     "tirage": {
       "version": "1.0.4",
