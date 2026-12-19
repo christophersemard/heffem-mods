@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-19T11:15:45Z",
+  "published": "2026-12-19T11:16:04Z",
   "mods": {
     "academy": {
       "version": "1.3.11",
@@ -13,14 +13,14 @@
       "messageEn": "Change name: search the game's names and pick one, or keep drawing at random. Fixes."
     },
     "tirage": {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.3/HeffemTirage.dll",
-      "sha256": "b6478ea6c08e34c5f714d6831a9b3ee3118041c4095c3c534a08511c4ee8fe68",
-      "size": 2889728,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.4/HeffemTirage.dll",
+      "sha256": "156da5e1b1aaf04b4faba52580956e8f765859af21e8de056c79e1bb3aed5b2e",
+      "size": 2933248,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Game Pass : plus de gel au choix du club en création de carrière.",
-      "messageEn": "Game Pass: no more freeze when choosing a club for a new career."
+      "messageFr": "Nouvelle langue : l'arabe, merci à A.Salah91.",
+      "messageEn": "New language: Arabic, thanks to A.Salah91."
     },
     "direction": {
       "version": "1.1.19",
