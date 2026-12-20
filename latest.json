@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T23:56:55Z",
+  "published": "2026-12-20T23:57:15Z",
   "mods": {
     "academy": {
       "version": "1.3.14",
@@ -33,14 +33,14 @@
       "messageEn": "Hall of Fame: players show under the name the game uses, nicknames included, and no longer appear twice. Clubs whose chairman has another title (president, owner, general manager) now show them. Pre-season tours: only dates the game accepts are offered, and confirmed dates go through."
     },
     "amicaux": {
-      "version": "1.0.22",
+      "version": "1.0.23",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.22/HeffemFriendlies.dll",
-      "sha256": "0f9f0e00e72ba51ae83c2597bc986c902ef06a0e8bc8ae9f786e9ab544cf31a7",
-      "size": 3306496,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.23/HeffemFriendlies.dll",
+      "sha256": "3804365936dab31583504b626f7b8caa6387295c334ebfdd8aff9fbd715d55b9",
+      "size": 3308032,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouvelle langue : le turc, merci à hdcode. Menus plus légers. L'onglet Amicaux du Portail est plus fiable, avec ou sans skin.",
-      "messageEn": "New language: Turkish, thanks to hdcode. Lighter on performance in the menus. The Friendlies tab in the Portal is more reliable, with or without a skin."
+      "messageFr": "Les matchs de tournée de Front Office sont organisés aux dates que tu valides.",
+      "messageEn": "Pre-season tour matches from Front Office are arranged on the dates you confirm."
     },
     "tactictest": {
       "version": "0.0.8",
