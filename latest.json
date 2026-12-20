@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-20T14:10:20Z",
+  "published": "2026-12-20T19:03:55Z",
   "mods": {
     "academy": {
-      "version": "1.3.13",
+      "version": "1.3.14",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.13/HeffemAcademy.dll",
-      "sha256": "67f478ce3c6a4abc639d0b8a07b83b5206a2aacff2e94a0badbd835d02092469",
-      "size": 10383360,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.14/HeffemAcademy.dll",
+      "sha256": "d1ba128f604b6bf00ad0b96799ed97f8f207dbb59f136dc3156776502b5ec8ec",
+      "size": 10403840,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "En ligne : l'invité peut maintenant changer le nom de ses jeunes (l'hôte et l'invité doivent avoir cette version). Recruter les plus jeunes coûte moins cher. Les grandes académies reçoivent plus d'enfants dans le rapport du réseau. Menus plus légers. L'onglet Académie du Portail est plus fiable, avec ou sans skin.",
-      "messageEn": "Online: guests can now change their kids' names (host and guest both need this version). Signing the youngest kids is cheaper. Bigger academies get more kids in the network report. Lighter on performance in the menus. The Academy tab in the Portal is more reliable, with or without a skin."
+      "messageFr": "Noms usuels : un jeune peut maintenant en avoir un, comme Riquelme, choisi parmi les noms du jeu ou au hasard. Les nouveaux jeunes des pays où c'est courant, comme le Brésil, en ont souvent un naturellement. En ligne : l'invité voit maintenant les visages des jeunes (l'hôte et l'invité doivent avoir cette version).",
+      "messageEn": "Common names: kids can now have one, like Riquelme, picked from the game's own names or at random. Newly scouted kids from countries where it is usual, like Brazil, often get one naturally. Online: guests now see the kids' faces (host and guest both need this version)."
     },
     "tirage": {
       "version": "1.0.5",
