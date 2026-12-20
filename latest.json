@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T19:03:55Z",
+  "published": "2026-12-20T23:56:55Z",
   "mods": {
     "academy": {
       "version": "1.3.14",
@@ -23,14 +23,14 @@
       "messageEn": "The game itself can sometimes crash player prices in a whole country overnight: the mod now puts them right in the countries you drew. New: every country slowly follows the level of its top division, up or down (can be turned off in the options)."
     },
     "direction": {
-      "version": "1.2.2",
+      "version": "1.2.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.2/HeffemDirection.dll",
-      "sha256": "c55d018e8f13f1d33b79943c1f5ee5444bfa19e60acdfc190f5dc13d538f809b",
-      "size": 20308480,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.3/HeffemDirection.dll",
+      "sha256": "e5d5c2fdaa48adcf9c7d3cc0a1480e630501153cad7b06bf9b8d7bbc04e2a87a",
+      "size": 20317184,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les travaux de places assises qui n'avaient aucun effet dans certains stades fonctionnent, et les travaux ratés sont remboursés. Une confirmation est demandée avant de rendre son nom d'origine à un stade. Menus plus légers. Japonais amélioré, merci à mo_dame.",
-      "messageEn": "Seating works that had no effect in some stadiums now go through, and failed works are refunded. You're asked to confirm before a stadium goes back to its original name. Lighter on performance in the menus. Japanese improved, thanks to mo_dame."
+      "messageFr": "Hall of Fame : les joueurs apparaissent sous le nom du jeu, surnoms compris, et plus jamais en double. Les clubs dont le président porte un autre titre (président, propriétaire, directeur général) l'affichent. Tournées d'avant-saison : seules les dates acceptées par le jeu sont proposées, et les dates validées partent.",
+      "messageEn": "Hall of Fame: players show under the name the game uses, nicknames included, and no longer appear twice. Clubs whose chairman has another title (president, owner, general manager) now show them. Pre-season tours: only dates the game accepts are offered, and confirmed dates go through."
     },
     "amicaux": {
       "version": "1.0.22",
