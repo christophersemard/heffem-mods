@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T02:08:32Z",
+  "published": "2026-12-20T10:10:41Z",
   "mods": {
     "academy": {
       "version": "1.3.12",
@@ -23,14 +23,14 @@
       "messageEn": "The game itself can sometimes crash player prices in a whole country overnight: the mod now puts them right in the countries you drew. New: every country slowly follows the level of its top division, up or down (can be turned off in the options)."
     },
     "direction": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.0/HeffemDirection.dll",
-      "sha256": "a45dce3a11a12fb8f5cb514a2e108cb1c41f4b870383f1a0aaa16d0482f462d2",
-      "size": 20270592,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.1/HeffemDirection.dll",
+      "sha256": "45afea825dd837080bb4254d623c412de8dd707df7cd2f9fbfd6f4ffa2c5cd2c",
+      "size": 20299264,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Clubs satellites : les prêts sont de vrais prêts du jeu, gardés dans l'historique du joueur (Steam sur Windows). Leur saison, leurs matchs, l'encadrement et le recrutement de leurs jeunes. Stade : retour possible dans un ancien stade du club, et nom du stade conservé. Boutique : la commande de maillots devient un vrai pari sur ta saison. Correctifs : prix des places, objectifs d'abonnés, loges. Mac : plus de chargement sans fin.",
-      "messageEn": "Satellite clubs: loans are now real game loans, kept in the player's history (Steam on Windows). Their season, matches, youth coaching and youth recruitment. Stadium: move back to one of your former grounds, and your stadium's name is kept. Shop: the season's shirt order is now a real bet. Fixes: ticket prices, follower targets, hospitality boxes. Mac: no more endless loading."
+      "messageFr": "Les promesses de classement sont jugées sur ta vraie place finale, et les anciens bilans de saison sont corrigés. Tournées d'avant-saison : dates trouvées plus tôt, et plus aucune tournée réglée avant d'avoir joué ses matchs. Clubs satellites : plus de club gratuit ni d'équipe réserve. Budgets des jeunes : les niveaux payés sont conservés. Billetterie : les prix de la saison suivante s'affichent correctement. En ligne : amicaux plus fluides pour les invités. L'onglet Front Office du Portail est plus fiable, avec ou sans skin.",
+      "messageEn": "League position promises are now judged on your real final position, and past season reviews are corrected. Pre-season tours: dates are found earlier, and no tour is settled before its matches are played. Satellite clubs: no more free clubs or reserve teams. Youth budgets: levels you paid for are kept. Ticket prices: next season's prices are shown correctly. Online: smoother friendlies for guests. The Front Office tab in the Portal is more reliable, with or without a skin."
     },
     "amicaux": {
       "version": "1.0.21",
