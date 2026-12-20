@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-20T10:10:41Z",
+  "published": "2026-12-20T14:09:41Z",
   "mods": {
     "academy": {
-      "version": "1.3.12",
+      "version": "1.3.13",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.12/HeffemAcademy.dll",
-      "sha256": "efb02f9a3112133eba9db847585dab70d273e8bd34949ee61585ae4d587bc760",
-      "size": 10354688,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.13/HeffemAcademy.dll",
+      "sha256": "67f478ce3c6a4abc639d0b8a07b83b5206a2aacff2e94a0badbd835d02092469",
+      "size": 10383360,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Mac : l'Académie ne reste plus bloquée sur le chargement.",
-      "messageEn": "Mac: the Academy no longer stays stuck on \"loading\"."
+      "messageFr": "En ligne : l'invité peut maintenant changer le nom de ses jeunes (l'hôte et l'invité doivent avoir cette version). Recruter les plus jeunes coûte moins cher. Les grandes académies reçoivent plus d'enfants dans le rapport du réseau. Menus plus légers. L'onglet Académie du Portail est plus fiable, avec ou sans skin.",
+      "messageEn": "Online: guests can now change their kids' names (host and guest both need this version). Signing the youngest kids is cheaper. Bigger academies get more kids in the network report. Lighter on performance in the menus. The Academy tab in the Portal is more reliable, with or without a skin."
     },
     "tirage": {
       "version": "1.0.5",
