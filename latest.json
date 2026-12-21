@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-21T10:16:33Z",
+  "published": "2026-12-21T15:34:21Z",
   "mods": {
     "academy": {
       "version": "1.3.14",
@@ -23,14 +23,14 @@
       "messageEn": "The game itself can sometimes crash player prices in a whole country overnight: the mod now puts them right in the countries you drew. New: every country slowly follows the level of its top division, up or down (can be turned off in the options)."
     },
     "direction": {
-      "version": "1.2.4",
+      "version": "1.2.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.4/HeffemDirection.dll",
-      "sha256": "484f5d91481a070e0824c734716664376ebb296cc91937681ad23ae72c0a1042",
-      "size": 20320768,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.5/HeffemDirection.dll",
+      "sha256": "c739f1cc79ddab87c291751b703c1155e8407339e0f6ad365bbb0563543b3f1a",
+      "size": 20347904,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les contrats de partenaires signés tard dans la saison durent les saisons négociées ; ceux signés trop courts sont rallongés. Les objectifs d'affluence ne comptent que les places ouvertes et ne demandent jamais de faire le plein à chaque match.",
-      "messageEn": "Partner deals signed late in the season now run for the seasons you negotiated; deals signed too short are extended. Crowd targets count only the seats that are open, and never ask for a full house every match."
+      "messageFr": "Parties en ligne : les invités peuvent prêter des joueurs à leurs clubs satellites et en demander à leur club parent, la recherche de joueurs marche aussi chez eux, et leurs pages se chargent mieux (hôte et invités doivent tous avoir cette version). Les niveaux payés du recrutement et de l'encadrement des jeunes ne retombent plus à 0.",
+      "messageEn": "Online games: guests can loan players to their satellite clubs and ask their parent club for players, player search works for them too, and their pages load better (host and guests all need this version). Youth recruitment and coaching levels you paid for no longer drop back to 0."
     },
     "amicaux": {
       "version": "1.0.23",
