@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T23:57:15Z",
+  "published": "2026-12-21T10:16:33Z",
   "mods": {
     "academy": {
       "version": "1.3.14",
@@ -23,14 +23,14 @@
       "messageEn": "The game itself can sometimes crash player prices in a whole country overnight: the mod now puts them right in the countries you drew. New: every country slowly follows the level of its top division, up or down (can be turned off in the options)."
     },
     "direction": {
-      "version": "1.2.3",
+      "version": "1.2.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.3/HeffemDirection.dll",
-      "sha256": "e5d5c2fdaa48adcf9c7d3cc0a1480e630501153cad7b06bf9b8d7bbc04e2a87a",
-      "size": 20317184,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.4/HeffemDirection.dll",
+      "sha256": "484f5d91481a070e0824c734716664376ebb296cc91937681ad23ae72c0a1042",
+      "size": 20320768,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Hall of Fame : les joueurs apparaissent sous le nom du jeu, surnoms compris, et plus jamais en double. Les clubs dont le président porte un autre titre (président, propriétaire, directeur général) l'affichent. Tournées d'avant-saison : seules les dates acceptées par le jeu sont proposées, et les dates validées partent.",
-      "messageEn": "Hall of Fame: players show under the name the game uses, nicknames included, and no longer appear twice. Clubs whose chairman has another title (president, owner, general manager) now show them. Pre-season tours: only dates the game accepts are offered, and confirmed dates go through."
+      "messageFr": "Les contrats de partenaires signés tard dans la saison durent les saisons négociées ; ceux signés trop courts sont rallongés. Les objectifs d'affluence ne comptent que les places ouvertes et ne demandent jamais de faire le plein à chaque match.",
+      "messageEn": "Partner deals signed late in the season now run for the seasons you negotiated; deals signed too short are extended. Crowd targets count only the seats that are open, and never ask for a full house every match."
     },
     "amicaux": {
       "version": "1.0.23",
