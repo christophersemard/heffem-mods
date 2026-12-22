@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-21T22:09:24Z",
+  "published": "2026-12-22T19:31:39Z",
   "mods": {
     "academy": {
-      "version": "1.3.14",
+      "version": "1.3.15",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.14/HeffemAcademy.dll",
-      "sha256": "d1ba128f604b6bf00ad0b96799ed97f8f207dbb59f136dc3156776502b5ec8ec",
-      "size": 10403840,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.15/HeffemAcademy.dll",
+      "sha256": "c89b86bff15f3138b59ee7248c7acaa39345fb8b2d823b6f1c2250aa9c483604",
+      "size": 10433536,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Noms usuels : un jeune peut maintenant en avoir un, comme Riquelme, choisi parmi les noms du jeu ou au hasard. Les nouveaux jeunes des pays où c'est courant, comme le Brésil, en ont souvent un naturellement. En ligne : l'invité voit maintenant les visages des jeunes (l'hôte et l'invité doivent avoir cette version).",
-      "messageEn": "Common names: kids can now have one, like Riquelme, picked from the game's own names or at random. Newly scouted kids from countries where it is usual, like Brazil, often get one naturally. Online: guests now see the kids' faces (host and guest both need this version)."
+      "messageFr": "Les grosses académies peuvent lancer plus de programmes. Les jeunes arrivés au club reçoivent leurs infos sans attendre. Choix des événements revus : chaque option a un vrai prix. Une nouvelle partie du même club ne reprend plus l'académie d'une autre, et une option dans les Options sépare une partie qui l'a déjà fait. Le mod ne se met plus en pause quand un écran affiche une autre date.",
+      "messageEn": "Bigger youth setups can now run more programmes. Newly arrived kids get their details set without delay. Event choices reworked so every option has a real trade-off. A new save of the same club no longer takes over another save's academy, and a new option in Options splits a save that already did. The mod no longer pauses when a screen shows another date."
     },
     "tirage": {
       "version": "1.0.5",
