@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T01:55:13Z",
+  "published": "2026-12-24T01:56:04Z",
   "mods": {
     "academy": {
       "version": "1.3.16",
@@ -33,14 +33,14 @@
       "messageEn": "Event choices reworked so every option has a real trade-off. Fixes for the Partners page, club value, sponsor renewals and stadium naming. Polish translation completed, Japanese improved. The mod no longer pauses when a screen shows another date."
     },
     "amicaux": {
-      "version": "1.0.23",
+      "version": "1.0.24",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.23/HeffemFriendlies.dll",
-      "sha256": "3804365936dab31583504b626f7b8caa6387295c334ebfdd8aff9fbd715d55b9",
-      "size": 3308032,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.24/HeffemFriendlies.dll",
+      "sha256": "74c16931177f03b1de668c1b765dc243cc0bbc64323cfef4bff01e4044aba151",
+      "size": 3325952,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les matchs de tournée de Front Office sont organisés aux dates que tu valides.",
-      "messageEn": "Pre-season tour matches from Front Office are arranged on the dates you confirm."
+      "messageFr": "Les autres skins FM27 peuvent maintenant habiller le mod, avec un guide pour leurs auteurs dans le téléchargement.",
+      "messageEn": "Other FM27 skins can now restyle the mod, with a guide for skin makers in the download."
     },
     "tactictest": {
       "version": "0.0.8",
