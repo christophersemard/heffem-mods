@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T01:56:30Z",
+  "published": "2026-12-24T01:57:18Z",
   "mods": {
     "academy": {
       "version": "1.3.16",
@@ -23,14 +23,14 @@
       "messageEn": "Other FM27 skins can now restyle the mod, with a guide for skin makers in the download."
     },
     "direction": {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.7/HeffemDirection.dll",
-      "sha256": "6681d8afbe510d5f11db0edc38b162bc6e59cb8d4326c436e95c22b508a30c14",
-      "size": 20459008,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.8/HeffemDirection.dll",
+      "sha256": "b875f3cde4c0a1b273882b5e0a7ab5832660ad11a35f6078129c1eea8ea0a1f8",
+      "size": 20720640,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Choix des événements revus : chaque option a un vrai prix. Corrections de la page Partenaires, de la valeur du club, des renouvellements de partenaires et du naming du stade. Traduction polonaise complétée, japonais amélioré. Le mod ne se met plus en pause quand un écran affiche une autre date.",
-      "messageEn": "Event choices reworked so every option has a real trade-off. Fixes for the Partners page, club value, sponsor renewals and stadium naming. Polish translation completed, Japanese improved. The mod no longer pauses when a screen shows another date."
+      "messageFr": "Satellites : transferts internes avec ton club, licenciement de leur entraîneur, fenêtres de l'effectif, du classement et du calendrier complets. Mini profil des joueurs au survol, avec radar des attributs. Niveau et potentiel en lettres comme l'Académie, postes nommés comme dans le jeu. Corrections des satellites. Les autres skins FM27 peuvent maintenant habiller le mod, avec un guide pour leurs auteurs dans le téléchargement.",
+      "messageEn": "Satellites: internal transfers with your club, sacking their coach, and full squad, table and fixtures windows. Player mini profile on hover, with an attribute radar. Level and potential shown as letters, like the Academy, and positions named as in the game. Fixes for satellites. Other FM27 skins can now restyle the mod, with a guide for skin makers in the download."
     },
     "amicaux": {
       "version": "1.0.24",
