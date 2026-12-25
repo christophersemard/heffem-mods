@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T15:33:10Z",
+  "published": "2026-12-25T15:33:54Z",
   "mods": {
     "academy": {
       "version": "1.3.18",
@@ -51,6 +51,16 @@
       "minLoader": "BepInEx 6 be.793",
       "messageFr": "Corrections.",
       "messageEn": "Fixes."
+    },
+    "career": {
+      "version": "0.1.0",
+      "dll": "HeffemCareer.dll",
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.0/HeffemCareer.dll",
+      "sha256": "d1c5c06ac5e726e7307f10675baacb879efaab9e433b10198fe24a350b6cfc07",
+      "size": 9120768,
+      "minLoader": "BepInEx 6 be.793",
+      "messageFr": "Première bêta. Ta vie de manager autour du jeu : carrière, vestiaire, défis, image et réseau, famille, argent et héritage, nourris par les vraies données de ta partie. Continue ta partie, deviens un vrai entraîneur, pars de rien, ou joue ton propre enfant.",
+      "messageEn": "First beta. Your manager's life around the game: career, dressing room, challenges, image and network, family, money and legacy, fed by your save's real data. Carry on from your save, become a real manager, start from nothing, or play your own child."
     }
   }
 }
