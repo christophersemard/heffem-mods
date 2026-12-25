@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T15:33:54Z",
+  "published": "2026-12-25T17:47:11Z",
   "mods": {
     "academy": {
       "version": "1.3.18",
@@ -23,14 +23,14 @@
       "messageEn": "Fixes."
     },
     "direction": {
-      "version": "1.2.10",
+      "version": "1.2.11",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.10/HeffemDirection.dll",
-      "sha256": "5b73b293166576be7419b9e296a9bb6c48efaa2f7a1611ed2139ee267cae3570",
-      "size": 20846592,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.11/HeffemDirection.dll",
+      "sha256": "88b3770fd9b3d786ba76512cca6be40e187d71c4e5b0f6d4236e99f75847d3b9",
+      "size": 20865024,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Hall of Fame : retire un joueur, et remets-le. Le jeu ne met plus en vente un satellite dont tu as la majorité (Windows). Un stade neuf lancé par la direction du jeu pendant le tien est maintenant annulé.",
-      "messageEn": "Hall of Fame: remove a player, and bring them back. The game no longer puts a satellite you hold a majority of up for sale (Windows). A new stadium launched by the game's board during yours is now cancelled."
+      "messageFr": "Corrections du stade : un projet de stade du jeu annulé ne laisse plus son déménagement prévu sur Mac, et son prêt est soldé aussi sur Mac. Corrigé : les tournées qui programmaient des matchs en trop quand le jeu tardait à les confirmer. Japonais amélioré.",
+      "messageEn": "Stadium fixes: a game stadium project you cancel no longer leaves its planned move behind on Mac, and its bank loan is settled on Mac too. Fixed tours booking extra matches when the game was slow to confirm them. Japanese improved."
     },
     "amicaux": {
       "version": "1.0.25",
