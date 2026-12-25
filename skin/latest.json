@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2026-12-24T01:46:36Z",
- "version": "2.0.24",
- "messageFr": "Sidebar : clic droit sur une entrée = menu des pages de cet écran (sous-groupes compris), pour y aller directement.\nHeader : il prend la couleur de la page dès que FM a fini de la construire, au lieu de revérifier en boucle ; le bandeau du haut des pages ne montre plus celui de FM avant le nôtre. Titre de page et nom du club dans le bandeau suivent la même règle de lisibilité que le sous-titre.\nPages : fondus d'ouverture deux fois plus courts.\nThème clair : classement d'avant-match de nouveau lisible.\nAvertissement en jeu quand FM n'applique pas le skin : skin absent du dossier des skins de FM (relancer l'installateur, Réparer), ou autre skin choisi dans les préférences (bouton Choisir Heffem).\nMods incompatibles signalés : Jonukas Skin Enhanced (Vue d'ensemble des compétitions cassée) et CalmDark (autre skin).\nJournal du skin en anglais, pour lire plus vite les rapports.\nInstallation manuelle : le tuto explique quoi faire si le téléchargement des bibliothèques de Unity par BepInEx échoue.",
- "messageEn": "Sidebar: right-click an entry for a menu of that screen's pages (sub-groups included), to go straight there.\nHeader: it takes the page's colour as soon as FM has built the page, instead of checking over and over; the banner at the top of pages no longer shows FM's own before ours. Page title and club name in the banner follow the same readability rule as the subtitle.\nPages: opening fades twice as short.\nLight theme: pre-match league table readable again.\nIn-game warning when FM doesn't apply the skin: skin missing from FM's skins folder (run the installer again, Repair), or another skin selected in the preferences (Select Heffem button).\nIncompatible mods flagged: Jonukas Skin Enhanced (broken Competition overview) and CalmDark (another skin).\nSkin log in English, to read reports faster.\nManual install: the guide explains what to do if BepInEx fails to download Unity's libraries.",
+ "published": "2026-12-25T16:57:03Z",
+ "version": "2.0.25",
+ "messageFr": "Écran d'accueil : Career & Life sort en bêta, sa ligne mène à sa page (marque Bêta une fois installé).\nRecrutement, nouvelle recherche ciblée : les deux colonnes des Critères principaux se partagent la fenêtre à parts égales ; la colonne de gauche n'est plus écrasée (niveaux chevauchés, textes empilés lettre par lettre dans les langues longues ou en taille Grand).\nFinances : la dette transferts ne compte plus dans la note de santé financière, la dette nette de FM l'inclut déjà (toujours affichée dans la carte Dettes).\nArabe : la barre Féliciter / critiquer selon la note ne recouvre plus le titre du mail Training Review ; la carte Saison de la page club passe en miroir, libellés plus sur les blasons.",
+ "messageEn": "Home screen: Career & Life is out in beta, its line now links to its page (Beta tag once installed).\nRecruitment, new recruitment focus: the two columns of Main Details share the window evenly; the left column no longer gets squeezed (overlapping levels, text stacked letter by letter in long languages or at Large size).\nFinances: transfer debt no longer counted in the financial health score, since FM's net debt already includes it (still shown in the Debts card).\nArabic: the Praise / Criticise by rating bar no longer covers the title in the Training Review message; the Season card on the club page is mirrored, labels no longer sit on the crests.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,35 +24,35 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.0.24",
+   "version": "2.0.25",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.24/heffem-skin-2.0.24-fm27.2.1.zip",
-   "sha256": "047021c8ae4e13075c7c8f77ed77f476f7861a6c4fba0ebf2069d55b7efc2370",
-   "size": 57617834,
-   "messageFr": "Sidebar : clic droit sur une entrée = menu des pages de cet écran (sous-groupes compris), pour y aller directement.\nHeader : il prend la couleur de la page dès que FM a fini de la construire, au lieu de revérifier en boucle ; le bandeau du haut des pages ne montre plus celui de FM avant le nôtre. Titre de page et nom du club dans le bandeau suivent la même règle de lisibilité que le sous-titre.\nPages : fondus d'ouverture deux fois plus courts.\nThème clair : classement d'avant-match de nouveau lisible.\nAvertissement en jeu quand FM n'applique pas le skin : skin absent du dossier des skins de FM (relancer l'installateur, Réparer), ou autre skin choisi dans les préférences (bouton Choisir Heffem).\nMods incompatibles signalés : Jonukas Skin Enhanced (Vue d'ensemble des compétitions cassée) et CalmDark (autre skin).\nJournal du skin en anglais, pour lire plus vite les rapports.\nInstallation manuelle : le tuto explique quoi faire si le téléchargement des bibliothèques de Unity par BepInEx échoue.",
-   "messageEn": "Sidebar: right-click an entry for a menu of that screen's pages (sub-groups included), to go straight there.\nHeader: it takes the page's colour as soon as FM has built the page, instead of checking over and over; the banner at the top of pages no longer shows FM's own before ours. Page title and club name in the banner follow the same readability rule as the subtitle.\nPages: opening fades twice as short.\nLight theme: pre-match league table readable again.\nIn-game warning when FM doesn't apply the skin: skin missing from FM's skins folder (run the installer again, Repair), or another skin selected in the preferences (Select Heffem button).\nIncompatible mods flagged: Jonukas Skin Enhanced (broken Competition overview) and CalmDark (another skin).\nSkin log in English, to read reports faster.\nManual install: the guide explains what to do if BepInEx fails to download Unity's libraries."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.25/heffem-skin-2.0.25-fm27.2.1.zip",
+   "sha256": "9cdafcf3f6d0285ae4e417f252124b98a2f22f8d46e46c34332d2b5a2fa7361f",
+   "size": 57619633,
+   "messageFr": "Écran d'accueil : Career & Life sort en bêta, sa ligne mène à sa page (marque Bêta une fois installé).\nRecrutement, nouvelle recherche ciblée : les deux colonnes des Critères principaux se partagent la fenêtre à parts égales ; la colonne de gauche n'est plus écrasée (niveaux chevauchés, textes empilés lettre par lettre dans les langues longues ou en taille Grand).\nFinances : la dette transferts ne compte plus dans la note de santé financière, la dette nette de FM l'inclut déjà (toujours affichée dans la carte Dettes).\nArabe : la barre Féliciter / critiquer selon la note ne recouvre plus le titre du mail Training Review ; la carte Saison de la page club passe en miroir, libellés plus sur les blasons.",
+   "messageEn": "Home screen: Career & Life is out in beta, its line now links to its page (Beta tag once installed).\nRecruitment, new recruitment focus: the two columns of Main Details share the window evenly; the left column no longer gets squeezed (overlapping levels, text stacked letter by letter in long languages or at Large size).\nFinances: transfer debt no longer counted in the financial health score, since FM's net debt already includes it (still shown in the Debts card).\nArabic: the Praise / Criticise by rating bar no longer covers the title in the Training Review message; the Season card on the club page is mirrored, labels no longer sit on the crests."
   },
   "4d158c976e11a1d51314b1024006cbbc": {
-   "version": "2.0.24",
+   "version": "2.0.25",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.24/heffem-skin-2.0.24-fm27.2.1-gamepass.zip",
-   "sha256": "2c1588d394686eaf2af19d43a0cff0ecef68a94d05cb2479334af65af9a65cd8",
-   "size": 57617833,
-   "messageFr": "Sidebar : clic droit sur une entrée = menu des pages de cet écran (sous-groupes compris), pour y aller directement.\nHeader : il prend la couleur de la page dès que FM a fini de la construire, au lieu de revérifier en boucle ; le bandeau du haut des pages ne montre plus celui de FM avant le nôtre. Titre de page et nom du club dans le bandeau suivent la même règle de lisibilité que le sous-titre.\nPages : fondus d'ouverture deux fois plus courts.\nThème clair : classement d'avant-match de nouveau lisible.\nAvertissement en jeu quand FM n'applique pas le skin : skin absent du dossier des skins de FM (relancer l'installateur, Réparer), ou autre skin choisi dans les préférences (bouton Choisir Heffem).\nMods incompatibles signalés : Jonukas Skin Enhanced (Vue d'ensemble des compétitions cassée) et CalmDark (autre skin).\nJournal du skin en anglais, pour lire plus vite les rapports.\nInstallation manuelle : le tuto explique quoi faire si le téléchargement des bibliothèques de Unity par BepInEx échoue.",
-   "messageEn": "Sidebar: right-click an entry for a menu of that screen's pages (sub-groups included), to go straight there.\nHeader: it takes the page's colour as soon as FM has built the page, instead of checking over and over; the banner at the top of pages no longer shows FM's own before ours. Page title and club name in the banner follow the same readability rule as the subtitle.\nPages: opening fades twice as short.\nLight theme: pre-match league table readable again.\nIn-game warning when FM doesn't apply the skin: skin missing from FM's skins folder (run the installer again, Repair), or another skin selected in the preferences (Select Heffem button).\nIncompatible mods flagged: Jonukas Skin Enhanced (broken Competition overview) and CalmDark (another skin).\nSkin log in English, to read reports faster.\nManual install: the guide explains what to do if BepInEx fails to download Unity's libraries."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.25/heffem-skin-2.0.25-fm27.2.1-gamepass.zip",
+   "sha256": "dd9e53491a3bc64dee2cc21288af2c3024a6e529132c82645f31f37a00a217b6",
+   "size": 57619633,
+   "messageFr": "Écran d'accueil : Career & Life sort en bêta, sa ligne mène à sa page (marque Bêta une fois installé).\nRecrutement, nouvelle recherche ciblée : les deux colonnes des Critères principaux se partagent la fenêtre à parts égales ; la colonne de gauche n'est plus écrasée (niveaux chevauchés, textes empilés lettre par lettre dans les langues longues ou en taille Grand).\nFinances : la dette transferts ne compte plus dans la note de santé financière, la dette nette de FM l'inclut déjà (toujours affichée dans la carte Dettes).\nArabe : la barre Féliciter / critiquer selon la note ne recouvre plus le titre du mail Training Review ; la carte Saison de la page club passe en miroir, libellés plus sur les blasons.",
+   "messageEn": "Home screen: Career & Life is out in beta, its line now links to its page (Beta tag once installed).\nRecruitment, new recruitment focus: the two columns of Main Details share the window evenly; the left column no longer gets squeezed (overlapping levels, text stacked letter by letter in long languages or at Large size).\nFinances: transfer debt no longer counted in the financial health score, since FM's net debt already includes it (still shown in the Debts card).\nArabic: the Praise / Criticise by rating bar no longer covers the title in the Training Review message; the Season card on the club page is mirrored, labels no longer sit on the crests."
   }
  },
  "installer": {
-  "version": "2.0.24",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.24/Heffem-Skin-Setup-2.0.24.exe",
-  "sha256": "f19b496245126b25078c645bcf31626e8fe662cdb17188c5653433045e0d8f55",
-  "size": 92482560
+  "version": "2.0.25",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.25/Heffem-Skin-Setup-2.0.25.exe",
+  "sha256": "31d3e60eda9a1923b4480d72b099a5dabbd3a41b878332ad69768656bb0ee9f3",
+  "size": 92486144
  },
  "mac": {
   "catalog": "ab71845257c4a40cc41e129be10dc8bc",
-  "version": "2.0.24",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.24/Heffem-Skin-Mac-2.0.24.zip",
-  "sha256": "3ef1da1ec9ccb63133bf8ca12b33a29cc8c7fb0f04c85840930bb5a59bcdf2b2",
-  "size": 89789958
+  "version": "2.0.25",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.0.25/Heffem-Skin-Mac-2.0.25.zip",
+  "sha256": "09a938b0ebb07f5033ab53e05c5ef91703eb0b83906b6d38d577a14c44fad64c",
+  "size": 89791752
  }
 }
