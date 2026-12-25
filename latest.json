@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T15:32:27Z",
+  "published": "2026-12-25T15:33:10Z",
   "mods": {
     "academy": {
       "version": "1.3.18",
@@ -23,14 +23,14 @@
       "messageEn": "Fixes."
     },
     "direction": {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.9/HeffemDirection.dll",
-      "sha256": "43b1342393860fb45708890cf6b647567b914a48ae6be57d46fda684c54e2694",
-      "size": 20815872,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.10/HeffemDirection.dll",
+      "sha256": "5b73b293166576be7419b9e296a9bb6c48efaa2f7a1611ed2139ee267cae3570",
+      "size": 20846592,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Actionnaire majoritaire : ta direction ne bloque plus tes transferts et ne vend plus dans ton dos. La direction du jeu ne lance plus de projet de stade pendant tes travaux. Sponsors annoncés par le mail du jeu. Corrections des transferts internes et des surnoms du Hall of Fame. Certaines fonctions sont pour l'instant Windows/Steam seulement. Joueurs Game Pass et Mac : envoyez un rapport depuis cette version (Options → Aide), il me dit ce qu'il faut pour les étendre.",
-      "messageEn": "Majority owner: your board no longer blocks your transfers or sells players behind your back. The game's board no longer launches stadium projects during your works. Sponsor deals announced by the game's own mail. Fixes for internal transfers and Hall of Fame nicknames. Some features are Windows/Steam only for now. Game Pass and Mac players: please send a report from this version (Options → Help), it tells me what's needed to bring them over."
+      "messageFr": "Hall of Fame : retire un joueur, et remets-le. Le jeu ne met plus en vente un satellite dont tu as la majorité (Windows). Un stade neuf lancé par la direction du jeu pendant le tien est maintenant annulé.",
+      "messageEn": "Hall of Fame: remove a player, and bring them back. The game no longer puts a satellite you hold a majority of up for sale (Windows). A new stadium launched by the game's board during yours is now cancelled."
     },
     "amicaux": {
       "version": "1.0.25",
