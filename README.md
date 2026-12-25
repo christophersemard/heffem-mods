@@ -27,7 +27,7 @@ Latest packages of each mod. These links never change: share them as they are. /
 <!-- /downloads:amicaux -->
 
 <!-- downloads:career -->
-**Heffem Career & Life** (0.1.2): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/career-latest/Heffem-Career-and-Life-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/career-latest/Heffem-Career-and-Life-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/career-latest/Heffem-Career-and-Life-Mac.zip)
+**Heffem Career & Life** (0.1.3): [Windows (installer)](https://github.com/christophersemard/heffem-mods/releases/download/career-latest/Heffem-Career-and-Life-Windows.zip) · [Windows (manual install)](https://github.com/christophersemard/heffem-mods/releases/download/career-latest/Heffem-Career-and-Life-Windows-manual.zip) · [Mac (Apple Silicon)](https://github.com/christophersemard/heffem-mods/releases/download/career-latest/Heffem-Career-and-Life-Mac.zip)
 <!-- /downloads:career -->
 <!-- /downloads-section -->
 
