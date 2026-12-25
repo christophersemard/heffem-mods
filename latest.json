@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T12:59:07Z",
+  "published": "2026-12-25T13:00:15Z",
   "mods": {
     "academy": {
       "version": "1.3.17",
@@ -43,14 +43,14 @@
       "messageEn": "Fixes."
     },
     "tactictest": {
-      "version": "0.0.9",
+      "version": "0.0.10",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.9/HeffemTacticTest.dll",
-      "sha256": "1cccff86880c5028ff80de86a7673a2c14fe0af804ac778532719a383eac3c53",
-      "size": 2753024,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.10/HeffemTacticTest.dll",
+      "sha256": "81ae5c754a5bb9c64d6497241288f3196b96ca37a13a63fbc2cc1fb34d574fdc",
+      "size": 2787328,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les autres skins FM27 peuvent maintenant habiller le mod, avec un guide pour leurs auteurs dans le téléchargement.",
-      "messageEn": "Other FM27 skins can now restyle the mod, with a guide for skin makers in the download."
+      "messageFr": "Corrections.",
+      "messageEn": "Fixes."
     }
   }
 }
