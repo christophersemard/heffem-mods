@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-25T13:00:15Z",
+  "published": "2026-12-25T15:32:27Z",
   "mods": {
     "academy": {
-      "version": "1.3.17",
+      "version": "1.3.18",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.17/HeffemAcademy.dll",
-      "sha256": "a3c6563266afe20c3335fed34336dc743c90977dd479970f389466e663f62bc2",
-      "size": 10501120,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.18/HeffemAcademy.dll",
+      "sha256": "5c8643f2318908c13cda44b2a1a55cf51fe1fcbd0aecf9bb3767cb620f574d42",
+      "size": 10513408,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrections.",
-      "messageEn": "Fixes."
+      "messageFr": "Nouveau : choisis qui apparaît sur le mur des anciens. Fonctionne avec mon nouveau mod Career & Life : les enfants de ton manager peuvent passer par ton académie.",
+      "messageEn": "New: choose who the alumni wall shows. Works with my new mod Career & Life: your manager's children can come through your academy."
     },
     "tirage": {
       "version": "1.0.7",
