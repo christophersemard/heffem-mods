@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T19:20:39Z",
+  "published": "2026-12-25T19:42:18Z",
   "mods": {
     "academy": {
       "version": "1.3.18",
@@ -53,14 +53,14 @@
       "messageEn": "Fixes."
     },
     "career": {
-      "version": "0.1.1",
+      "version": "0.1.2",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.1/HeffemCareer.dll",
-      "sha256": "05f6b7030e8c9f8f988a2f17352d02a1813b526a352a4716b0e87e83a3769c8c",
-      "size": 11290112,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.2/HeffemCareer.dll",
+      "sha256": "f30c5f0c768c24919600373741c50e9a1f65fd82ecd33fcce01ae8744ec256f3",
+      "size": 11306496,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parle de la fin de carrière avec tes joueurs de 30 ans et plus (Windows pour l'instant). Renomme tes proches, et un enfant renommé dans l'Académie garde ce nom dans ton arbre. Dis de quel coach ou ancien joueur tu es l'enfant. Mac : ton passé, ton championnat et ta place sont maintenant lus. Un trait ne s'estompe plus le jour où tu le gagnes. Maintenant en italien et en russe, merci à ZeXoGod et rengolf.",
-      "messageEn": "Talk about the end of their career with your players aged 30 and over (Windows for now). Rename your loved ones, and a child renamed in the Academy keeps that name in your family tree. Say which coach or former player you are the child of. Mac: your past, league and position are now read. Traits no longer fade the day you earn them. Now in Italian and Russian, thanks to ZeXoGod and rengolf."
+      "messageFr": "Les enfants que le jeu te donne déjà, y compris ceux de FMLife, peuvent rejoindre ta famille : regarde dans Vie privée. Si le jeu connaît ton père, il est proposé dans La relève. Le menu du mod dans la barre du jeu s'appelle maintenant Life. Mac : les joueurs aussi entraîneurs sont bien lus.",
+      "messageEn": "Children the game already gives you, including those from FMLife, can join your family: look in Private life. If the game knows your father, he is suggested in The next generation. The mod's menu in the game bar is now called Life. Mac: players who are also coaches are read properly."
     }
   }
 }
