@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-24T01:57:18Z",
+  "published": "2026-12-25T12:55:42Z",
   "mods": {
     "academy": {
-      "version": "1.3.16",
+      "version": "1.3.17",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.16/HeffemAcademy.dll",
-      "sha256": "d94a4f1300a5e1c90cc8d5be36177a9349a7d209c5bdf502c73f435c6ff82321",
-      "size": 10462720,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.17/HeffemAcademy.dll",
+      "sha256": "a3c6563266afe20c3335fed34336dc743c90977dd479970f389466e663f62bc2",
+      "size": 10501120,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le profil des joueurs est suivi saison après saison. La frise des jeunes suit les vraies promotions du club. Corrections de la carte. Les autres skins FM27 peuvent maintenant habiller le mod, avec un guide pour leurs auteurs dans le téléchargement.",
-      "messageEn": "Player profiles are now tracked season by season. The youth timeline follows the club's real promotions. Map fixes. Other FM27 skins can now restyle the mod, with a guide for skin makers in the download."
+      "messageFr": "Corrections.",
+      "messageEn": "Fixes."
     },
     "tirage": {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.6/HeffemTirage.dll",
-      "sha256": "69e4bd15a03134bfa0181551164c7bcb67e0869df61856366d2e01703695370f",
-      "size": 2994688,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.7/HeffemTirage.dll",
+      "sha256": "4d72fb93025b3138326a05ceabf10bb8c677daad0dc29229afcb5b43a88e1069",
+      "size": 3025408,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les autres skins FM27 peuvent maintenant habiller le mod, avec un guide pour leurs auteurs dans le téléchargement.",
-      "messageEn": "Other FM27 skins can now restyle the mod, with a guide for skin makers in the download."
+      "messageFr": "Corrections.",
+      "messageEn": "Fixes."
     },
     "direction": {
       "version": "1.2.8",
