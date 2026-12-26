@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T03:01:16Z",
+  "published": "2026-12-26T03:02:19Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -13,14 +13,14 @@
       "messageEn": "Athletic Club: youngsters born in the Basque Country and players from the French Basque Country can now join, and scouting abroad is open again for the youngest. A partner academy that presents nobody no longer costs you anything."
     },
     "tirage": {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.7/HeffemTirage.dll",
-      "sha256": "4d72fb93025b3138326a05ceabf10bb8c677daad0dc29229afcb5b43a88e1069",
-      "size": 3025408,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.8/HeffemTirage.dll",
+      "sha256": "64d108c1695bf5757bcc787c76cdc59b451fe8016767bdfb3985a0bfec9fcaf6",
+      "size": 3037696,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrections.",
-      "messageEn": "Fixes."
+      "messageFr": "Nouveau : ouvre la page d'un pays tiré dans le jeu, directement depuis le mod.",
+      "messageEn": "New: open a drawn country's page in the game, straight from the mod."
     },
     "direction": {
       "version": "1.2.12",
