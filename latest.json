@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T20:08:05Z",
+  "published": "2026-12-26T20:08:38Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -53,14 +53,14 @@
       "messageEn": "Fixes."
     },
     "career": {
-      "version": "0.1.7",
+      "version": "0.1.8",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.7/HeffemCareer.dll",
-      "sha256": "3605fa85d150ac25b24ec7af0d1a2a002cb081e1f4626c9d8b2ca3877953c20b",
-      "size": 19561472,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.8/HeffemCareer.dll",
+      "sha256": "5f98d7cc0ae804b064626fccefb3ec5bd005ecc629b240659dee0617e4b4475d",
+      "size": 19570176,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Maintenant en japonais, grâce à mo_dame. Corrigé : les mises à jour automatiques qui se téléchargeaient sans jamais s'installer. Corrigé : un conjoint bavard n'aimait aucune réponse.",
-      "messageEn": "Now in Japanese, thanks to mo_dame. Fixed: automatic updates that downloaded but never installed. Fixed: a talkative partner no longer dislikes every answer."
+      "messageFr": "Trouve un club par son nom court ou complet, dès deux lettres (OM, Marseille). Corrigé : les pièces en travaux se terminent le jour affiché. Corrigé : louer, vendre ou perdre ta maison te fait vraiment déménager. L'attente d'un enfant dit combien de temps ça peut prendre. Entrée ferme maintenant la fenêtre de mise à jour.",
+      "messageEn": "Find a club by its short or full name, from two letters (OM, Marseille). Fixed: rooms now finish on the day shown. Fixed: renting out, selling or losing your home now really makes you move. Trying for a child now says how long it can take. Enter now closes the update window."
     }
   }
 }
