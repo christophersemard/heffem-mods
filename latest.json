@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T11:08:40Z",
+  "published": "2026-12-26T12:48:23Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -23,14 +23,14 @@
       "messageEn": "New: open a drawn country's page in the game, straight from the mod."
     },
     "direction": {
-      "version": "1.2.13",
+      "version": "1.2.14",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.13/HeffemDirection.dll",
-      "sha256": "dcedce9e09b529d78f646a18ec29e6f34b934e3df103ef73ba5626027b618fdd",
-      "size": 20890624,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.14/HeffemDirection.dll",
+      "sha256": "4bee52748e707e3d20fe4e2c50708ad6d13812be229cef699171dd1d0e9b99d9",
+      "size": 20892160,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les salaires suivent maintenant le format du jeu : par semaine, par mois ou par an. Corrigé : ton épargne personnelle quand tu n'as pas de club, et les rappels épinglés dans tes messages. Chinois relu par 语江, avec l'aide de NotJasper.",
-      "messageEn": "Wages now follow the game's format: per week, per month or per year. Fixed: your personal savings when you have no club, and pinned reminders in your messages. Chinese reviewed by 语江, with NotJasper's help."
+      "messageFr": "Les prêts aux clubs satellites durent maintenant jusqu'à la fin de la saison de leur championnat. Corrigé : la page Rivalités pouvait clignoter sans arrêt.",
+      "messageEn": "Loans to your satellite clubs now last until the end of their league's season. Fixed: the Rivalries page could keep flashing."
     },
     "amicaux": {
       "version": "1.0.25",
