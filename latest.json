@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-25T23:21:35Z",
+  "published": "2026-12-26T02:58:44Z",
   "mods": {
     "academy": {
       "version": "1.3.18",
@@ -53,14 +53,14 @@
       "messageEn": "Fixes."
     },
     "career": {
-      "version": "0.1.3",
+      "version": "0.1.4",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.3/HeffemCareer.dll",
-      "sha256": "cc33e49bcfc162d8d35ea92591ab8e6fd984200fdf7a33e1ed5aa5f2c27a6ba6",
-      "size": 15554048,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.4/HeffemCareer.dll",
+      "sha256": "529e12ea874d8b558ae365995c181da8ca7360341907fb13dcc920896731bd7c",
+      "size": 16560128,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Maintenant en espagnol, allemand, portugais du Brésil, polonais et turc, ce dernier avec l'aide de hdcode. Ton père ou ta mère se retrouve même à la retraite, tant qu'un club s'en souvient, et ses clubs se remplissent tout seuls. Ton club actuel peut faire partie de ton passé, et tu choisis le montant de ton héritage. Les lettres ne sont plus coupées quand tu écris.",
-      "messageEn": "Now in Spanish, German, Brazilian Portuguese, Polish and Turkish, the last one with hdcode's help. Your father or mother can be found even when retired, as long as a club still remembers them, and their clubs fill in by themselves. Your current club can be part of your past, and you choose how much money you inherited. Letters are no longer cut off when you type."
+      "messageFr": "Maintenant en chinois simplifié, merci à 喜羊羊, avec l'aide de NotJasper. Une équipe réserve peut faire partie de ton passé. Ton conjoint participe maintenant aux frais de la maison. Après une rencontre, la carte dit quand arrive le prochain message. Corrigé : des histoires et des rencontres qui pouvaient rester bloquées, les choix d'héritage, et quelques textes mélangés dans les autres langues.",
+      "messageEn": "Now in Simplified Chinese, thanks to 喜羊羊, with NotJasper's help. A reserve team can be part of your past. Your partner now chips in on the household costs. When you've met someone, the card says when the next message is due. Fixed: stories and meetings that could stay stuck forever, inheritance choices, and a few texts mixed up in other languages."
     }
   }
 }
