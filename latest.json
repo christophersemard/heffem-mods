@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T03:02:19Z",
+  "published": "2026-12-26T11:07:34Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -53,14 +53,14 @@
       "messageEn": "Fixes."
     },
     "career": {
-      "version": "0.1.4",
+      "version": "0.1.5",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.4/HeffemCareer.dll",
-      "sha256": "529e12ea874d8b558ae365995c181da8ca7360341907fb13dcc920896731bd7c",
-      "size": 16560128,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.5/HeffemCareer.dll",
+      "sha256": "8d06f9f3151e51857a600535657c2c8248b26fb525db6cf191d670c2d6d902d4",
+      "size": 18291712,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Maintenant en chinois simplifié, merci à 喜羊羊, avec l'aide de NotJasper. Une équipe réserve peut faire partie de ton passé. Ton conjoint participe maintenant aux frais de la maison. Après une rencontre, la carte dit quand arrive le prochain message. Corrigé : des histoires et des rencontres qui pouvaient rester bloquées, les choix d'héritage, et quelques textes mélangés dans les autres langues.",
-      "messageEn": "Now in Simplified Chinese, thanks to 喜羊羊, with NotJasper's help. A reserve team can be part of your past. Your partner now chips in on the household costs. When you've met someone, the card says when the next message is due. Fixed: stories and meetings that could stay stuck forever, inheritance choices, and a few texts mixed up in other languages."
+      "messageFr": "Nouveau : Ta parole, chaque promesse faite à un joueur est suivie et on s'en souvient. Nouveau : Le carnet, tes premières fois sur un banc. Nouveau : Ton siège, pour voir si ton poste est vraiment solide. Nouveau : Le retour, affronter un club où tu as entraîné ou joué. Nouveau : ton enfant dans ton équipe, ou qui apprend le métier sur ton banc. Un vrai coach repris garde sa carrière, ses amis, ses rivaux, ses clubs, sa langue et ses économies. Maintenant en arabe, merci à A.Salah91. Ton mois dit maintenant pourquoi tu as plus ou moins de créneaux. Les salaires suivent maintenant le format du jeu : par semaine, par mois ou par an. Tu peux recommencer ton histoire depuis les options. Corrigé : la vie d'une autre sauvegarde qui s'affichait, ta place finale au championnat, les enfants de l'Académie qui disparaissaient, les trophées d'avant le mod.",
+      "messageEn": "New: Your word, every promise to a player is followed and remembered. New: The notebook, your first times as a manager. New: Your seat, how safe your job really is. New: The return, facing a club you managed or played for. New: your child in your team, and learning the job on your bench. A real manager you take over keeps their career, friends, rivals, clubs, language and savings. Now in Arabic, thanks to A.Salah91. Your month now says why you have more or fewer time slots. Wages now follow the game's format: per week, per month or per year. You can restart your story from the options. Fixed: another save's life showing up, your final league position, children from the Academy going missing, trophies from before the mod."
     }
   }
 }
