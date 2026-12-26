@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T11:07:34Z",
+  "published": "2026-12-26T11:08:40Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -23,14 +23,14 @@
       "messageEn": "New: open a drawn country's page in the game, straight from the mod."
     },
     "direction": {
-      "version": "1.2.12",
+      "version": "1.2.13",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.12/HeffemDirection.dll",
-      "sha256": "9d1e23873e7d193e26e02cecf30d18f0b08b0801f0b17b7c9e4353369aa09b71",
-      "size": 20889088,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.2.13/HeffemDirection.dll",
+      "sha256": "dcedce9e09b529d78f646a18ec29e6f34b934e3df103ef73ba5626027b618fdd",
+      "size": 20890624,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les promesses du président sont maintenant à la portée de ton club. Mac et Game Pass : la direction du jeu ne devrait plus lancer de travaux, vendre le club ou bloquer tes transferts dans ton dos. Si quelque chose te paraît bizarre, envoie un rapport. Corrigé : l'argent hérité dans Career & Life est bien compté.",
-      "messageEn": "The president's promises now match what your club can afford. Mac and Game Pass: the game's board should no longer launch stadium works, sell the club or block your transfers behind your back. If anything looks odd there, please send a report. Fixed: money inherited in Career & Life is counted properly."
+      "messageFr": "Les salaires suivent maintenant le format du jeu : par semaine, par mois ou par an. Corrigé : ton épargne personnelle quand tu n'as pas de club, et les rappels épinglés dans tes messages. Chinois relu par 语江, avec l'aide de NotJasper.",
+      "messageEn": "Wages now follow the game's format: per week, per month or per year. Fixed: your personal savings when you have no club, and pinned reminders in your messages. Chinese reviewed by 语江, with NotJasper's help."
     },
     "amicaux": {
       "version": "1.0.25",
