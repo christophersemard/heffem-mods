@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T12:48:23Z",
+  "published": "2026-12-26T12:49:47Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -53,14 +53,14 @@
       "messageEn": "Fixes."
     },
     "career": {
-      "version": "0.1.5",
+      "version": "0.1.6",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.5/HeffemCareer.dll",
-      "sha256": "8d06f9f3151e51857a600535657c2c8248b26fb525db6cf191d670c2d6d902d4",
-      "size": 18291712,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.1.6/HeffemCareer.dll",
+      "sha256": "da1b0aa663b45901960e27b1d8f8343017cca9e06cddad3cd8bf83ff1458e825",
+      "size": 18417664,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : Ta parole, chaque promesse faite à un joueur est suivie et on s'en souvient. Nouveau : Le carnet, tes premières fois sur un banc. Nouveau : Ton siège, pour voir si ton poste est vraiment solide. Nouveau : Le retour, affronter un club où tu as entraîné ou joué. Nouveau : ton enfant dans ton équipe, ou qui apprend le métier sur ton banc. Un vrai coach repris garde sa carrière, ses amis, ses rivaux, ses clubs, sa langue et ses économies. Maintenant en arabe, merci à A.Salah91. Ton mois dit maintenant pourquoi tu as plus ou moins de créneaux. Les salaires suivent maintenant le format du jeu : par semaine, par mois ou par an. Tu peux recommencer ton histoire depuis les options. Corrigé : la vie d'une autre sauvegarde qui s'affichait, ta place finale au championnat, les enfants de l'Académie qui disparaissaient, les trophées d'avant le mod.",
-      "messageEn": "New: Your word, every promise to a player is followed and remembered. New: The notebook, your first times as a manager. New: Your seat, how safe your job really is. New: The return, facing a club you managed or played for. New: your child in your team, and learning the job on your bench. A real manager you take over keeps their career, friends, rivals, clubs, language and savings. Now in Arabic, thanks to A.Salah91. Your month now says why you have more or fewer time slots. Wages now follow the game's format: per week, per month or per year. You can restart your story from the options. Fixed: another save's life showing up, your final league position, children from the Academy going missing, trophies from before the mod."
+      "messageFr": "Nouveau : la carrière de joueur de ton enfant le suit sur le banc. Nouveau : prends ton propre enfant comme disciple. Nouveau : vois si ton enfant veut rejoindre un staff après sa carrière, et prends sa place une fois qu'il y est. Nouveau : joueur d'un seul club, héros à la maison et traître chez le rival.",
+      "messageEn": "New: your child's playing career now follows them into the dugout. New: take your own child on as a protégé. New: see whether your child wants a staff job after playing, and take over from them once they have one. New: one-club players, a hero's welcome at home and a traitor at the rival."
     }
   }
 }
