@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-26T20:08:38Z",
+  "published": "2026-12-26T20:20:08Z",
   "mods": {
     "academy": {
       "version": "1.3.19",
@@ -33,14 +33,14 @@
       "messageEn": "Targets and bonuses now come only from your four major partners. The city council no longer asks for a project you can't launch. Find a club by its short or full name, from two letters. Enter now closes the update window."
     },
     "amicaux": {
-      "version": "1.0.25",
+      "version": "1.0.26",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.25/HeffemFriendlies.dll",
-      "sha256": "9b5655328bdeb96ad4098b39c56510375481ddb9013326eefc4ea480b72cd2d6",
-      "size": 3360768,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.26/HeffemFriendlies.dll",
+      "sha256": "fcf81e44238131771a0ddc276739e817fe7432e0783056595d7e86cc871c65ea",
+      "size": 3393536,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrections.",
-      "messageEn": "Fixes."
+      "messageFr": "Les offres d'amicaux des clubs ne visent plus que les dates acceptées par le jeu, parties en ligne comprises. Corrections pour les parties en ligne.",
+      "messageEn": "Club friendly offers now only use dates the game allows, online games included. Fixes for online games."
     },
     "tactictest": {
       "version": "0.0.10",
