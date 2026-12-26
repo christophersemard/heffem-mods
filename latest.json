@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-26T02:59:52Z",
+  "published": "2026-12-26T03:01:16Z",
   "mods": {
     "academy": {
-      "version": "1.3.18",
+      "version": "1.3.19",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.18/HeffemAcademy.dll",
-      "sha256": "5c8643f2318908c13cda44b2a1a55cf51fe1fcbd0aecf9bb3767cb620f574d42",
-      "size": 10513408,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.19/HeffemAcademy.dll",
+      "sha256": "2486972b256d38ad81483a3bdd322e2de5171aa5558497127c8b06eaef5bdae9",
+      "size": 10536960,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : choisis qui apparaît sur le mur des anciens. Fonctionne avec mon nouveau mod Career & Life : les enfants de ton manager peuvent passer par ton académie.",
-      "messageEn": "New: choose who the alumni wall shows. Works with my new mod Career & Life: your manager's children can come through your academy."
+      "messageFr": "Athletic Club : les jeunes nés au Pays basque et ceux du Pays basque français peuvent maintenant venir, et la recherche à l'étranger est rouverte pour les plus petits. Une académie partenaire qui ne présente personne ne te coûte plus rien.",
+      "messageEn": "Athletic Club: youngsters born in the Basque Country and players from the French Basque Country can now join, and scouting abroad is open again for the youngest. A partner academy that presents nobody no longer costs you anything."
     },
     "tirage": {
       "version": "1.0.7",
