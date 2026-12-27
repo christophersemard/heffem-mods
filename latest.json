@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-27T20:49:24Z",
+  "published": "2026-12-27T20:52:29Z",
   "mods": {
     "academy": {
-      "version": "1.3.20",
+      "version": "1.4.0",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.20/HeffemAcademy.dll",
-      "sha256": "6452f359e98532b11793d00da836d256cd8bdcaf9c359189e115e5aff47ff526",
-      "size": 10553856,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.0/HeffemAcademy.dll",
+      "sha256": "14aec4ebc7ccee6c93700275bd4ad679d17be3ae9dce67943bfca5f1b000ca82",
+      "size": 11267584,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "En ligne : les invités ne revoient plus la cérémonie des promus, le bilan de saison et les anciens messages à chaque retour dans la partie. L'enfant d'un coach reste à son académie quand son parent passe du football masculin au féminin, ou l'inverse. Une promotion qui pouvait rester bloquée après le chargement d'une autre partie est corrigée. Traductions corrigées.",
-      "messageEn": "Online: guests no longer get the youth intake ceremony, the season review and old messages again every time they rejoin. A coach's child now stays at their academy when their parent moves between men's and women's football. Fixed an intake that could stay stuck after loading another save. Translation fixes."
+      "messageFr": "Nouveau : les académies partenaires grandissent sur quatre niveaux, avec une page Mes académies. Les championnats de jeunes se jouent en poules de 12 avec de vrais clubs, classement, buteurs, et des tournois joués match par match. Nouvelle page Relève, comptes du centre et frise de vie de chaque enfant. Les enfants se font des amis (et parfois un rival), apprennent la langue du pays et peuvent obtenir sa nationalité ; les binationaux choisissent leur sélection. En option : des négociations plus poussées pour signer un enfant, en rendez-vous avec sa famille où tu choisis tes arguments pour la convaincre, garder tes pépites face aux grands clubs, et un conseil de fin de saison. Ton responsable des jeunes peut maintenant décider à ta place. Corrections.",
+      "messageEn": "New: partner academies grow over four levels, with a My academies page. Youth leagues are played in groups of 12 with real clubs, standings, top scorers, and tournaments played match by match. New Succession page, accounts for your centre and a life timeline for each kid. Kids make friends (and the odd rival), learn your country's language and can gain its nationality; dual nationals choose their national team. In the options: deeper signing talks, where you sit down with the family and pick your arguments to win them over, keep your gems away from big clubs, and an end-of-season board. Your head of youth can now decide for you. Fixes."
     },
     "tirage": {
-      "version": "1.0.8",
+      "version": "1.0.9",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.8/HeffemTirage.dll",
-      "sha256": "64d108c1695bf5757bcc787c76cdc59b451fe8016767bdfb3985a0bfec9fcaf6",
-      "size": 3037696,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.9/HeffemTirage.dll",
+      "sha256": "a097e17d93bb8faa962fea124de9204a7c6f4a85407fc7d55462f8c709c7a64d",
+      "size": 3055104,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : ouvre la page d'un pays tiré dans le jeu, directement depuis le mod.",
-      "messageEn": "New: open a drawn country's page in the game, straight from the mod."
+      "messageFr": "En ligne : les joueurs sur Mac peuvent maintenant suivre le tirage de l'hôte. Corrections.",
+      "messageEn": "Online: players on Mac can now follow the host's draw. Fixes."
     },
     "direction": {
       "version": "1.3.0",
