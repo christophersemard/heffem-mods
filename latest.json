@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-26T20:20:08Z",
+  "published": "2026-12-27T01:17:22Z",
   "mods": {
     "academy": {
-      "version": "1.3.19",
+      "version": "1.3.20",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.19/HeffemAcademy.dll",
-      "sha256": "2486972b256d38ad81483a3bdd322e2de5171aa5558497127c8b06eaef5bdae9",
-      "size": 10536960,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.3.20/HeffemAcademy.dll",
+      "sha256": "6452f359e98532b11793d00da836d256cd8bdcaf9c359189e115e5aff47ff526",
+      "size": 10553856,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Athletic Club : les jeunes nés au Pays basque et ceux du Pays basque français peuvent maintenant venir, et la recherche à l'étranger est rouverte pour les plus petits. Une académie partenaire qui ne présente personne ne te coûte plus rien.",
-      "messageEn": "Athletic Club: youngsters born in the Basque Country and players from the French Basque Country can now join, and scouting abroad is open again for the youngest. A partner academy that presents nobody no longer costs you anything."
+      "messageFr": "En ligne : les invités ne revoient plus la cérémonie des promus, le bilan de saison et les anciens messages à chaque retour dans la partie. L'enfant d'un coach reste à son académie quand son parent passe du football masculin au féminin, ou l'inverse. Une promotion qui pouvait rester bloquée après le chargement d'une autre partie est corrigée. Traductions corrigées.",
+      "messageEn": "Online: guests no longer get the youth intake ceremony, the season review and old messages again every time they rejoin. A coach's child now stays at their academy when their parent moves between men's and women's football. Fixed an intake that could stay stuck after loading another save. Translation fixes."
     },
     "tirage": {
       "version": "1.0.8",
