@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T12:43:52Z",
+  "published": "2026-12-28T12:44:40Z",
   "mods": {
     "academy": {
       "version": "1.4.2",
@@ -43,14 +43,14 @@
       "messageEn": "Friendlies whose window is too short no longer wait forever. The Heffem menu fits on smaller screens. Fixes."
     },
     "tactictest": {
-      "version": "0.0.11",
+      "version": "0.0.12",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.11/HeffemTacticTest.dll",
-      "sha256": "832c6404c7b15f0c84f3fde64cd0e9f135f8cf437c2a664a276a215711d41a64",
-      "size": 2860032,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.12/HeffemTacticTest.dll",
+      "sha256": "43edec04ba4a6fe3a706676f7bdda62e2b6252ba0f18e1178c4f1d301bc7990d",
+      "size": 2860544,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Jeu plus fluide. Corrections.",
-      "messageEn": "Smoother game. Fixes."
+      "messageFr": "Le menu Heffem tient sur les petits écrans. Corrections.",
+      "messageEn": "The Heffem menu fits on smaller screens. Fixes."
     },
     "career": {
       "version": "0.2.1",
