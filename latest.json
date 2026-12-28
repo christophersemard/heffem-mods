@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T20:22:02Z",
+  "published": "2026-12-28T20:22:51Z",
   "mods": {
     "academy": {
       "version": "1.4.4",
@@ -43,14 +43,14 @@
       "messageEn": "Friendlies whose window is too short no longer wait forever. The Heffem menu fits on smaller screens. Fixes."
     },
     "tactictest": {
-      "version": "0.0.12",
+      "version": "0.0.13",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.12/HeffemTacticTest.dll",
-      "sha256": "43edec04ba4a6fe3a706676f7bdda62e2b6252ba0f18e1178c4f1d301bc7990d",
-      "size": 2860544,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.13/HeffemTacticTest.dll",
+      "sha256": "1d3e90c32156062b9bf34b831a1bffb71a334ed5d0ba634a527ee0e1fd7c3152",
+      "size": 2861056,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le menu Heffem tient sur les petits écrans. Corrections.",
-      "messageEn": "The Heffem menu fits on smaller screens. Fixes."
+      "messageFr": "Jeu plus fluide dans les langues où la date est écrite en toutes lettres (chinois, allemand...).",
+      "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
     },
     "career": {
       "version": "0.2.3",
