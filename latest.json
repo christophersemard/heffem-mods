@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T12:43:20Z",
+  "published": "2026-12-28T12:43:52Z",
   "mods": {
     "academy": {
       "version": "1.4.2",
@@ -33,14 +33,14 @@
       "messageEn": "Greek translation completed. Tour screen redesigned. Tours whose window is too short no longer wait forever. League-position promise: the media prediction from pre-season is used when needed. Better link with Career & Life (clubs you own after leaving). Fixes."
     },
     "amicaux": {
-      "version": "1.0.27",
+      "version": "1.0.28",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.27/HeffemFriendlies.dll",
-      "sha256": "be27d18c3f0a4ee81573ec7c9cd7c2c14ca2b8852240f5029f2aeeec0fe64a7d",
-      "size": 3437568,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.28/HeffemFriendlies.dll",
+      "sha256": "a4346ac17260161b518e86d20fe8354a060cc4ac2975bd1ab931bba7e3faa494",
+      "size": 3438592,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Jeu plus fluide. Corrections.",
-      "messageEn": "Smoother game. Fixes."
+      "messageFr": "Les amicaux dont la fenêtre est trop courte n'attendent plus sans fin. Le menu Heffem tient sur les petits écrans. Corrections.",
+      "messageEn": "Friendlies whose window is too short no longer wait forever. The Heffem menu fits on smaller screens. Fixes."
     },
     "tactictest": {
       "version": "0.0.11",
