@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T12:41:51Z",
+  "published": "2026-12-28T12:43:20Z",
   "mods": {
     "academy": {
       "version": "1.4.2",
@@ -23,14 +23,14 @@
       "messageEn": "The Heffem menu fits on smaller screens. Fixes."
     },
     "direction": {
-      "version": "1.3.1",
+      "version": "1.3.2",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.1/HeffemDirection.dll",
-      "sha256": "e7199cd4d7093e6a35ea71ba72a1fd75dd369aa919dc088199d3882a33eb9da7",
-      "size": 22753792,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.2/HeffemDirection.dll",
+      "sha256": "72f3fc0c877cfc21c6f9bfd4cd744bf6f43062a0f6d8c1fd28199b7ab241b726",
+      "size": 23439360,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les clubs et satellites dont tu as la majorité ne sont plus mis en vente par leur direction. Page Groupe plus rapide. Les budgets des jeunes des satellites restent au niveau que tu paies. Les entraîneurs bien trop grands pour un satellite sont grisés. Nouveau : traduction grecque (partielle). Corrections.",
-      "messageEn": "Clubs and satellites you own a majority of are no longer put up for sale by their board. Faster Group page. Satellite youth budgets stay at the level you pay for. Coaches far too big for a satellite are greyed out. New: Greek translation (partial). Fixes."
+      "messageFr": "Traduction grecque complétée. Écran des tournées refait. Les tournées dont la fenêtre est trop courte n'attendent plus sans fin. Promesse de classement : le pronostic des médias de l'avant-saison est repris au besoin. Meilleur lien avec Career & Life (clubs possédés après un départ). Corrections.",
+      "messageEn": "Greek translation completed. Tour screen redesigned. Tours whose window is too short no longer wait forever. League-position promise: the media prediction from pre-season is used when needed. Better link with Career & Life (clubs you own after leaving). Fixes."
     },
     "amicaux": {
       "version": "1.0.27",
