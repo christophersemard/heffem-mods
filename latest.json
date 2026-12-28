@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T20:22:51Z",
+  "published": "2026-12-28T20:49:17Z",
   "mods": {
     "academy": {
       "version": "1.4.4",
@@ -53,14 +53,14 @@
       "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
     },
     "career": {
-      "version": "0.2.3",
+      "version": "0.2.4",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.3/HeffemCareer.dll",
-      "sha256": "641e4aa1afe1841a4d445edf9c36cd880df243e223b131adace1d48e0e6f7cdb",
-      "size": 23579648,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.4/HeffemCareer.dll",
+      "sha256": "7aa52769fbd16eea068efaa1f84d5d59426c1f416417f3b3904c90b6ba2842ca",
+      "size": 23620608,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Ton disciple apprend ta tactique : formations, style de jeu et habitudes. Le potentiel et le caractère de tes enfants suivent ta vie quand ils rejoignent l'Académie. Les postes de sélection se suivent dans le mod. Un message à l'arrivée d'un enfant adopté. Avec plusieurs enfants dans ton équipe, les matchs ensemble sont bien comptés. Les rencontres peuvent être plus jeunes. Corrigé : un plantage possible pendant une sauvegarde. Corrigé : partir quelques jours quand la vie privée est coupée. Corrigé : des dates décalées d'un mois dans les langues traduites. Corrections.",
-      "messageEn": "Your protégé now learns your tactics: formations, style of play and habits. Your children's potential and character now follow your life when they join the Academy. National team jobs can now be followed. A message when an adopted child arrives. With several children in your team, matches together are counted correctly. The people you meet can be younger. Fixed: a possible crash while the game was saving. Fixed: getting away for a few days when private life is off. Fixed: some dates a month off in translated languages. Fixes."
+      "messageFr": "Passe du temps avec tes enfants : une soirée ou un long appel, avec tout ce qui compte au même endroit. Ton disciple hérite encore plus de ta façon d'entraîner. Un diplôme impossible à lancer : tu vois pourquoi et pour combien de temps. Les messages importants n'attendent plus des mois. Plus fluide dans certaines langues, surtout en chinois. Japonais relu par mo_dame. Corrigé : un enfant inscrit à l'Académie qui n'y entrait jamais. Corrigé : une liste vide dans les options en japonais et en chinois. Corrections.",
+      "messageEn": "Spend time with your children: an evening or a long call, with everything that counts shown in one place. Your protégé inherits even more of your way of coaching. When a licence can't be started, you see why and for how long. Important messages no longer wait for months. Smoother in some languages, Chinese especially. Japanese reviewed by mo_dame. Fixed: a child enrolled in the Academy who never joined. Fixed: an empty list in the options in Japanese and Chinese. Fixes."
     }
   }
 }
