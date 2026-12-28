@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T14:35:31Z",
+  "published": "2026-12-28T14:36:47Z",
   "mods": {
     "academy": {
       "version": "1.4.2",
@@ -53,14 +53,14 @@
       "messageEn": "The Heffem menu fits on smaller screens. Fixes."
     },
     "career": {
-      "version": "0.2.1",
+      "version": "0.2.2",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.1/HeffemCareer.dll",
-      "sha256": "253eb524cfa065daec92d1ae328a54dac0ce66168b524e788380bd17eb6ed956",
-      "size": 23369728,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.2/HeffemCareer.dll",
+      "sha256": "8a9600ad69a7ca7575fb9ae2da913ee0181b15381d1e460ead4138eb79ab3956",
+      "size": 23469568,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrigé : les recruteurs qui ne s'affichaient pas dans l'Agence. Corrigé : des jeunes lancés qui n'étaient pas comptés. Corrigé : des offres de sponsor qui n'arrivaient jamais. Corrigé : la ville du club parfois fausse. Football féminin : tu peux aussi suivre des clubs masculins, et voir quelques-uns de leurs postes libres. L'Immobilier montre maintenant tes maisons, à louer ou à vendre ; les annonces ont disparu. Plus léger et plus rapide, surtout le premier jour.",
-      "messageEn": "Fixed: scouts not showing in the Agency. Fixed: youngsters not counted when you give them a debut. Fixed: sponsor offers that never arrived. Fixed: your club's town was sometimes wrong. Women's football: you can now follow men's clubs too, and see a few of their open jobs. Property now shows your own houses, to rent out or sell; the adverts are gone. Lighter and faster, mostly on the first day."
+      "messageFr": "Tes clubs : tu peux te nommer entraîneur, les clubs de membres ne s'achètent plus, et les clubs possédés avec Front Office apparaissent après ton départ. Appels libres à tes contacts, avec le délai affiché. Plus de monde dans ton carnet. Les notifications montrent leurs effets. Le mentorat est mieux expliqué. Les grandes fenêtres défilent. Corrections.",
+      "messageEn": "Clubs you own: you can now name yourself manager, members-owned clubs can no longer be bought, and clubs you owned with Front Office show up after you leave. Free calls to your contacts, with the wait shown. More people in your address book. Notifications show their effects. Mentors are explained more clearly. Tall windows scroll. Fixes."
     }
   }
 }
