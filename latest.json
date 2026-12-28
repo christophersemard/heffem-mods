@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T12:44:40Z",
+  "published": "2026-12-28T14:35:31Z",
   "mods": {
     "academy": {
       "version": "1.4.2",
@@ -23,14 +23,14 @@
       "messageEn": "The Heffem menu fits on smaller screens. Fixes."
     },
     "direction": {
-      "version": "1.3.2",
+      "version": "1.3.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.2/HeffemDirection.dll",
-      "sha256": "72f3fc0c877cfc21c6f9bfd4cd744bf6f43062a0f6d8c1fd28199b7ab241b726",
-      "size": 23439360,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.3/HeffemDirection.dll",
+      "sha256": "82fb24a68a68484a9e518a8dfa73d5a92e6ed9fa524c40ed5f89dba3c99506cf",
+      "size": 23439872,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction grecque complétée. Écran des tournées refait. Les tournées dont la fenêtre est trop courte n'attendent plus sans fin. Promesse de classement : le pronostic des médias de l'avant-saison est repris au besoin. Meilleur lien avec Career & Life (clubs possédés après un départ). Corrections.",
-      "messageEn": "Greek translation completed. Tour screen redesigned. Tours whose window is too short no longer wait forever. League-position promise: the media prediction from pre-season is used when needed. Better link with Career & Life (clubs you own after leaving). Fixes."
+      "messageFr": "Le veto d'un projet de stade du jeu annule toujours le déménagement prévu. Les clubs que tu possèdes passent à Career & Life quand tu pars. Corrections.",
+      "messageEn": "Vetoing a game stadium project now always cancels the planned move. Clubs you own are passed to Career & Life when you leave. Fixes."
     },
     "amicaux": {
       "version": "1.0.28",
