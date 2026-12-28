@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T14:53:53Z",
+  "published": "2026-12-28T19:17:59Z",
   "mods": {
     "academy": {
       "version": "1.4.3",
@@ -23,14 +23,14 @@
       "messageEn": "The Heffem menu fits on smaller screens. Fixes."
     },
     "direction": {
-      "version": "1.3.3",
+      "version": "1.3.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.3/HeffemDirection.dll",
-      "sha256": "82fb24a68a68484a9e518a8dfa73d5a92e6ed9fa524c40ed5f89dba3c99506cf",
-      "size": 23439872,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.4/HeffemDirection.dll",
+      "sha256": "3ea2a52121990f92f4de86bea4634979d377b5c0284a4844465f5d7b6f28e44b",
+      "size": 23462912,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le veto d'un projet de stade du jeu annule toujours le déménagement prévu. Les clubs que tu possèdes passent à Career & Life quand tu pars. Corrections.",
-      "messageEn": "Vetoing a game stadium project now always cancels the planned move. Clubs you own are passed to Career & Life when you leave. Fixes."
+      "messageFr": "Groupe : le rôle d'un satellite façonne sa vraie culture de club et son objectif de championnat dans le jeu, avec ton style de jeu et l'âge des recrues au choix. Noms cliquables dans l'onglet Groupe. Corrections.",
+      "messageEn": "Group: a satellite's role now shapes its real club culture and league objective in the game, with your playing style and a recruit age you choose. Clickable names in the Group tab. Fixes."
     },
     "amicaux": {
       "version": "1.0.28",
