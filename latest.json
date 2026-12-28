@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "published": "2026-12-27T20:55:46Z",
+  "published": "2026-12-28T11:06:33Z",
   "mods": {
     "academy": {
-      "version": "1.4.0",
+      "version": "1.4.1",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.0/HeffemAcademy.dll",
-      "sha256": "14aec4ebc7ccee6c93700275bd4ad679d17be3ae9dce67943bfca5f1b000ca82",
-      "size": 11267584,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.1/HeffemAcademy.dll",
+      "sha256": "c57a93753dc04703c349fe577c77877acd9b1b6b17a6a95106feea6b8fdb32ab",
+      "size": 11282432,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : les académies partenaires grandissent sur quatre niveaux, avec une page Mes académies. Les championnats de jeunes se jouent en poules de 12 avec de vrais clubs, classement, buteurs, et des tournois joués match par match. Nouvelle page Relève, comptes du centre et frise de vie de chaque enfant. Les enfants se font des amis (et parfois un rival), apprennent la langue du pays et peuvent obtenir sa nationalité ; les binationaux choisissent leur sélection. En option : des négociations plus poussées pour signer un enfant, en rendez-vous avec sa famille où tu choisis tes arguments pour la convaincre, garder tes pépites face aux grands clubs, et un conseil de fin de saison. Ton responsable des jeunes peut maintenant décider à ta place. Corrections.",
-      "messageEn": "New: partner academies grow over four levels, with a My academies page. Youth leagues are played in groups of 12 with real clubs, standings, top scorers, and tournaments played match by match. New Succession page, accounts for your centre and a life timeline for each kid. Kids make friends (and the odd rival), learn your country's language and can gain its nationality; dual nationals choose their national team. In the options: deeper signing talks, where you sit down with the family and pick your arguments to win them over, keep your gems away from big clubs, and an end-of-season board. Your head of youth can now decide for you. Fixes."
+      "messageFr": "Les pages Relève et Mes académies défilent maintenant sur les petits écrans. Le championnat national U14+ est réservé aux 40 premiers clubs du pays, les autres jouent en régional. Jeu plus fluide. Corrections.",
+      "messageEn": "The Succession and My academies pages now scroll on small screens. The national U14+ league is for the country's top 40 clubs, the others play regionally. Smoother game. Fixes."
     },
     "tirage": {
-      "version": "1.0.9",
+      "version": "1.0.10",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.9/HeffemTirage.dll",
-      "sha256": "a097e17d93bb8faa962fea124de9204a7c6f4a85407fc7d55462f8c709c7a64d",
-      "size": 3055104,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.10/HeffemTirage.dll",
+      "sha256": "8b6694cd8b72b55c686c5d133c935d19a5691e480235312caa9989b9877c0ced",
+      "size": 3063808,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "En ligne : les joueurs sur Mac peuvent maintenant suivre le tirage de l'hôte. Corrections.",
-      "messageEn": "Online: players on Mac can now follow the host's draw. Fixes."
+      "messageFr": "Jeu plus fluide. Corrections.",
+      "messageEn": "Smoother game. Fixes."
     },
     "direction": {
       "version": "1.3.0",
