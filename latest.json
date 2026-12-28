@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T20:49:17Z",
+  "published": "2026-12-28T20:50:35Z",
   "mods": {
     "academy": {
       "version": "1.4.4",
@@ -33,14 +33,14 @@
       "messageEn": "Group: a satellite's role now shapes its real club culture and league objective in the game, with your playing style and a recruit age you choose. Clickable names in the Group tab. Fixes."
     },
     "amicaux": {
-      "version": "1.0.28",
+      "version": "1.0.29",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.28/HeffemFriendlies.dll",
-      "sha256": "a4346ac17260161b518e86d20fe8354a060cc4ac2975bd1ab931bba7e3faa494",
-      "size": 3438592,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.29/HeffemFriendlies.dll",
+      "sha256": "c044fdd6806a6391b5eb915b5b5d9110d3b581aac4ba94208a498bd02adc3a68",
+      "size": 3439104,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les amicaux dont la fenêtre est trop courte n'attendent plus sans fin. Le menu Heffem tient sur les petits écrans. Corrections.",
-      "messageEn": "Friendlies whose window is too short no longer wait forever. The Heffem menu fits on smaller screens. Fixes."
+      "messageFr": "Enregistrement plus fiable. Corrections.",
+      "messageEn": "More reliable saving. Fixes."
     },
     "tactictest": {
       "version": "0.0.13",
