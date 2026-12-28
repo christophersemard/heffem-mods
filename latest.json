@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T11:07:40Z",
+  "published": "2026-12-28T11:08:48Z",
   "mods": {
     "academy": {
       "version": "1.4.1",
@@ -33,14 +33,14 @@
       "messageEn": "Clubs and satellites you own a majority of are no longer put up for sale by their board. Faster Group page. Satellite youth budgets stay at the level you pay for. Coaches far too big for a satellite are greyed out. New: Greek translation (partial). Fixes."
     },
     "amicaux": {
-      "version": "1.0.26",
+      "version": "1.0.27",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.26/HeffemFriendlies.dll",
-      "sha256": "fcf81e44238131771a0ddc276739e817fe7432e0783056595d7e86cc871c65ea",
-      "size": 3393536,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.27/HeffemFriendlies.dll",
+      "sha256": "be27d18c3f0a4ee81573ec7c9cd7c2c14ca2b8852240f5029f2aeeec0fe64a7d",
+      "size": 3437568,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les offres d'amicaux des clubs ne visent plus que les dates acceptées par le jeu, parties en ligne comprises. Corrections pour les parties en ligne.",
-      "messageEn": "Club friendly offers now only use dates the game allows, online games included. Fixes for online games."
+      "messageFr": "Jeu plus fluide. Corrections.",
+      "messageEn": "Smoother game. Fixes."
     },
     "tactictest": {
       "version": "0.0.10",
