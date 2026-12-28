@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-28T14:36:47Z",
+  "published": "2026-12-28T14:53:53Z",
   "mods": {
     "academy": {
-      "version": "1.4.2",
+      "version": "1.4.3",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.2/HeffemAcademy.dll",
-      "sha256": "650116ab165040128d178bebfdf3b4e3cb6325d8791b6956a82d82014daabf56",
-      "size": 11283456,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.3/HeffemAcademy.dll",
+      "sha256": "74223b5addb37d620cdb2ff5825f1505ccb75f3a2fcf979a7483af91d20dbe8a",
+      "size": 11283968,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "L'étiquette NEW d'un onglet s'efface bien. Carte du Réseau plus fluide. Le menu Heffem tient sur les petits écrans. Corrections.",
-      "messageEn": "The NEW tag on a tab clears properly. Smoother Network map. The Heffem menu fits on smaller screens. Fixes."
+      "messageFr": "Corrige un plantage du jeu à la sauvegarde.",
+      "messageEn": "Fixes a crash when saving the game."
     },
     "tirage": {
       "version": "1.0.11",
