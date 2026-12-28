@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T11:09:32Z",
+  "published": "2026-12-28T11:10:09Z",
   "mods": {
     "academy": {
       "version": "1.4.1",
@@ -53,14 +53,14 @@
       "messageEn": "Smoother game. Fixes."
     },
     "career": {
-      "version": "0.2.0",
+      "version": "0.2.1",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.0/HeffemCareer.dll",
-      "sha256": "80fd3cfb34f3e959c7b5aaa339cae05b40257a7b1adee7f81dedb348f19b0a2d",
-      "size": 23356416,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.1/HeffemCareer.dll",
+      "sha256": "253eb524cfa065daec92d1ae328a54dac0ce66168b524e788380bd17eb6ed956",
+      "size": 23369728,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau : l'Agence, en première version très peu testée, coupée par défaut. Active-la dans les Options si ça t'intéresse ; j'attends vos retours. Nouveau dans le vestiaire : Les joueurs et La discipline, avec un point faible à travailler ensemble. Nouveau : la vie sans club. Nouveau : l'Immobilier. Tes clubs, refait. Tous tes proches ont maintenant un âge que tu peux changer. Passe la souris sur ton mois pour voir ce qui fait bouger chaque ligne. Les mêmes têtes que dans l'Académie. Beaucoup plus de choses ouvertes sur Mac, pas encore testées sur un Mac. Corrigé : un même club pouvait être acheté deux fois. Corrigé : signer dans un nouveau club sur Game Pass. Corrigé : une fille affichée comme un fils. Corrigé : la ville te prenait pour un inconnu alors que tu y es né ou que tu as joué au club. Corrigé : l'icône de l'éditeur officiel qui disparaissait. Maintenant en vietnamien, grâce à Connor [VΛL]. Turc relu par hdcode, chinois par 喜羊羊.",
-      "messageEn": "New: the Agency, a first version with very little testing, off by default. Turn it on in the Options if you're interested; I'm waiting for your feedback. New in the dressing room: The players and Discipline, with a weak point to work on together. New: life without a club. New: Property. Your clubs, reworked. Everyone close to you now has an age you can change. Hover over your month to see what moves each stat. Same faces as in the Academy. Much more is open on Mac, not tested on a Mac yet. Fixed: the same club could be bought twice. Fixed: signing for a new club on Game Pass. Fixed: a daughter shown as a son. Fixed: the town calling you an outsider when you were born there or played for the club. Fixed: the official editor's icon going missing. Now in Vietnamese, thanks to Connor [VΛL]. Turkish reviewed by hdcode, Chinese by 喜羊羊."
+      "messageFr": "Corrigé : les recruteurs qui ne s'affichaient pas dans l'Agence. Corrigé : des jeunes lancés qui n'étaient pas comptés. Corrigé : des offres de sponsor qui n'arrivaient jamais. Corrigé : la ville du club parfois fausse. Football féminin : tu peux aussi suivre des clubs masculins, et voir quelques-uns de leurs postes libres. L'Immobilier montre maintenant tes maisons, à louer ou à vendre ; les annonces ont disparu. Plus léger et plus rapide, surtout le premier jour.",
+      "messageEn": "Fixed: scouts not showing in the Agency. Fixed: youngsters not counted when you give them a debut. Fixed: sponsor offers that never arrived. Fixed: your club's town was sometimes wrong. Women's football: you can now follow men's clubs too, and see a few of their open jobs. Property now shows your own houses, to rent out or sell; the adverts are gone. Lighter and faster, mostly on the first day."
     }
   }
 }
