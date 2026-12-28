@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-28T19:18:56Z",
+  "published": "2026-12-28T20:21:11Z",
   "mods": {
     "academy": {
-      "version": "1.4.3",
+      "version": "1.4.4",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.3/HeffemAcademy.dll",
-      "sha256": "74223b5addb37d620cdb2ff5825f1505ccb75f3a2fcf979a7483af91d20dbe8a",
-      "size": 11283968,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.4/HeffemAcademy.dll",
+      "sha256": "b21e434c6b611bc3ab24c2bab529eae544313de29ac7daaa17aca5696c3830f0",
+      "size": 11284480,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Corrige un plantage du jeu à la sauvegarde.",
-      "messageEn": "Fixes a crash when saving the game."
+      "messageFr": "Jeu plus fluide dans les langues où la date est écrite en toutes lettres (chinois, allemand...). Les listes déroulantes affichent leur texte en japonais et en chinois.",
+      "messageEn": "Smoother game in languages where the date is written out (Chinese, German...). Drop-down lists show their text in Japanese and Chinese."
     },
     "tirage": {
       "version": "1.0.11",
