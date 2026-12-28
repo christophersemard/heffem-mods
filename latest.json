@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T20:21:11Z",
+  "published": "2026-12-28T20:22:02Z",
   "mods": {
     "academy": {
       "version": "1.4.4",
@@ -13,14 +13,14 @@
       "messageEn": "Smoother game in languages where the date is written out (Chinese, German...). Drop-down lists show their text in Japanese and Chinese."
     },
     "tirage": {
-      "version": "1.0.11",
+      "version": "1.0.12",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.11/HeffemTirage.dll",
-      "sha256": "d58c2f60b1478682dedad3d8df3b35ab0071f258d5c46c713776b476a1873d38",
-      "size": 3064320,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.12/HeffemTirage.dll",
+      "sha256": "85b9299a510362252a011555e51d7cc3d88c296ead043131988b75a4ab0a17dc",
+      "size": 3064832,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le menu Heffem tient sur les petits écrans. Corrections.",
-      "messageEn": "The Heffem menu fits on smaller screens. Fixes."
+      "messageFr": "Jeu plus fluide dans les langues où la date est écrite en toutes lettres (chinois, allemand...).",
+      "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
     },
     "direction": {
       "version": "1.3.4",
