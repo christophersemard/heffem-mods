@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-29T00:06:09Z",
+  "published": "2026-12-29T00:13:48Z",
   "mods": {
     "academy": {
       "version": "1.4.4",
@@ -53,14 +53,14 @@
       "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
     },
     "career": {
-      "version": "0.2.4",
+      "version": "0.2.5",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.4/HeffemCareer.dll",
-      "sha256": "7aa52769fbd16eea068efaa1f84d5d59426c1f416417f3b3904c90b6ba2842ca",
-      "size": 23620608,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.5/HeffemCareer.dll",
+      "sha256": "38c8f0b132766effdf4507b64f4a20b0fd7ff1a6df35cb49176d29680a14327b",
+      "size": 23776256,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Passe du temps avec tes enfants : une soirée ou un long appel, avec tout ce qui compte au même endroit. Ton disciple hérite encore plus de ta façon d'entraîner. Un diplôme impossible à lancer : tu vois pourquoi et pour combien de temps. Les messages importants n'attendent plus des mois. Plus fluide dans certaines langues, surtout en chinois. Japonais relu par mo_dame. Corrigé : un enfant inscrit à l'Académie qui n'y entrait jamais. Corrigé : une liste vide dans les options en japonais et en chinois. Corrections.",
-      "messageEn": "Spend time with your children: an evening or a long call, with everything that counts shown in one place. Your protégé inherits even more of your way of coaching. When a licence can't be started, you see why and for how long. Important messages no longer wait for months. Smoother in some languages, Chinese especially. Japanese reviewed by mo_dame. Fixed: a child enrolled in the Academy who never joined. Fixed: an empty list in the options in Japanese and Chinese. Fixes."
+      "messageFr": "Une vie de couple plus rapide : parler d'enfants tôt, rompre quand tu veux, et faire quelque chose à deux chaque mois. Tout le monde n'est pas là pour toi, et certains secrets finissent par se savoir. Clique sur un proche à l'accueil pour ouvrir son message. Corrigé : les nuits avec ton enfant bloquées par un autre enfant. Corrigé : une séparation pouvait te coûter deux fois ta part. Corrigé : acheter et revendre un club pour un gain rapide. Corrigé : les diplômes qui disparaissaient pendant une formation dans le jeu. Corrigé : des phrases à moitié en français dans les autres langues.",
+      "messageEn": "Life as a couple moves faster: talk about children early, end it when you want, and do something together every month. Not everyone you meet is there for you, and some secrets come out. Click someone close to you on the home page to open their message. Fixed: nights with your child blocked by another child. Fixed: separating could cost you your share twice. Fixed: buying and reselling a club for a quick profit. Fixed: licences disappearing during a course in the game. Fixed: sentences left half in French in other languages."
     }
   }
 }
