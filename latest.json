@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-29T14:55:09Z",
+  "published": "2026-12-29T14:56:18Z",
   "mods": {
     "academy": {
-      "version": "1.4.5",
+      "version": "1.4.6",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.5/HeffemAcademy.dll",
-      "sha256": "e5e130f40a4747c6f83bbc5200f8ed0e2336d82e5fdeac4ccfb216386b66dc43",
-      "size": 11295232,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.6/HeffemAcademy.dll",
+      "sha256": "0074eb6936b1658cd8f4345c56ab6e0a945945be439ab88d87f5f0c396008eec",
+      "size": 11296256,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Championnats de jeunes : les poules de district et régionales restent dans ta région ; les grandes catégories des petits clubs jouent en régional dès cette saison.",
-      "messageEn": "Youth leagues: district and regional groups stay within your region; small clubs' older teams play regionally this season."
+      "messageFr": "Les dépenses de l'Académie apparaissent dans les finances du jeu. Corrections.",
+      "messageEn": "Academy spending now shows in the game's finances. Fixes."
     },
     "tirage": {
       "version": "1.0.12",
