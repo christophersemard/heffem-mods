@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-28T20:50:35Z",
+  "published": "2026-12-29T00:06:09Z",
   "mods": {
     "academy": {
       "version": "1.4.4",
@@ -23,14 +23,14 @@
       "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
     },
     "direction": {
-      "version": "1.3.4",
+      "version": "1.3.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.4/HeffemDirection.dll",
-      "sha256": "3ea2a52121990f92f4de86bea4634979d377b5c0284a4844465f5d7b6f28e44b",
-      "size": 23462912,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.5/HeffemDirection.dll",
+      "sha256": "0a67fd05d919ff1b56bb2796bb3eb8076267ee1d8aa1139657194712e5514c63",
+      "size": 23468544,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Groupe : le rôle d'un satellite façonne sa vraie culture de club et son objectif de championnat dans le jeu, avec ton style de jeu et l'âge des recrues au choix. Noms cliquables dans l'onglet Groupe. Corrections.",
-      "messageEn": "Group: a satellite's role now shapes its real club culture and league objective in the game, with your playing style and a recruit age you choose. Clickable names in the Group tab. Fixes."
+      "messageFr": "Groupe : on peut nommer un entraîneur dans un satellite sans entraîneur. Jeu plus fluide. Corrections.",
+      "messageEn": "Group: managers can be appointed at satellites with no manager. Smoother game. Fixes."
     },
     "amicaux": {
       "version": "1.0.29",
