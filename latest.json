@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-29T14:56:18Z",
+  "published": "2026-12-29T14:57:13Z",
   "mods": {
     "academy": {
       "version": "1.4.6",
@@ -53,14 +53,14 @@
       "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
     },
     "career": {
-      "version": "0.2.5",
+      "version": "0.2.6",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.5/HeffemCareer.dll",
-      "sha256": "38c8f0b132766effdf4507b64f4a20b0fd7ff1a6df35cb49176d29680a14327b",
-      "size": 23776256,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.6/HeffemCareer.dll",
+      "sha256": "1429cb1342054044aceb8dc4988079920380da55551f16fe2df6fd4ecb878159",
+      "size": 24507904,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Une vie de couple plus rapide : parler d'enfants tôt, rompre quand tu veux, et faire quelque chose à deux chaque mois. Tout le monde n'est pas là pour toi, et certains secrets finissent par se savoir. Clique sur un proche à l'accueil pour ouvrir son message. Corrigé : les nuits avec ton enfant bloquées par un autre enfant. Corrigé : une séparation pouvait te coûter deux fois ta part. Corrigé : acheter et revendre un club pour un gain rapide. Corrigé : les diplômes qui disparaissaient pendant une formation dans le jeu. Corrigé : des phrases à moitié en français dans les autres langues.",
-      "messageEn": "Life as a couple moves faster: talk about children early, end it when you want, and do something together every month. Not everyone you meet is there for you, and some secrets come out. Click someone close to you on the home page to open their message. Fixed: nights with your child blocked by another child. Fixed: separating could cost you your share twice. Fixed: buying and reselling a club for a quick profit. Fixed: licences disappearing during a course in the game. Fixed: sentences left half in French in other languages."
+      "messageFr": "Animaux, parents et dates. Invitations, maison de vacances, clubs qui se souviennent de toi et promesses du président. Échographie pendant la grossesse et enfant au stade. Séparer une paire au blackjack. Tes propres enfants au départ de l'histoire. Corrections.",
+      "messageEn": "Pets, parents and dates. Invitations, a holiday home, clubs that remember you and chairman promises. Scans during pregnancy and taking a child to the stadium. Split pairs at blackjack. Add your own children when you start. Fixes."
     }
   }
 }
