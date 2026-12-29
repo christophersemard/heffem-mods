@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2026-12-28T20:06:50Z",
- "version": "2.1.5",
- "messageFr": "Après un match : le header normal revient tout de suite, avec sa navigation. Il pouvait rester sur celui du match jusqu'au jour suivant, même en ouvrant Messages. Les parties en ligne ne changent pas.\nAprès un match, avec la sidebar repliable : la bande vide à gauche a disparu.\nPlantage au lancement avec URUSFIX Base : le skin et ce mod modifiaient tous les deux le chargement des images du jeu. Le skin laisse maintenant la place quand un autre mod s'en occupe déjà.\nPage entraîneur : les divisions s'affichent au-dessus des places saison par saison.\nSidebar : l'espacement des liens pouvait changer sans arrêt selon l'écran et la taille du texte. Ça devrait être réglé.\nPhotos de stade en fond : un entraîneur sans club voit maintenant le stade du club consulté.\nMise à jour du skin : si un autre FM est ouvert, elle attend le prochain lancement au lieu de rester à moitié installée.\nMessage de match : la minute des remplacements tient sur une ligne. Thème clair : la date et « Score final » des rencontres d'une compétition sont de nouveau lisibles.",
- "messageEn": "After a match: the normal header now comes back right away, with its navigation. It could stay on the match header until the next day, even after opening Messages. Online games are left as they were.\nAfter a match, with the side menu set to auto-hide: the empty strip on the left is gone.\nStartup crash with URUSFIX Base: both the skin and that mod changed how the game loads images. The skin now steps aside when another mod already does it.\nCoach profile: the divisions are now shown above the season by season league positions.\nSide menu: the spacing between the links could keep changing on some screens and text sizes. This should be fixed.\nStadium backgrounds: a manager without a club now sees the stadium of the club being viewed.\nSkin update: if another copy of FM is running, the update now waits for the next launch instead of being left half installed.\nMatch message: substitution minutes stay on one line. Light theme: the date and \"Full time\" on a competition's matches are readable again.",
+ "published": "2026-12-29T00:31:18Z",
+ "version": "2.1.6",
+ "messageFr": "Stats du match : les barres gardent les couleurs des clubs au lieu de virer au gris au bout d'un moment. Le thème clair adapte toujours les couleurs illisibles.\nMatch en direct, tailles Grand et Très grand : la vue ne repasse plus en petite disposition au bout d'une seconde quand il y a la place.\nColonne de forme : les pourcentages et les icônes ne devraient plus se mélanger dans une même liste.\nAprès un match : le décor de la salle d'interview ne reste plus derrière les autres pages.\nAprès un match, parties en ligne : le header normal revient là aussi.",
+ "messageEn": "Match stats: the bars keep the clubs' colours instead of turning grey after a moment. The light theme still adapts colours that would be hard to read.\nLive match, Large and Very large sizes: the view no longer drops back to the small layout after a second when there is enough room.\nCondition column: percentages and icons should no longer be mixed in the same list.\nAfter a match: the interview room background no longer stays behind the other pages.\nAfter a match, online games: the normal header comes back there too.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,35 +24,35 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.1.5",
+   "version": "2.1.6",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.5/heffem-skin-2.1.5-fm27.2.1.zip",
-   "sha256": "b4b9b74095cd00f65bfb9a7c5fd08d1573facb4508a9f33052763ff2c294aaef",
-   "size": 60106974,
-   "messageFr": "Après un match : le header normal revient tout de suite, avec sa navigation. Il pouvait rester sur celui du match jusqu'au jour suivant, même en ouvrant Messages. Les parties en ligne ne changent pas.\nAprès un match, avec la sidebar repliable : la bande vide à gauche a disparu.\nPlantage au lancement avec URUSFIX Base : le skin et ce mod modifiaient tous les deux le chargement des images du jeu. Le skin laisse maintenant la place quand un autre mod s'en occupe déjà.\nPage entraîneur : les divisions s'affichent au-dessus des places saison par saison.\nSidebar : l'espacement des liens pouvait changer sans arrêt selon l'écran et la taille du texte. Ça devrait être réglé.\nPhotos de stade en fond : un entraîneur sans club voit maintenant le stade du club consulté.\nMise à jour du skin : si un autre FM est ouvert, elle attend le prochain lancement au lieu de rester à moitié installée.\nMessage de match : la minute des remplacements tient sur une ligne. Thème clair : la date et « Score final » des rencontres d'une compétition sont de nouveau lisibles.",
-   "messageEn": "After a match: the normal header now comes back right away, with its navigation. It could stay on the match header until the next day, even after opening Messages. Online games are left as they were.\nAfter a match, with the side menu set to auto-hide: the empty strip on the left is gone.\nStartup crash with URUSFIX Base: both the skin and that mod changed how the game loads images. The skin now steps aside when another mod already does it.\nCoach profile: the divisions are now shown above the season by season league positions.\nSide menu: the spacing between the links could keep changing on some screens and text sizes. This should be fixed.\nStadium backgrounds: a manager without a club now sees the stadium of the club being viewed.\nSkin update: if another copy of FM is running, the update now waits for the next launch instead of being left half installed.\nMatch message: substitution minutes stay on one line. Light theme: the date and \"Full time\" on a competition's matches are readable again."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.6/heffem-skin-2.1.6-fm27.2.1.zip",
+   "sha256": "c98f681850fb58851e46411a8561614c8c82568f1abfda64ae9420eb8c880811",
+   "size": 60108383,
+   "messageFr": "Stats du match : les barres gardent les couleurs des clubs au lieu de virer au gris au bout d'un moment. Le thème clair adapte toujours les couleurs illisibles.\nMatch en direct, tailles Grand et Très grand : la vue ne repasse plus en petite disposition au bout d'une seconde quand il y a la place.\nColonne de forme : les pourcentages et les icônes ne devraient plus se mélanger dans une même liste.\nAprès un match : le décor de la salle d'interview ne reste plus derrière les autres pages.\nAprès un match, parties en ligne : le header normal revient là aussi.",
+   "messageEn": "Match stats: the bars keep the clubs' colours instead of turning grey after a moment. The light theme still adapts colours that would be hard to read.\nLive match, Large and Very large sizes: the view no longer drops back to the small layout after a second when there is enough room.\nCondition column: percentages and icons should no longer be mixed in the same list.\nAfter a match: the interview room background no longer stays behind the other pages.\nAfter a match, online games: the normal header comes back there too."
   },
   "4d158c976e11a1d51314b1024006cbbc": {
-   "version": "2.1.5",
+   "version": "2.1.6",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.5/heffem-skin-2.1.5-fm27.2.1-gamepass.zip",
-   "sha256": "8de5b8c6775107a9e92da038ef985b30712349146a2b2872e6ddf9846758dd22",
-   "size": 60106973,
-   "messageFr": "Après un match : le header normal revient tout de suite, avec sa navigation. Il pouvait rester sur celui du match jusqu'au jour suivant, même en ouvrant Messages. Les parties en ligne ne changent pas.\nAprès un match, avec la sidebar repliable : la bande vide à gauche a disparu.\nPlantage au lancement avec URUSFIX Base : le skin et ce mod modifiaient tous les deux le chargement des images du jeu. Le skin laisse maintenant la place quand un autre mod s'en occupe déjà.\nPage entraîneur : les divisions s'affichent au-dessus des places saison par saison.\nSidebar : l'espacement des liens pouvait changer sans arrêt selon l'écran et la taille du texte. Ça devrait être réglé.\nPhotos de stade en fond : un entraîneur sans club voit maintenant le stade du club consulté.\nMise à jour du skin : si un autre FM est ouvert, elle attend le prochain lancement au lieu de rester à moitié installée.\nMessage de match : la minute des remplacements tient sur une ligne. Thème clair : la date et « Score final » des rencontres d'une compétition sont de nouveau lisibles.",
-   "messageEn": "After a match: the normal header now comes back right away, with its navigation. It could stay on the match header until the next day, even after opening Messages. Online games are left as they were.\nAfter a match, with the side menu set to auto-hide: the empty strip on the left is gone.\nStartup crash with URUSFIX Base: both the skin and that mod changed how the game loads images. The skin now steps aside when another mod already does it.\nCoach profile: the divisions are now shown above the season by season league positions.\nSide menu: the spacing between the links could keep changing on some screens and text sizes. This should be fixed.\nStadium backgrounds: a manager without a club now sees the stadium of the club being viewed.\nSkin update: if another copy of FM is running, the update now waits for the next launch instead of being left half installed.\nMatch message: substitution minutes stay on one line. Light theme: the date and \"Full time\" on a competition's matches are readable again."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.6/heffem-skin-2.1.6-fm27.2.1-gamepass.zip",
+   "sha256": "6aafd1de1ecdeca6cb8c25ac1b91a341e07c6c6bce7fa24640e9c4a923d0f11f",
+   "size": 60108382,
+   "messageFr": "Stats du match : les barres gardent les couleurs des clubs au lieu de virer au gris au bout d'un moment. Le thème clair adapte toujours les couleurs illisibles.\nMatch en direct, tailles Grand et Très grand : la vue ne repasse plus en petite disposition au bout d'une seconde quand il y a la place.\nColonne de forme : les pourcentages et les icônes ne devraient plus se mélanger dans une même liste.\nAprès un match : le décor de la salle d'interview ne reste plus derrière les autres pages.\nAprès un match, parties en ligne : le header normal revient là aussi.",
+   "messageEn": "Match stats: the bars keep the clubs' colours instead of turning grey after a moment. The light theme still adapts colours that would be hard to read.\nLive match, Large and Very large sizes: the view no longer drops back to the small layout after a second when there is enough room.\nCondition column: percentages and icons should no longer be mixed in the same list.\nAfter a match: the interview room background no longer stays behind the other pages.\nAfter a match, online games: the normal header comes back there too."
   }
  },
  "installer": {
-  "version": "2.1.5",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.5/Heffem-Skin-Setup-2.1.5.exe",
-  "sha256": "53fa15ab43fbb3b394dfb88538e19f49b8e9ac6638425a2d696c16cacc4dd430",
-  "size": 95038976
+  "version": "2.1.6",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.6/Heffem-Skin-Setup-2.1.6.exe",
+  "sha256": "b74496b5744755f3c81df1c893167b60060f2a3802b29d32a0fc491ec6431bd2",
+  "size": 95041536
  },
  "mac": {
   "catalog": "ab71845257c4a40cc41e129be10dc8bc",
-  "version": "2.1.5",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.5/Heffem-Skin-Mac-2.1.5.zip",
-  "sha256": "f9b93fd4e958436adea4319db26a712c3904cd904e0fe849434548626ef81842",
-  "size": 89900448
+  "version": "2.1.6",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.1.6/Heffem-Skin-Mac-2.1.6.zip",
+  "sha256": "c05cf1596c5e05ca908a29d6f91205ca09e146dd9b08aea27916b44fc5f4d5d1",
+  "size": 89901532
  }
 }
