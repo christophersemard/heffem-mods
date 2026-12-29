@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-29T00:13:48Z",
+  "published": "2026-12-29T00:16:35Z",
   "mods": {
     "academy": {
-      "version": "1.4.4",
+      "version": "1.4.5",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.4/HeffemAcademy.dll",
-      "sha256": "b21e434c6b611bc3ab24c2bab529eae544313de29ac7daaa17aca5696c3830f0",
-      "size": 11284480,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.5/HeffemAcademy.dll",
+      "sha256": "e5e130f40a4747c6f83bbc5200f8ed0e2336d82e5fdeac4ccfb216386b66dc43",
+      "size": 11295232,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Jeu plus fluide dans les langues où la date est écrite en toutes lettres (chinois, allemand...). Les listes déroulantes affichent leur texte en japonais et en chinois.",
-      "messageEn": "Smoother game in languages where the date is written out (Chinese, German...). Drop-down lists show their text in Japanese and Chinese."
+      "messageFr": "Championnats de jeunes : les poules de district et régionales restent dans ta région ; les grandes catégories des petits clubs jouent en régional dès cette saison.",
+      "messageEn": "Youth leagues: district and regional groups stay within your region; small clubs' older teams play regionally this season."
     },
     "tirage": {
       "version": "1.0.12",
