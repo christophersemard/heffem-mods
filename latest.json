@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T14:35:13Z",
+  "published": "2026-12-30T14:36:04Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -13,14 +13,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
     },
     "tirage": {
-      "version": "1.0.13",
+      "version": "1.0.14",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.13/HeffemTirage.dll",
-      "sha256": "1a3fd153323c7bb4de2554a683f7f1a661966eb77f88be48946bb5682618630e",
-      "size": 3066880,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.14/HeffemTirage.dll",
+      "sha256": "047176fbbe0c2b658ab95f496d6b725e79b9571ef66ededb14b04e481147e871",
+      "size": 3109376,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le mod se charge même quand Windows bloque son fichier de réglages ; l'installateur donne au jeu l'accès au dossier BepInEx. Parties en ligne rejointes par une invitation Steam reconnues.",
-      "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
+      "messageFr": "Les rapports de problème marchent quand le jeu ne fait pas la capture. Corrections.",
+      "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
     },
     "direction": {
       "version": "1.4.2",
