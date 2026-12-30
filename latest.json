@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T00:35:45Z",
+  "published": "2026-12-30T00:36:55Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
     },
     "direction": {
-      "version": "1.3.6",
+      "version": "1.4.0",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.3.6/HeffemDirection.dll",
-      "sha256": "93dc2e250cf88d9b93b656ad6920967ae47acfd8fc80c00fcc73e2d124d3e119",
-      "size": 23541760,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.0/HeffemDirection.dll",
+      "sha256": "991d01e98684b7cc19bf892e39924a15d2eac001af0058bd68b4dc55b59c4075",
+      "size": 23769600,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Offres de rachat rares pour tes satellites et tes parts. Section féminine dans Groupe : budgets, soutien, culture, entraîneur et installations. Budgets plus simples à régler. Corrections.",
-      "messageEn": "Rare buyout offers for your satellites and your shares. Women's section in Group: budgets, support, culture, manager and facilities. Budgets easier to set. Fixes."
+      "messageFr": "Nouveau Hall of Fame : une fiche par joueur avec saisons, titres, carrière et distinctions ; export en page web avec visages et logos, CSV ou JSON. Parties en ligne rejointes par une invitation Steam reconnues. Le mod se charge même quand Windows bloque son fichier de réglages. Corrections.",
+      "messageEn": "New Hall of Fame: a sheet for every player with seasons, titles, career and honours; export as a web page with faces and logos, CSV or JSON. Online games joined from a Steam invite are recognised. The mod loads even when Windows blocks its settings file. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
