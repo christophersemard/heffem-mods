@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T00:33:21Z",
+  "published": "2026-12-30T00:33:58Z",
   "mods": {
     "academy": {
       "version": "1.4.6",
@@ -43,14 +43,14 @@
       "messageEn": "Online games joined from a Steam invite are recognised. The mod loads even when Windows blocks its settings file. Fixes."
     },
     "tactictest": {
-      "version": "0.0.13",
+      "version": "0.0.14",
       "dll": "HeffemTacticTest.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.13/HeffemTacticTest.dll",
-      "sha256": "1d3e90c32156062b9bf34b831a1bffb71a334ed5d0ba634a527ee0e1fd7c3152",
-      "size": 2861056,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tactictest-0.0.14/HeffemTacticTest.dll",
+      "sha256": "884d8654aea543d0a8c405ad1a197422f527062270922e2b5ab31fcdaa65add2",
+      "size": 2863616,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Jeu plus fluide dans les langues où la date est écrite en toutes lettres (chinois, allemand...).",
-      "messageEn": "Smoother game in languages where the date is written out (Chinese, German...)."
+      "messageFr": "Le mod se charge même quand Windows bloque son fichier de réglages ; l'installateur donne au jeu l'accès au dossier BepInEx. Parties en ligne rejointes par une invitation Steam reconnues. Corrections.",
+      "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
       "version": "0.2.6",
