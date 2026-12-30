@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T00:35:27Z",
+  "published": "2026-12-30T00:35:45Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.6",
+      "version": "0.2.7",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.6/HeffemCareer.dll",
-      "sha256": "1429cb1342054044aceb8dc4988079920380da55551f16fe2df6fd4ecb878159",
-      "size": 24507904,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.7/HeffemCareer.dll",
+      "sha256": "afe7c80fbf6e79185aad22d1d9afe0eadcf3a62991e7f82ded93e231861afb23",
+      "size": 24689664,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Animaux, parents et dates. Invitations, maison de vacances, clubs qui se souviennent de toi et promesses du président. Échographie pendant la grossesse et enfant au stade. Séparer une paire au blackjack. Tes propres enfants au départ de l'histoire. Corrections.",
-      "messageEn": "Pets, parents and dates. Invitations, a holiday home, clubs that remember you and chairman promises. Scans during pregnancy and taking a child to the stadium. Split pairs at blackjack. Add your own children when you start. Fixes."
+      "messageFr": "Commencer ton histoire dans une famille propriétaire d'un club. Ton image et la culture du club comptent aux entretiens. Plus de limite au nombre de commerces. Nouvelles races de chiens et de chats, dont le cavalier king charles et le mau égyptien. Prime de début des jeunes versée plus vite. Corrections.",
+      "messageEn": "Start your story with a family that owns a club. Your image and the club's culture count in job interviews. No more limit on the number of businesses. New dog and cat breeds, with the cavalier king charles and the Egyptian Mau. Youth debut bonuses paid faster. Fixes."
     }
   }
 }
