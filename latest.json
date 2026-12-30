@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-30T00:33:58Z",
+  "published": "2026-12-30T00:34:35Z",
   "mods": {
     "academy": {
-      "version": "1.4.6",
+      "version": "1.4.7",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.6/HeffemAcademy.dll",
-      "sha256": "0074eb6936b1658cd8f4345c56ab6e0a945945be439ab88d87f5f0c396008eec",
-      "size": 11296256,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.7/HeffemAcademy.dll",
+      "sha256": "7130923a0091a070053e3c434318018cb13a1cbeaf07ce97b186b98b4c025586",
+      "size": 11299328,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les dépenses de l'Académie apparaissent dans les finances du jeu. Corrections.",
-      "messageEn": "Academy spending now shows in the game's finances. Fixes."
+      "messageFr": "Le mod se charge même quand Windows bloque son fichier de réglages ; l'installateur donne au jeu l'accès au dossier BepInEx. Parties en ligne rejointes par une invitation Steam reconnues.",
+      "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
     },
     "tirage": {
       "version": "1.0.12",
