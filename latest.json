@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T11:58:07Z",
+  "published": "2026-12-30T14:34:14Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
     },
     "direction": {
-      "version": "1.4.1",
+      "version": "1.4.2",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.1/HeffemDirection.dll",
-      "sha256": "fcf3ce63505807f0ee70dab5fbd332c3362cbd05c4c8352a564959652957af4b",
-      "size": 24556032,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.2/HeffemDirection.dll",
+      "sha256": "e629db97ede2bcc94cdee4a27eadf484094b404f61acee3689f2f4538bfa0a15",
+      "size": 25338368,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Agrandissements du stade lancés par la direction : retenus quand tu dis non, et sous Windows Steam un chantier déjà lancé peut être arrêté depuis la messagerie, coût rendu. Sans malus pour un coach majoritaire. Règle allemande du 50+1 pour racheter un club (option, activée de base). Traduction danoise. Corrections japonaises. Corrections.",
-      "messageEn": "The board's own stadium expansions: held back when you say no, and on Windows Steam a works already started can be stopped from the inbox, with its cost given back. No penalty for a majority owner. German 50+1 rule for buying clubs (option, on by default). Danish translation. Japanese fixes. Fixes."
+      "messageFr": "Traduction hongroise. Traductions grecque et néerlandaise relues. Hall of Fame : totaux identiques à la fiche, moins de doublons et de joueurs non reconnus. Promesses d'élection corrigées. Corrections.",
+      "messageEn": "Hungarian translation. Greek and Dutch translations reviewed. Hall of Fame: totals match the player card, fewer duplicates and unrecognised players. Election promises fixed. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
