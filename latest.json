@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T17:10:15Z",
+  "published": "2026-12-30T17:11:17Z",
   "mods": {
     "academy": {
       "version": "1.4.8",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.9",
+      "version": "0.2.10",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.9/HeffemCareer.dll",
-      "sha256": "54644e910335dab63e46ef29ce79cf83e990ec3576e3ce5160b67d900b96d152",
-      "size": 31936512,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.10/HeffemCareer.dll",
+      "sha256": "c4bf344262786acc19c6c1753066fffd9665cd6caf75fd10c5a721382ac98435",
+      "size": 31962112,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Règle allemande du 50+1 pour racheter un club (option, activée de base). Nouveau métier : prof à la fac de sport. Recherche d'un club par pays et division dans Tes clubs. Traductions danoise, grecque, hongroise, coréenne, néerlandaise et tchèque. Textes non traduits réparés. Corrections.",
-      "messageEn": "German 50+1 rule for buying clubs (option, on by default). New job: sports faculty teacher. Search clubs by country and division in Your clubs. Danish, Greek, Hungarian, Korean, Dutch and Czech translations. Untranslated texts fixed. Fixes."
+      "messageFr": "Plus d'appels de ton agence avec les clubs, surtout pendant le mercato. Bilan des enfants emmenés au match. Textes plus clairs sur la famille, le classement et le temps de jeu. Corrections.",
+      "messageEn": "More calls from your agency with clubs, especially during the transfer window. Children's day at the match. Clearer texts about family, the league table and playing time. Fixes."
     }
   }
 }
