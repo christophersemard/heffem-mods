@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-29T14:57:13Z",
+  "published": "2026-12-30T00:33:21Z",
   "mods": {
     "academy": {
       "version": "1.4.6",
@@ -33,14 +33,14 @@
       "messageEn": "Rare buyout offers for your satellites and your shares. Women's section in Group: budgets, support, culture, manager and facilities. Budgets easier to set. Fixes."
     },
     "amicaux": {
-      "version": "1.0.29",
+      "version": "1.0.30",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.29/HeffemFriendlies.dll",
-      "sha256": "c044fdd6806a6391b5eb915b5b5d9110d3b581aac4ba94208a498bd02adc3a68",
-      "size": 3439104,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.30/HeffemFriendlies.dll",
+      "sha256": "0dd1abaaa8957618ce1eda1722c2a3fc1bfd0aa41552cbb230eabde9b2d18fe2",
+      "size": 3441664,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Enregistrement plus fiable. Corrections.",
-      "messageEn": "More reliable saving. Fixes."
+      "messageFr": "Parties en ligne rejointes par une invitation Steam reconnues. Le mod se charge même quand Windows bloque son fichier de réglages. Corrections.",
+      "messageEn": "Online games joined from a Steam invite are recognised. The mod loads even when Windows blocks its settings file. Fixes."
     },
     "tactictest": {
       "version": "0.0.13",
