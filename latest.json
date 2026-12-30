@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T14:40:09Z",
+  "published": "2026-12-30T17:10:15Z",
   "mods": {
     "academy": {
       "version": "1.4.8",
@@ -23,14 +23,14 @@
       "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
     },
     "direction": {
-      "version": "1.4.2",
+      "version": "1.4.3",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.2/HeffemDirection.dll",
-      "sha256": "e629db97ede2bcc94cdee4a27eadf484094b404f61acee3689f2f4538bfa0a15",
-      "size": 25338368,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.3/HeffemDirection.dll",
+      "sha256": "54502c4e114e6cd2da74830b02776ead6be596dacaa36e81a614cce0ba3ea775",
+      "size": 25348096,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction hongroise. Traductions grecque et néerlandaise relues. Hall of Fame : totaux identiques à la fiche, moins de doublons et de joueurs non reconnus. Promesses d'élection corrigées. Corrections.",
-      "messageEn": "Hungarian translation. Greek and Dutch translations reviewed. Hall of Fame: totals match the player card, fewer duplicates and unrecognised players. Election promises fixed. Fixes."
+      "messageFr": "Hall of Fame : les joueurs sortis des listes du jeu gardent leur tête, leur drapeau et leur club. Le président d'un coach majoritaire travaille pour lui. Affiliés étrangers et satellites suivent les règles de taille. Corrections.",
+      "messageEn": "Hall of Fame: players who left the game's lists keep their face, flag and club. A majority owner's chairman now works for you. Foreign affiliates and satellites follow the size rules. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
