@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T00:36:55Z",
+  "published": "2026-12-30T11:57:08Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -23,14 +23,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
     },
     "direction": {
-      "version": "1.4.0",
+      "version": "1.4.1",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.0/HeffemDirection.dll",
-      "sha256": "991d01e98684b7cc19bf892e39924a15d2eac001af0058bd68b4dc55b59c4075",
-      "size": 23769600,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.1/HeffemDirection.dll",
+      "sha256": "fcf3ce63505807f0ee70dab5fbd332c3362cbd05c4c8352a564959652957af4b",
+      "size": 24556032,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Nouveau Hall of Fame : une fiche par joueur avec saisons, titres, carrière et distinctions ; export en page web avec visages et logos, CSV ou JSON. Parties en ligne rejointes par une invitation Steam reconnues. Le mod se charge même quand Windows bloque son fichier de réglages. Corrections.",
-      "messageEn": "New Hall of Fame: a sheet for every player with seasons, titles, career and honours; export as a web page with faces and logos, CSV or JSON. Online games joined from a Steam invite are recognised. The mod loads even when Windows blocks its settings file. Fixes."
+      "messageFr": "Agrandissements du stade lancés par la direction : retenus quand tu dis non, et sous Windows Steam un chantier déjà lancé peut être arrêté depuis la messagerie, coût rendu. Sans malus pour un coach majoritaire. Règle allemande du 50+1 pour racheter un club (option, activée de base). Traduction danoise. Corrections japonaises. Corrections.",
+      "messageEn": "The board's own stadium expansions: held back when you say no, and on Windows Steam a works already started can be stopped from the inbox, with its cost given back. No penalty for a majority owner. German 50+1 rule for buying clubs (option, on by default). Danish translation. Japanese fixes. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
