@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T11:57:08Z",
+  "published": "2026-12-30T11:58:07Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.7",
+      "version": "0.2.8",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.7/HeffemCareer.dll",
-      "sha256": "afe7c80fbf6e79185aad22d1d9afe0eadcf3a62991e7f82ded93e231861afb23",
-      "size": 24689664,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.8/HeffemCareer.dll",
+      "sha256": "11aa6afe99009afbead707073015e83feb6c3b428e9c7c16347f815cfbc0fb1b",
+      "size": 24714240,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Commencer ton histoire dans une famille propriétaire d'un club. Ton image et la culture du club comptent aux entretiens. Plus de limite au nombre de commerces. Nouvelles races de chiens et de chats, dont le cavalier king charles et le mau égyptien. Prime de début des jeunes versée plus vite. Corrections.",
-      "messageEn": "Start your story with a family that owns a club. Your image and the club's culture count in job interviews. No more limit on the number of businesses. New dog and cat breeds, with the cavalier king charles and the Egyptian Mau. Youth debut bonuses paid faster. Fixes."
+      "messageFr": "Les langues que tu parles comptent aux entretiens. Textes des placements plus clairs. Agence : salaires réalistes pour tes joueurs libres. Tu peux changer le nom et l'âge de tes parents. Les paris sur les amicaux sont réglés. Traduction chinoise. Corrections japonaises. Corrections.",
+      "messageEn": "The languages you speak count in job interviews. Clearer texts for placements. Realistic wages for your free agents at the agency. You can change your parents' names and ages. Bets on friendlies now settle. Chinese translation. Japanese fixes. Fixes."
     }
   }
 }
