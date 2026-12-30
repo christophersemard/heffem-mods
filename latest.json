@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-30T14:36:04Z",
+  "published": "2026-12-30T14:40:09Z",
   "mods": {
     "academy": {
-      "version": "1.4.7",
+      "version": "1.4.8",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.7/HeffemAcademy.dll",
-      "sha256": "7130923a0091a070053e3c434318018cb13a1cbeaf07ce97b186b98b4c025586",
-      "size": 11299328,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.8/HeffemAcademy.dll",
+      "sha256": "d94fd114ad93d629f32b541a394f03fc68b3a16e7d3782918c044478bea48497",
+      "size": 11576320,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Le mod se charge même quand Windows bloque son fichier de réglages ; l'installateur donne au jeu l'accès au dossier BepInEx. Parties en ligne rejointes par une invitation Steam reconnues.",
-      "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised."
+      "messageFr": "L'académie ne saute plus des années en avant après une date du jeu mal lue. Traduction tchèque (à choisir dans le sélecteur de langue). Textes hongrois et classements corrigés. Les rapports de problème marchent quand le jeu ne fait pas la capture. Corrections.",
+      "messageEn": "Fixed the academy jumping years ahead after a misread game date. Czech translation (pick it in the language selector). Hungarian and ranking texts fixed. Problem reports work when the game can't take the screenshot. Fixes."
     },
     "tirage": {
       "version": "1.0.14",
