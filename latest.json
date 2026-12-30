@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T14:34:14Z",
+  "published": "2026-12-30T14:35:13Z",
   "mods": {
     "academy": {
       "version": "1.4.7",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.8",
+      "version": "0.2.9",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.8/HeffemCareer.dll",
-      "sha256": "11aa6afe99009afbead707073015e83feb6c3b428e9c7c16347f815cfbc0fb1b",
-      "size": 24714240,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.9/HeffemCareer.dll",
+      "sha256": "54644e910335dab63e46ef29ce79cf83e990ec3576e3ce5160b67d900b96d152",
+      "size": 31936512,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les langues que tu parles comptent aux entretiens. Textes des placements plus clairs. Agence : salaires réalistes pour tes joueurs libres. Tu peux changer le nom et l'âge de tes parents. Les paris sur les amicaux sont réglés. Traduction chinoise. Corrections japonaises. Corrections.",
-      "messageEn": "The languages you speak count in job interviews. Clearer texts for placements. Realistic wages for your free agents at the agency. You can change your parents' names and ages. Bets on friendlies now settle. Chinese translation. Japanese fixes. Fixes."
+      "messageFr": "Règle allemande du 50+1 pour racheter un club (option, activée de base). Nouveau métier : prof à la fac de sport. Recherche d'un club par pays et division dans Tes clubs. Traductions danoise, grecque, hongroise, coréenne, néerlandaise et tchèque. Textes non traduits réparés. Corrections.",
+      "messageEn": "German 50+1 rule for buying clubs (option, on by default). New job: sports faculty teacher. Search clubs by country and division in Your clubs. Danish, Greek, Hungarian, Korean, Dutch and Czech translations. Untranslated texts fixed. Fixes."
     }
   }
 }
