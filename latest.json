@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-31T00:42:21Z",
+  "published": "2026-12-31T00:43:05Z",
   "mods": {
     "academy": {
       "version": "1.4.8",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.10",
+      "version": "0.2.11",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.10/HeffemCareer.dll",
-      "sha256": "c4bf344262786acc19c6c1753066fffd9665cd6caf75fd10c5a721382ac98435",
-      "size": 31962112,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.11/HeffemCareer.dll",
+      "sha256": "561b76f592856b239c0242e5277e37db78ccfacf391ba46a1d20b165f260b8c5",
+      "size": 32040960,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Plus d'appels de ton agence avec les clubs, surtout pendant le mercato. Bilan des enfants emmenés au match. Textes plus clairs sur la famille, le classement et le temps de jeu. Corrections.",
-      "messageEn": "More calls from your agency with clubs, especially during the transfer window. Children's day at the match. Clearer texts about family, the league table and playing time. Fixes."
+      "messageFr": "Rachat de parts dans des clubs, sans limite de clubs. Ton vrai salaire, des métiers proposés, le découvert et les appels de la banque. Limite de jeu sur les pertes. Noms des médias et appels de l'agence en fin de saison. Corrections.",
+      "messageEn": "Buy shares in clubs, with no limit on the number of clubs. Your real salary, job offers, overdraft and calls from the bank. Gambling limit on losses. Media names and end-of-season agency calls. Fixes."
     }
   }
 }
