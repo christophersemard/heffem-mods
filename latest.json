@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-31T14:50:50Z",
+  "published": "2026-12-31T14:51:32Z",
   "mods": {
     "academy": {
       "version": "1.4.10",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.12",
+      "version": "0.2.13",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.12/HeffemCareer.dll",
-      "sha256": "4d6df1c8a285c72f2df103869ee3f590cf7557e20014559fd2709fba6553a752",
-      "size": 45502464,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.13/HeffemCareer.dll",
+      "sha256": "7f925a459aac59324b4bab52b66c86317056e8937e7dd76789b87f73a8f8b4f2",
+      "size": 45557248,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Tous les textes réécrits, plus simples et plus clairs, dans toutes les langues. Inviter un proche au match. Corrections.",
-      "messageEn": "All texts rewritten to be simpler and clearer, in every language. Invite someone close to a match. Fixes."
+      "messageFr": "Tes propres images : portraits de la famille et des amis, photos dans l'album, et ton portrait, affiché aussi dans le jeu. Pari du groupe sur un titre continental. Corrections.",
+      "messageEn": "Your own images: portraits of family and friends, photos in the album, and your own portrait, shown in the game too. Group bet on a continental title. Fixes."
     }
   }
 }
