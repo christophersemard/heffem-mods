@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-31T00:43:05Z",
+  "published": "2026-12-31T00:43:59Z",
   "mods": {
     "academy": {
-      "version": "1.4.8",
+      "version": "1.4.9",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.8/HeffemAcademy.dll",
-      "sha256": "d94fd114ad93d629f32b541a394f03fc68b3a16e7d3782918c044478bea48497",
-      "size": 11576320,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.9/HeffemAcademy.dll",
+      "sha256": "ea13893e641e76f2d448f174226d10739ce2e3d16331832f8424bca1edfdd0e2",
+      "size": 11576832,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "L'académie ne saute plus des années en avant après une date du jeu mal lue. Traduction tchèque (à choisir dans le sélecteur de langue). Textes hongrois et classements corrigés. Les rapports de problème marchent quand le jeu ne fait pas la capture. Corrections.",
-      "messageEn": "Fixed the academy jumping years ahead after a misread game date. Czech translation (pick it in the language selector). Hungarian and ranking texts fixed. Problem reports work when the game can't take the screenshot. Fixes."
+      "messageFr": "Athletic : le repérage en France trouve des Basques de France. Corrections.",
+      "messageEn": "Athletic: scouting in France now finds French Basques. Fixes."
     },
     "tirage": {
       "version": "1.0.14",
