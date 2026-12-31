@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2026-12-31T12:46:06Z",
+  "published": "2026-12-31T12:46:52Z",
   "mods": {
     "academy": {
-      "version": "1.4.9",
+      "version": "1.4.10",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.9/HeffemAcademy.dll",
-      "sha256": "ea13893e641e76f2d448f174226d10739ce2e3d16331832f8424bca1edfdd0e2",
-      "size": 11576832,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.10/HeffemAcademy.dll",
+      "sha256": "5d7f9b5460a9f21b7b1b338076dbf6414deee166bc47ee4cf17f65df9f435b6f",
+      "size": 11578368,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Athletic : le repérage en France trouve des Basques de France. Corrections.",
-      "messageEn": "Athletic: scouting in France now finds French Basques. Fixes."
+      "messageFr": "Les ambidextres gardent toujours un pied fort. Corrections.",
+      "messageEn": "Two-footed players always keep a strong foot. Fixes."
     },
     "tirage": {
       "version": "1.0.14",
