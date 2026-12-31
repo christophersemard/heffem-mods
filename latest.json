@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-31T00:43:59Z",
+  "published": "2026-12-31T12:44:47Z",
   "mods": {
     "academy": {
       "version": "1.4.9",
@@ -23,14 +23,14 @@
       "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
     },
     "direction": {
-      "version": "1.4.4",
+      "version": "1.4.5",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.4/HeffemDirection.dll",
-      "sha256": "c98e5cdd0e971b87a1e9b6dc633953829be4ac8baf5fb86ccd83e33beaeb63bc",
-      "size": 25354240,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.5/HeffemDirection.dll",
+      "sha256": "3e71c48e9206a09afe242d71df3df3d620329d657caa8a07a8814067811c41cb",
+      "size": 25389568,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Hall of Fame : carrières et palmarès se chargent de nouveau, plus de gel à l'ouverture. Anciens joueurs avec des homonymes retrouvés. Objectifs d'affluence des partenaires calculés sur ta vraie affluence. Message plus clair pour les championnats en consultation seule. Corrections.",
-      "messageEn": "Hall of Fame: careers and honours load again, no more freeze when opening it. Former players with namesakes found. Partner crowd targets based on your real attendance. Clearer message for view-only leagues. Fixes."
+      "messageFr": "Objectifs de la direction : plus d'objectif de transferts sous interdiction de recruter. Les grands clubs partenaires du jeu servent de clubs parents. Rompre un contrat de partenaire contre une indemnité. Le président élu d'un club de membres a de vrais pouvoirs, avec une revue annuelle de ses promesses. Corrections.",
+      "messageEn": "Board goals: no more transfer targets during a transfer ban. Big partner clubs from the game act as parent clubs. Break a partner contract by paying a fee. Elected presidents of member clubs get real powers, with a yearly review of their pledges. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
