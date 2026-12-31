@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-30T17:11:17Z",
+  "published": "2026-12-31T00:42:21Z",
   "mods": {
     "academy": {
       "version": "1.4.8",
@@ -23,14 +23,14 @@
       "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
     },
     "direction": {
-      "version": "1.4.3",
+      "version": "1.4.4",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.3/HeffemDirection.dll",
-      "sha256": "54502c4e114e6cd2da74830b02776ead6be596dacaa36e81a614cce0ba3ea775",
-      "size": 25348096,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.4/HeffemDirection.dll",
+      "sha256": "c98e5cdd0e971b87a1e9b6dc633953829be4ac8baf5fb86ccd83e33beaeb63bc",
+      "size": 25354240,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Hall of Fame : les joueurs sortis des listes du jeu gardent leur tête, leur drapeau et leur club. Le président d'un coach majoritaire travaille pour lui. Affiliés étrangers et satellites suivent les règles de taille. Corrections.",
-      "messageEn": "Hall of Fame: players who left the game's lists keep their face, flag and club. A majority owner's chairman now works for you. Foreign affiliates and satellites follow the size rules. Fixes."
+      "messageFr": "Hall of Fame : carrières et palmarès se chargent de nouveau, plus de gel à l'ouverture. Anciens joueurs avec des homonymes retrouvés. Objectifs d'affluence des partenaires calculés sur ta vraie affluence. Message plus clair pour les championnats en consultation seule. Corrections.",
+      "messageEn": "Hall of Fame: careers and honours load again, no more freeze when opening it. Former players with namesakes found. Partner crowd targets based on your real attendance. Clearer message for view-only leagues. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
