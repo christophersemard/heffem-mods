@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-31T12:46:52Z",
+  "published": "2026-12-31T14:50:50Z",
   "mods": {
     "academy": {
       "version": "1.4.10",
@@ -23,14 +23,14 @@
       "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
     },
     "direction": {
-      "version": "1.4.5",
+      "version": "1.4.6",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.5/HeffemDirection.dll",
-      "sha256": "3e71c48e9206a09afe242d71df3df3d620329d657caa8a07a8814067811c41cb",
-      "size": 25389568,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.6/HeffemDirection.dll",
+      "sha256": "21d415d66be254acc2b6eed233ec8944f0b9d05fac93d9c70a50fe4fe768f405",
+      "size": 25390080,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Objectifs de la direction : plus d'objectif de transferts sous interdiction de recruter. Les grands clubs partenaires du jeu servent de clubs parents. Rompre un contrat de partenaire contre une indemnité. Le président élu d'un club de membres a de vrais pouvoirs, avec une revue annuelle de ses promesses. Corrections.",
-      "messageEn": "Board goals: no more transfer targets during a transfer ban. Big partner clubs from the game act as parent clubs. Break a partner contract by paying a fee. Elected presidents of member clubs get real powers, with a yearly review of their pledges. Fixes."
+      "messageFr": "Les satellites déjà possédés restent gérables quand ton club passe sous le seuil de rachat. Corrections.",
+      "messageEn": "Satellites you already own stay manageable when your club drops below the buying threshold. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
