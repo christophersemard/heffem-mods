@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T12:26:49Z",
+  "published": "2027-01-01T12:27:21Z",
   "mods": {
     "academy": {
       "version": "1.4.11",
@@ -33,14 +33,14 @@
       "messageEn": "The update window can always be closed. Fixes."
     },
     "amicaux": {
-      "version": "1.0.30",
+      "version": "1.0.31",
       "dll": "HeffemFriendlies.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.30/HeffemFriendlies.dll",
-      "sha256": "0dd1abaaa8957618ce1eda1722c2a3fc1bfd0aa41552cbb230eabde9b2d18fe2",
-      "size": 3441664,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/amicaux-1.0.31/HeffemFriendlies.dll",
+      "sha256": "04c88200ae5706c4db08a6c8c5abf99b02ee6312e0f788e58fe311316db4fdf4",
+      "size": 3448320,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Parties en ligne rejointes par une invitation Steam reconnues. Le mod se charge même quand Windows bloque son fichier de réglages. Corrections.",
-      "messageEn": "Online games joined from a Steam invite are recognised. The mod loads even when Windows blocks its settings file. Fixes."
+      "messageFr": "La fenêtre de mise à jour se ferme toujours. Corrections.",
+      "messageEn": "The update window can always be closed. Fixes."
     },
     "tactictest": {
       "version": "0.0.14",
