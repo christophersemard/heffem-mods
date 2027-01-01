@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T01:34:29Z",
+  "published": "2027-01-01T01:35:15Z",
   "mods": {
     "academy": {
       "version": "1.4.10",
@@ -23,14 +23,14 @@
       "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
     },
     "direction": {
-      "version": "1.4.6",
+      "version": "1.4.7",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.6/HeffemDirection.dll",
-      "sha256": "21d415d66be254acc2b6eed233ec8944f0b9d05fac93d9c70a50fe4fe768f405",
-      "size": 25390080,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.7/HeffemDirection.dll",
+      "sha256": "ed3cd73eedb0247ac6e51a711be0526f76dcb7cc6fa9b12107edb59ecf9dd835",
+      "size": 26084864,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les satellites déjà possédés restent gérables quand ton club passe sous le seuil de rachat. Corrections.",
-      "messageEn": "Satellites you already own stay manageable when your club drops below the buying threshold. Fixes."
+      "messageFr": "Traduction en portugais du Portugal, merci à pento. Les parts d'un club quitté passent aussi à Career & Life sur Mac. Objectifs de la direction plus clairs : rangés par compétition, objectifs sur plusieurs saisons indiqués. Corrections.",
+      "messageEn": "Portuguese (Portugal) translation, thanks to pento. Shares in a club you left now move to Career & Life on Mac too. Clearer board objectives: grouped by competition, with multi-season objectives marked. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
