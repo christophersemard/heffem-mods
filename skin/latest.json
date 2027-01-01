@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2027-01-01T12:26:10Z",
- "version": "2.2.5",
- "messageFr": "Stades : glisse une image (PNG ou JPG) depuis Windows sur la photo du stade, sur la page d'un club, pour la remplacer. Clic droit pour en choisir une autre ou remettre l'originale.\nBandeau de but : la photo du buteur, et la passe décisive avec une chaussure et le nom du passeur, sans son numéro.\nMarché de l'emploi : les postes libres sont en haut de la liste.\nCorrigé : la scène du tirage au sort en direct ne s'affichait plus depuis la 2.2.4.\nCorrigé : la sidebar et le bouton Continuer pouvaient rester bloqués après une conférence de presse.\nCorrigé : statut du contrat, disponibilité pour un transfert et pour un prêt manquaient parfois dans les conditions de recherche.\nCorrigé : dans les événements d'un match passé, un carton rouge pouvait s'afficher comme un but.\nCorrigé : dans le fil des événements, un but pouvait prendre les couleurs d'une équipe du match précédent.\nCorrigé : un club sans joueurs ni entraîneur gardait les noms du club vu juste avant.\nCorrigé : stades par défaut, couleur des sièges.\nCorrigé : message NXGN, niveau et potentiel sortaient de la carte du joueur.",
- "messageEn": "Stadiums: drag an image (PNG or JPG) from Windows onto the stadium picture on a club page to replace it. Right-click to pick another one or bring the original back.\nGoal banner: the scorer's photo, and the assist shown with a boot and the player's name, without the shirt number.\nJob market: vacant jobs are at the top of the list.\nFixed: the live cup draw scene no longer appeared since 2.2.4.\nFixed: the sidebar and the Continue button could stay blocked after a press conference.\nFixed: contract status, transfer availability and loan availability were sometimes missing from the search conditions.\nFixed: in the events of a past match, a red card could be shown as a goal.\nFixed: in the event feed, a goal could take the colours of a team from the previous match.\nFixed: a club with no players and no manager kept the names of the club viewed just before.\nFixed: default stadiums, seat colours.\nFixed: NXGN message, ability and potential no longer spill out of the player card.",
+ "published": "2027-01-01T14:45:34Z",
+ "version": "2.2.6",
+ "messageFr": "Corrigé : la messagerie pouvait rester vide, plus aucun message ne s'ouvrait jusqu'au redémarrage du jeu.\nCorrigé : avec plusieurs joueurs verrouillés (cadenas), la Sélection rapide en oubliait parfois un et le mettait remplaçant.",
+ "messageEn": "Fixed: the inbox could stay empty, with no message opening until the game was restarted.\nFixed: with several locked players (padlock), Quick Pick sometimes forgot one and put him on the bench.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,35 +24,35 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.2.5",
+   "version": "2.2.6",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.5/heffem-skin-2.2.5-fm27.2.1.zip",
-   "sha256": "3739ed99d67292a734813424b15d3be1e7184f5412f40b929b1414691aeb9d5d",
-   "size": 67807454,
-   "messageFr": "Stades : glisse une image (PNG ou JPG) depuis Windows sur la photo du stade, sur la page d'un club, pour la remplacer. Clic droit pour en choisir une autre ou remettre l'originale.\nBandeau de but : la photo du buteur, et la passe décisive avec une chaussure et le nom du passeur, sans son numéro.\nMarché de l'emploi : les postes libres sont en haut de la liste.\nCorrigé : la scène du tirage au sort en direct ne s'affichait plus depuis la 2.2.4.\nCorrigé : la sidebar et le bouton Continuer pouvaient rester bloqués après une conférence de presse.\nCorrigé : statut du contrat, disponibilité pour un transfert et pour un prêt manquaient parfois dans les conditions de recherche.\nCorrigé : dans les événements d'un match passé, un carton rouge pouvait s'afficher comme un but.\nCorrigé : dans le fil des événements, un but pouvait prendre les couleurs d'une équipe du match précédent.\nCorrigé : un club sans joueurs ni entraîneur gardait les noms du club vu juste avant.\nCorrigé : stades par défaut, couleur des sièges.\nCorrigé : message NXGN, niveau et potentiel sortaient de la carte du joueur.",
-   "messageEn": "Stadiums: drag an image (PNG or JPG) from Windows onto the stadium picture on a club page to replace it. Right-click to pick another one or bring the original back.\nGoal banner: the scorer's photo, and the assist shown with a boot and the player's name, without the shirt number.\nJob market: vacant jobs are at the top of the list.\nFixed: the live cup draw scene no longer appeared since 2.2.4.\nFixed: the sidebar and the Continue button could stay blocked after a press conference.\nFixed: contract status, transfer availability and loan availability were sometimes missing from the search conditions.\nFixed: in the events of a past match, a red card could be shown as a goal.\nFixed: in the event feed, a goal could take the colours of a team from the previous match.\nFixed: a club with no players and no manager kept the names of the club viewed just before.\nFixed: default stadiums, seat colours.\nFixed: NXGN message, ability and potential no longer spill out of the player card."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/heffem-skin-2.2.6-fm27.2.1.zip",
+   "sha256": "2a074d6cd24813e5c271870e2992d5cc640f0d97c3a53e0e7258be0c87d28542",
+   "size": 67808795,
+   "messageFr": "Corrigé : la messagerie pouvait rester vide, plus aucun message ne s'ouvrait jusqu'au redémarrage du jeu.\nCorrigé : avec plusieurs joueurs verrouillés (cadenas), la Sélection rapide en oubliait parfois un et le mettait remplaçant.",
+   "messageEn": "Fixed: the inbox could stay empty, with no message opening until the game was restarted.\nFixed: with several locked players (padlock), Quick Pick sometimes forgot one and put him on the bench."
   },
   "4d158c976e11a1d51314b1024006cbbc": {
-   "version": "2.2.5",
+   "version": "2.2.6",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.5/heffem-skin-2.2.5-fm27.2.1-gamepass.zip",
-   "sha256": "25d0d2829027d356e4140040c7588b523d6714f964353ba0f2842064eff2b2d7",
-   "size": 67807455,
-   "messageFr": "Stades : glisse une image (PNG ou JPG) depuis Windows sur la photo du stade, sur la page d'un club, pour la remplacer. Clic droit pour en choisir une autre ou remettre l'originale.\nBandeau de but : la photo du buteur, et la passe décisive avec une chaussure et le nom du passeur, sans son numéro.\nMarché de l'emploi : les postes libres sont en haut de la liste.\nCorrigé : la scène du tirage au sort en direct ne s'affichait plus depuis la 2.2.4.\nCorrigé : la sidebar et le bouton Continuer pouvaient rester bloqués après une conférence de presse.\nCorrigé : statut du contrat, disponibilité pour un transfert et pour un prêt manquaient parfois dans les conditions de recherche.\nCorrigé : dans les événements d'un match passé, un carton rouge pouvait s'afficher comme un but.\nCorrigé : dans le fil des événements, un but pouvait prendre les couleurs d'une équipe du match précédent.\nCorrigé : un club sans joueurs ni entraîneur gardait les noms du club vu juste avant.\nCorrigé : stades par défaut, couleur des sièges.\nCorrigé : message NXGN, niveau et potentiel sortaient de la carte du joueur.",
-   "messageEn": "Stadiums: drag an image (PNG or JPG) from Windows onto the stadium picture on a club page to replace it. Right-click to pick another one or bring the original back.\nGoal banner: the scorer's photo, and the assist shown with a boot and the player's name, without the shirt number.\nJob market: vacant jobs are at the top of the list.\nFixed: the live cup draw scene no longer appeared since 2.2.4.\nFixed: the sidebar and the Continue button could stay blocked after a press conference.\nFixed: contract status, transfer availability and loan availability were sometimes missing from the search conditions.\nFixed: in the events of a past match, a red card could be shown as a goal.\nFixed: in the event feed, a goal could take the colours of a team from the previous match.\nFixed: a club with no players and no manager kept the names of the club viewed just before.\nFixed: default stadiums, seat colours.\nFixed: NXGN message, ability and potential no longer spill out of the player card."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/heffem-skin-2.2.6-fm27.2.1-gamepass.zip",
+   "sha256": "b293711a14718a304180c792c65faae2f76407affe209685312e2a71ae6b66a6",
+   "size": 67808794,
+   "messageFr": "Corrigé : la messagerie pouvait rester vide, plus aucun message ne s'ouvrait jusqu'au redémarrage du jeu.\nCorrigé : avec plusieurs joueurs verrouillés (cadenas), la Sélection rapide en oubliait parfois un et le mettait remplaçant.",
+   "messageEn": "Fixed: the inbox could stay empty, with no message opening until the game was restarted.\nFixed: with several locked players (padlock), Quick Pick sometimes forgot one and put him on the bench."
   }
  },
  "installer": {
-  "version": "2.2.5",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.5/Heffem-Skin-Setup-2.2.5.exe",
-  "sha256": "57a677bbdd8b842b7a1edf809da78500bd68c402225f788e2d3ac1ab9423a392",
-  "size": 102774784
+  "version": "2.2.6",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/Heffem-Skin-Setup-2.2.6.exe",
+  "sha256": "27fef195adcb6571743aaebcc72313d51262ba68f3e64c0371485ed7ba41b6e9",
+  "size": 102776832
  },
  "mac": {
   "catalog": "ab71845257c4a40cc41e129be10dc8bc",
-  "version": "2.2.5",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.5/Heffem-Skin-Mac-2.2.5.zip",
-  "sha256": "f42260c99f80d0c503380774d6700b33723a79c2aec1986ae9ebda1025c571f0",
-  "size": 97263502
+  "version": "2.2.6",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/Heffem-Skin-Mac-2.2.6.zip",
+  "sha256": "3c02f525bcccb7928ec43b34452c228addfe6fcf0815f80725e14bed7c3c662f",
+  "size": 97264438
  }
 }
