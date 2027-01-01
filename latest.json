@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T12:28:30Z",
+  "published": "2027-01-01T12:29:13Z",
   "mods": {
     "academy": {
       "version": "1.4.12",
@@ -13,14 +13,14 @@
       "messageEn": "The update window can always be closed. Coach's children get the right nationality. Fixes."
     },
     "tirage": {
-      "version": "1.0.15",
+      "version": "1.0.16",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.15/HeffemTirage.dll",
-      "sha256": "991dedcd4642d38bdc8aeac8a4120be189a6633bf59b875dac5d8f54af7d8620",
-      "size": 3143168,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.16/HeffemTirage.dll",
+      "sha256": "62fa00bcb6fbcff771c8a3bc3440b03009b5b22c60fa3d9711f38e0df67266eb",
+      "size": 3144192,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction en portugais du Portugal, merci à pento.",
-      "messageEn": "Portuguese (Portugal) translation, thanks to pento."
+      "messageFr": "La fenêtre de mise à jour se ferme toujours. Corrections.",
+      "messageEn": "The update window can always be closed. Fixes."
     },
     "direction": {
       "version": "1.4.8",
