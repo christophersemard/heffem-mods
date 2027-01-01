@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T12:27:21Z",
+  "published": "2027-01-01T12:27:40Z",
   "mods": {
     "academy": {
       "version": "1.4.11",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.14",
+      "version": "0.2.15",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.14/HeffemCareer.dll",
-      "sha256": "6d70df101702d73e4e314664cd291efae977240f8a70b384f4cce18647656aae",
-      "size": 45600768,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.15/HeffemCareer.dll",
+      "sha256": "86fc374af3646c2f4c81da4a9564b1ae486c83c98bcf3ea05053f328400f4ebb",
+      "size": 45689344,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Adopter un enfant sans être en couple. Ton enfant peut recevoir ta deuxième nationalité à l'Académie. Sans club, l'inscription de ton enfant à l'Académie est gardée jusqu'à ton prochain club. Corrections.",
-      "messageEn": "Adopt a child without being in a relationship. Your child can receive your second nationality at the Academy. Without a club, your child's Academy enrolment is kept until your next club. Fixes."
+      "messageFr": "Ton solde sur toutes les pages. Nouvelle page avec tes records aux jeux. Un ancien joueur ou un sponsor peut te recommander à un club qui cherche un entraîneur. Rencontre de vrais entraîneurs en formation et fais-les venir dans ton staff. Les grands challenges font monter ta réputation. Corrections.",
+      "messageEn": "Your balance on every page. New page with your gambling records. A former player or a sponsor can recommend you to a club looking for a manager. Meet real coaches on your courses and bring them onto your staff. Big challenges raise your reputation. Fixes."
     }
   }
 }
