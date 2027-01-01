@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T01:36:03Z",
+  "published": "2027-01-01T01:36:42Z",
   "mods": {
     "academy": {
       "version": "1.4.11",
@@ -13,14 +13,14 @@
       "messageEn": "Portuguese (Portugal) translation, thanks to pento. Very old legends no longer come by for a visit. Fixes."
     },
     "tirage": {
-      "version": "1.0.14",
+      "version": "1.0.15",
       "dll": "HeffemTirage.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.14/HeffemTirage.dll",
-      "sha256": "047176fbbe0c2b658ab95f496d6b725e79b9571ef66ededb14b04e481147e871",
-      "size": 3109376,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/tirage-1.0.15/HeffemTirage.dll",
+      "sha256": "991dedcd4642d38bdc8aeac8a4120be189a6633bf59b875dac5d8f54af7d8620",
+      "size": 3143168,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les rapports de problème marchent quand le jeu ne fait pas la capture. Corrections.",
-      "messageEn": "Problem reports work when the game can't take the screenshot. Fixes."
+      "messageFr": "Traduction en portugais du Portugal, merci à pento.",
+      "messageEn": "Portuguese (Portugal) translation, thanks to pento."
     },
     "direction": {
       "version": "1.4.7",
