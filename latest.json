@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2027-01-01T12:27:40Z",
+  "published": "2027-01-01T12:28:30Z",
   "mods": {
     "academy": {
-      "version": "1.4.11",
+      "version": "1.4.12",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.11/HeffemAcademy.dll",
-      "sha256": "6070fb45535997402c1e4a0b1c7caf978c2a2284024fd8e9058c32ba89f67beb",
-      "size": 11844608,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.12/HeffemAcademy.dll",
+      "sha256": "f75a72bd195a895968a2450a08123ff43dcf39e1b19f966979f44a81c4bc8549",
+      "size": 11848192,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction en portugais du Portugal, merci à pento. Les très vieilles légendes ne passent plus en visite. Corrections.",
-      "messageEn": "Portuguese (Portugal) translation, thanks to pento. Very old legends no longer come by for a visit. Fixes."
+      "messageFr": "La fenêtre de mise à jour se ferme toujours. Les enfants du coach ont la bonne nationalité. Corrections.",
+      "messageEn": "The update window can always be closed. Coach's children get the right nationality. Fixes."
     },
     "tirage": {
       "version": "1.0.15",
