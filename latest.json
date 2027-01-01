@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-31T14:51:32Z",
+  "published": "2027-01-01T01:34:29Z",
   "mods": {
     "academy": {
       "version": "1.4.10",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.13",
+      "version": "0.2.14",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.13/HeffemCareer.dll",
-      "sha256": "7f925a459aac59324b4bab52b66c86317056e8937e7dd76789b87f73a8f8b4f2",
-      "size": 45557248,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.14/HeffemCareer.dll",
+      "sha256": "6d70df101702d73e4e314664cd291efae977240f8a70b384f4cce18647656aae",
+      "size": 45600768,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Tes propres images : portraits de la famille et des amis, photos dans l'album, et ton portrait, affiché aussi dans le jeu. Pari du groupe sur un titre continental. Corrections.",
-      "messageEn": "Your own images: portraits of family and friends, photos in the album, and your own portrait, shown in the game too. Group bet on a continental title. Fixes."
+      "messageFr": "Adopter un enfant sans être en couple. Ton enfant peut recevoir ta deuxième nationalité à l'Académie. Sans club, l'inscription de ton enfant à l'Académie est gardée jusqu'à ton prochain club. Corrections.",
+      "messageEn": "Adopt a child without being in a relationship. Your child can receive your second nationality at the Academy. Without a club, your child's Academy enrolment is kept until your next club. Fixes."
     }
   }
 }
