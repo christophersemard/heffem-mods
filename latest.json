@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "published": "2027-01-01T01:35:15Z",
+  "published": "2027-01-01T01:36:03Z",
   "mods": {
     "academy": {
-      "version": "1.4.10",
+      "version": "1.4.11",
       "dll": "HeffemAcademy.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.10/HeffemAcademy.dll",
-      "sha256": "5d7f9b5460a9f21b7b1b338076dbf6414deee166bc47ee4cf17f65df9f435b6f",
-      "size": 11578368,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/academy-1.4.11/HeffemAcademy.dll",
+      "sha256": "6070fb45535997402c1e4a0b1c7caf978c2a2284024fd8e9058c32ba89f67beb",
+      "size": 11844608,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Les ambidextres gardent toujours un pied fort. Corrections.",
-      "messageEn": "Two-footed players always keep a strong foot. Fixes."
+      "messageFr": "Traduction en portugais du Portugal, merci à pento. Les très vieilles légendes ne passent plus en visite. Corrections.",
+      "messageEn": "Portuguese (Portugal) translation, thanks to pento. Very old legends no longer come by for a visit. Fixes."
     },
     "tirage": {
       "version": "1.0.14",
