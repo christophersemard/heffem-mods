@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T01:36:42Z",
+  "published": "2027-01-01T12:26:49Z",
   "mods": {
     "academy": {
       "version": "1.4.11",
@@ -23,14 +23,14 @@
       "messageEn": "Portuguese (Portugal) translation, thanks to pento."
     },
     "direction": {
-      "version": "1.4.7",
+      "version": "1.4.8",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.7/HeffemDirection.dll",
-      "sha256": "ed3cd73eedb0247ac6e51a711be0526f76dcb7cc6fa9b12107edb59ecf9dd835",
-      "size": 26084864,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.8/HeffemDirection.dll",
+      "sha256": "2e5f143b55108203d3240e2769f856edff03539770be9bf22e9b22ecc8932228",
+      "size": 26085888,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Traduction en portugais du Portugal, merci à pento. Les parts d'un club quitté passent aussi à Career & Life sur Mac. Objectifs de la direction plus clairs : rangés par compétition, objectifs sur plusieurs saisons indiqués. Corrections.",
-      "messageEn": "Portuguese (Portugal) translation, thanks to pento. Shares in a club you left now move to Career & Life on Mac too. Clearer board objectives: grouped by competition, with multi-season objectives marked. Fixes."
+      "messageFr": "La fenêtre de mise à jour se ferme toujours. Corrections.",
+      "messageEn": "The update window can always be closed. Fixes."
     },
     "amicaux": {
       "version": "1.0.30",
