@@ -1,9 +1,9 @@
 {
  "format": 1,
- "published": "2027-01-01T14:45:34Z",
- "version": "2.2.6",
- "messageFr": "Corrigé : la messagerie pouvait rester vide, plus aucun message ne s'ouvrait jusqu'au redémarrage du jeu.\nCorrigé : avec plusieurs joueurs verrouillés (cadenas), la Sélection rapide en oubliait parfois un et le mettait remplaçant.",
- "messageEn": "Fixed: the inbox could stay empty, with no message opening until the game was restarted.\nFixed: with several locked players (padlock), Quick Pick sometimes forgot one and put him on the bench.",
+ "published": "2027-01-02T01:09:18Z",
+ "version": "2.2.7",
+ "messageFr": "Nouveau système de rapport, plus détaillé : il note ce qui se passe à l'écran et à quel moment, pour mieux trouver la cause des bugs. En cas de souci, crée un rapport juste après l'avoir vu (options du skin, Aide).\nCorrigé : Continuer dans Messages rechargeait parfois toute la page au lieu de passer au message suivant.\nCorrigé : clic droit sur un nom avec plusieurs joueurs cochés, le menu s'ouvre de nouveau.\nCorrigé : page club, les milieux offensifs de côté du onze n'apparaissent plus comme axiaux.\nCorrigé : fond de FM, son dessin reste visible aux couleurs du club, et la barre latérale suit la même couleur.\nCorrigé : en grande taille, l'en-tête du match dans le Calendrier était illisible quand la compétition a une couleur claire ; quelques textes coupés ou superposés dans Finances et sur la page joueur.\nCorrigé : le titre et les onglets du haut pouvaient passer tout seuls à ceux d'une autre page.\nMatch : le bloc des événements devrait se remplir plus vite quand la souris ne bouge pas.\nTransfert immédiat : boutons désactivés lisibles, texte qui ne colle plus aux bords.\nDevrait être corrigé, dis-nous si tu le vois encore : la croix d'une actualité qui fermait aussi la page de derrière, le nombre d'offres absent à côté de Transferts, et un plantage au lancement chez un joueur.\nDes soucis signalés ne sont pas encore résolus, par exemple des noms qui disparaissent dans Tactiques : les nouveaux rapports doivent nous aider à les trouver.",
+ "messageEn": "New, more detailed report system: it records what happens on screen and when, to help find the cause of bugs. If something goes wrong, create a report right after you see it (skin options, Help).\nFixed: Continue in Messages sometimes reloaded the whole page instead of moving to the next message.\nFixed: right-clicking a name with several players ticked opens the menu again.\nFixed: on the club page, wide attacking midfielders in the line-up no longer show as central ones.\nFixed: with the FM background, its artwork stays visible in the club's colours, and the sidebar follows the same colour.\nFixed: at the large size, the match header in the Calendar could not be read when the competition has a light colour; a few cut or overlapping texts in Finances and on the player page.\nFixed: the title and tabs at the top could switch by themselves to those of another page.\nMatch: the events block should fill in faster when the mouse is not moving.\nImmediate Transfer: disabled buttons are readable, and the text no longer touches the edges.\nShould be fixed, tell us if you still see it: closing a news story also closing the page behind it, the missing number of offers next to Transfers, and a crash at launch for one player.\nSome reported problems are not solved yet, such as names disappearing in Tactics: the new reports should help us find them.",
  "builds": {
   "f66863292989f9cfbf7de792e3907dfc": {
    "version": "2.0.11",
@@ -24,35 +24,35 @@
    "messageEn": "Much more readable light theme, reworked match screens, trophy cabinet, redesigned player comparison and a lighter skin when the screen is idle."
   },
   "1608793538003fb469b49cbfedc3f365": {
-   "version": "2.2.6",
+   "version": "2.2.7",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/heffem-skin-2.2.6-fm27.2.1.zip",
-   "sha256": "2a074d6cd24813e5c271870e2992d5cc640f0d97c3a53e0e7258be0c87d28542",
-   "size": 67808795,
-   "messageFr": "Corrigé : la messagerie pouvait rester vide, plus aucun message ne s'ouvrait jusqu'au redémarrage du jeu.\nCorrigé : avec plusieurs joueurs verrouillés (cadenas), la Sélection rapide en oubliait parfois un et le mettait remplaçant.",
-   "messageEn": "Fixed: the inbox could stay empty, with no message opening until the game was restarted.\nFixed: with several locked players (padlock), Quick Pick sometimes forgot one and put him on the bench."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.7/heffem-skin-2.2.7-fm27.2.1.zip",
+   "sha256": "db5bb733246e1f2abf8c202a8a0c2455dfeca93f13a259752ddb10c8348d8af9",
+   "size": 67855099,
+   "messageFr": "Nouveau système de rapport, plus détaillé : il note ce qui se passe à l'écran et à quel moment, pour mieux trouver la cause des bugs. En cas de souci, crée un rapport juste après l'avoir vu (options du skin, Aide).\nCorrigé : Continuer dans Messages rechargeait parfois toute la page au lieu de passer au message suivant.\nCorrigé : clic droit sur un nom avec plusieurs joueurs cochés, le menu s'ouvre de nouveau.\nCorrigé : page club, les milieux offensifs de côté du onze n'apparaissent plus comme axiaux.\nCorrigé : fond de FM, son dessin reste visible aux couleurs du club, et la barre latérale suit la même couleur.\nCorrigé : en grande taille, l'en-tête du match dans le Calendrier était illisible quand la compétition a une couleur claire ; quelques textes coupés ou superposés dans Finances et sur la page joueur.\nCorrigé : le titre et les onglets du haut pouvaient passer tout seuls à ceux d'une autre page.\nMatch : le bloc des événements devrait se remplir plus vite quand la souris ne bouge pas.\nTransfert immédiat : boutons désactivés lisibles, texte qui ne colle plus aux bords.\nDevrait être corrigé, dis-nous si tu le vois encore : la croix d'une actualité qui fermait aussi la page de derrière, le nombre d'offres absent à côté de Transferts, et un plantage au lancement chez un joueur.\nDes soucis signalés ne sont pas encore résolus, par exemple des noms qui disparaissent dans Tactiques : les nouveaux rapports doivent nous aider à les trouver.",
+   "messageEn": "New, more detailed report system: it records what happens on screen and when, to help find the cause of bugs. If something goes wrong, create a report right after you see it (skin options, Help).\nFixed: Continue in Messages sometimes reloaded the whole page instead of moving to the next message.\nFixed: right-clicking a name with several players ticked opens the menu again.\nFixed: on the club page, wide attacking midfielders in the line-up no longer show as central ones.\nFixed: with the FM background, its artwork stays visible in the club's colours, and the sidebar follows the same colour.\nFixed: at the large size, the match header in the Calendar could not be read when the competition has a light colour; a few cut or overlapping texts in Finances and on the player page.\nFixed: the title and tabs at the top could switch by themselves to those of another page.\nMatch: the events block should fill in faster when the mouse is not moving.\nImmediate Transfer: disabled buttons are readable, and the text no longer touches the edges.\nShould be fixed, tell us if you still see it: closing a news story also closing the page behind it, the missing number of offers next to Transfers, and a crash at launch for one player.\nSome reported problems are not solved yet, such as names disappearing in Tactics: the new reports should help us find them."
   },
   "4d158c976e11a1d51314b1024006cbbc": {
-   "version": "2.2.6",
+   "version": "2.2.7",
    "fm": "27.2.1",
-   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/heffem-skin-2.2.6-fm27.2.1-gamepass.zip",
-   "sha256": "b293711a14718a304180c792c65faae2f76407affe209685312e2a71ae6b66a6",
-   "size": 67808794,
-   "messageFr": "Corrigé : la messagerie pouvait rester vide, plus aucun message ne s'ouvrait jusqu'au redémarrage du jeu.\nCorrigé : avec plusieurs joueurs verrouillés (cadenas), la Sélection rapide en oubliait parfois un et le mettait remplaçant.",
-   "messageEn": "Fixed: the inbox could stay empty, with no message opening until the game was restarted.\nFixed: with several locked players (padlock), Quick Pick sometimes forgot one and put him on the bench."
+   "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.7/heffem-skin-2.2.7-fm27.2.1-gamepass.zip",
+   "sha256": "a4a6326bd8583c541939f181ce145d15b6e22c12aa7af2b6673b217ab05c963c",
+   "size": 67855100,
+   "messageFr": "Nouveau système de rapport, plus détaillé : il note ce qui se passe à l'écran et à quel moment, pour mieux trouver la cause des bugs. En cas de souci, crée un rapport juste après l'avoir vu (options du skin, Aide).\nCorrigé : Continuer dans Messages rechargeait parfois toute la page au lieu de passer au message suivant.\nCorrigé : clic droit sur un nom avec plusieurs joueurs cochés, le menu s'ouvre de nouveau.\nCorrigé : page club, les milieux offensifs de côté du onze n'apparaissent plus comme axiaux.\nCorrigé : fond de FM, son dessin reste visible aux couleurs du club, et la barre latérale suit la même couleur.\nCorrigé : en grande taille, l'en-tête du match dans le Calendrier était illisible quand la compétition a une couleur claire ; quelques textes coupés ou superposés dans Finances et sur la page joueur.\nCorrigé : le titre et les onglets du haut pouvaient passer tout seuls à ceux d'une autre page.\nMatch : le bloc des événements devrait se remplir plus vite quand la souris ne bouge pas.\nTransfert immédiat : boutons désactivés lisibles, texte qui ne colle plus aux bords.\nDevrait être corrigé, dis-nous si tu le vois encore : la croix d'une actualité qui fermait aussi la page de derrière, le nombre d'offres absent à côté de Transferts, et un plantage au lancement chez un joueur.\nDes soucis signalés ne sont pas encore résolus, par exemple des noms qui disparaissent dans Tactiques : les nouveaux rapports doivent nous aider à les trouver.",
+   "messageEn": "New, more detailed report system: it records what happens on screen and when, to help find the cause of bugs. If something goes wrong, create a report right after you see it (skin options, Help).\nFixed: Continue in Messages sometimes reloaded the whole page instead of moving to the next message.\nFixed: right-clicking a name with several players ticked opens the menu again.\nFixed: on the club page, wide attacking midfielders in the line-up no longer show as central ones.\nFixed: with the FM background, its artwork stays visible in the club's colours, and the sidebar follows the same colour.\nFixed: at the large size, the match header in the Calendar could not be read when the competition has a light colour; a few cut or overlapping texts in Finances and on the player page.\nFixed: the title and tabs at the top could switch by themselves to those of another page.\nMatch: the events block should fill in faster when the mouse is not moving.\nImmediate Transfer: disabled buttons are readable, and the text no longer touches the edges.\nShould be fixed, tell us if you still see it: closing a news story also closing the page behind it, the missing number of offers next to Transfers, and a crash at launch for one player.\nSome reported problems are not solved yet, such as names disappearing in Tactics: the new reports should help us find them."
   }
  },
  "installer": {
-  "version": "2.2.6",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/Heffem-Skin-Setup-2.2.6.exe",
-  "sha256": "27fef195adcb6571743aaebcc72313d51262ba68f3e64c0371485ed7ba41b6e9",
-  "size": 102776832
+  "version": "2.2.7",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.7/Heffem-Skin-Setup-2.2.7.exe",
+  "sha256": "8b0483f489d15ccfd667d7d0d1f54bd0ce4c66745726d7ae55a0bec4c79cd0d6",
+  "size": 102829568
  },
  "mac": {
   "catalog": "ab71845257c4a40cc41e129be10dc8bc",
-  "version": "2.2.6",
-  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.6/Heffem-Skin-Mac-2.2.6.zip",
-  "sha256": "3c02f525bcccb7928ec43b34452c228addfe6fcf0815f80725e14bed7c3c662f",
-  "size": 97264438
+  "version": "2.2.7",
+  "url": "https://github.com/christophersemard/heffem-mods/releases/download/skin-2.2.7/Heffem-Skin-Mac-2.2.7.zip",
+  "sha256": "1c76838222436ea75c40cdc768c59797752eff1d1c379da11eaa81430bbdd8f6",
+  "size": 97276310
  }
 }
