@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-01T12:29:13Z",
+  "published": "2027-01-02T11:49:30Z",
   "mods": {
     "academy": {
       "version": "1.4.12",
@@ -23,14 +23,14 @@
       "messageEn": "The update window can always be closed. Fixes."
     },
     "direction": {
-      "version": "1.4.8",
+      "version": "1.4.9",
       "dll": "HeffemDirection.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.8/HeffemDirection.dll",
-      "sha256": "2e5f143b55108203d3240e2769f856edff03539770be9bf22e9b22ecc8932228",
-      "size": 26085888,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/direction-1.4.9/HeffemDirection.dll",
+      "sha256": "98d96429e61d4201c27b348ad9e29f6b650deadd021a56cc7b6c4d36b73943b7",
+      "size": 26294272,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "La fenêtre de mise à jour se ferme toujours. Corrections.",
-      "messageEn": "The update window can always be closed. Fixes."
+      "messageFr": "Les groupes de supporters prennent vie : jusqu'à trois groupes, scissions, déplacements à l'étranger, sit-in et plus encore. Un message quand l'entraîneur d'un satellite part, avec le temps de nommer le suivant ; les entraîneurs nommés signent deux ans. Fermer un angle ouvert agrandit désormais le site du stade. Un stade neuf près de ta ville garde presque tous tes supporters. Corrections.",
+      "messageEn": "Supporter groups come alive: up to three groups, splits, trips abroad, sit-ins and more. A message when a satellite's manager leaves, with time to appoint the next one; appointed managers sign for two years. Closing an open corner now enlarges your stadium's site. New stadium sites near your city keep almost all your supporters. Fixes."
     },
     "amicaux": {
       "version": "1.0.31",
