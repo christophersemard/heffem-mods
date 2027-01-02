@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2027-01-02T11:50:27Z",
+  "published": "2027-01-02T11:51:12Z",
   "mods": {
     "academy": {
       "version": "1.4.12",
@@ -53,14 +53,14 @@
       "messageEn": "Fixed the mod not loading when Windows blocks its settings file; the installer now gives the game access to the BepInEx folder. Online games joined from a Steam invite are recognised. Fixes."
     },
     "career": {
-      "version": "0.2.15",
+      "version": "0.2.16",
       "dll": "HeffemCareer.dll",
-      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.15/HeffemCareer.dll",
-      "sha256": "86fc374af3646c2f4c81da4a9564b1ae486c83c98bcf3ea05053f328400f4ebb",
-      "size": 45689344,
+      "url": "https://github.com/christophersemard/heffem-mods/releases/download/career-0.2.16/HeffemCareer.dll",
+      "sha256": "b30f2792d969810978b680b7b506ace1cef4ab6efbcbbe68f279e9a71d4cd34f",
+      "size": 45720064,
       "minLoader": "BepInEx 6 be.793",
-      "messageFr": "Ton solde sur toutes les pages. Nouvelle page avec tes records aux jeux. Un ancien joueur ou un sponsor peut te recommander à un club qui cherche un entraîneur. Rencontre de vrais entraîneurs en formation et fais-les venir dans ton staff. Les grands challenges font monter ta réputation. Corrections.",
-      "messageEn": "Your balance on every page. New page with your gambling records. A former player or a sponsor can recommend you to a club looking for a manager. Meet real coaches on your courses and bring them onto your staff. Big challenges raise your reputation. Fixes."
+      "messageFr": "Ton anniversaire devient un événement. Choisis un portrait pour tes animaux. Réputation : les montées comptent davantage, et plus de chute injuste après un départ. Refuser un plus grand club compte enfin pour le challenge. Chaque personne garde sa propre image. Corrections.",
+      "messageEn": "Your birthday is now an event. Choose a portrait for your pets. Reputation: promotions count more, and no more unfair drop after leaving a club. Turning down a bigger club now counts for the challenge. Each person keeps their own image. Fixes."
     }
   }
 }
